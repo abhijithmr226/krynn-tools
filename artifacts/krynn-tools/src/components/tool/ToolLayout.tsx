@@ -294,28 +294,28 @@ export function ToolLayout({
             background: `radial-gradient(circle, ${category?.color ?? "var(--color-primary)"} 0%, transparent 70%)`,
           }}
         />
-        <div className="container-app relative z-10 py-8 sm:py-12 lg:py-16">
+        <div className="container-app relative z-10 py-6 sm:py-8 lg:py-10">
           {breadcrumbItems.length > 0 && <Breadcrumbs items={breadcrumbItems} />}
 
-          <div className="mt-4 text-center max-w-2xl mx-auto">
+          <div className="mt-3 text-center max-w-2xl mx-auto">
             {category && (
               <span
-                className="badge mb-4 text-xs font-semibold"
+                className="badge mb-3 text-xs font-semibold"
                 style={{ backgroundColor: `${category.color}15`, color: category.color, borderColor: `${category.color}25` }}
               >
                 <KrynnIcon name={category.icon} size={14} weight="duotone" color={category.color} />
                 {category.name}
               </span>
             )}
-            <h1 className="mb-3">{title}</h1>
+            <h1 className="mb-2 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-foreground">{title}</h1>
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">{subtitle}</p>
           </div>
         </div>
       </section>
 
       {/* ── Tool Workspace ── */}
-      <section className="container-app py-8 sm:py-10 lg:py-12">
-        <div className="max-w-3xl mx-auto space-y-6">
+      <section className="container-app py-6 sm:py-8">
+        <div className="max-w-3xl mx-auto space-y-4">
           <div className="workspace-card">{children}</div>
           <AdSlot position="below-tool" />
           <TrustStrip items={trustBadges} />
@@ -324,7 +324,7 @@ export function ToolLayout({
 
       {/* ── Secondary Sections ── */}
       <section className="border-t border-border bg-muted">
-        <div className="container-app py-10 sm:py-14 lg:py-16 space-y-8 sm:space-y-10">
+        <div className="container-app py-8 sm:py-10 space-y-6 sm:space-y-8">
           {/* ── Detailed Technical & User Guide Section (AdSense High Value Content) ── */}
           <section className="rounded-2xl border border-border bg-card p-6 sm:p-8 space-y-6">
             <div className="flex items-center gap-3 border-b border-border pb-4">
@@ -355,19 +355,19 @@ export function ToolLayout({
 
               <h3 className="text-base font-bold text-foreground mt-4">Key Use Cases & Scenario Applications</h3>
               <div className="grid gap-3 sm:grid-cols-2 mt-2">
-                <div className="p-3.5 rounded-xl border border-border bg-muted/50 space-y-1">
+                <div className="p-3.5 rounded-xl bg-muted/40 space-y-1">
                   <h4 className="font-semibold text-xs text-foreground uppercase tracking-wide">For Students & Researchers</h4>
                   <p className="text-xs text-muted-foreground">Quickly prepare academic papers, assignments, and research documents without subscription costs or daily task limits.</p>
                 </div>
-                <div className="p-3.5 rounded-xl border border-border bg-muted/50 space-y-1">
+                <div className="p-3.5 rounded-xl bg-muted/40 space-y-1">
                   <h4 className="font-semibold text-xs text-foreground uppercase tracking-wide">For Remote Professionals</h4>
                   <p className="text-xs text-muted-foreground">Manage client files, invoices, and reports securely while maintaining full compliance with strict privacy guidelines.</p>
                 </div>
-                <div className="p-3.5 rounded-xl border border-border bg-muted/50 space-y-1">
+                <div className="p-3.5 rounded-xl bg-muted/40 space-y-1">
                   <h4 className="font-semibold text-xs text-foreground uppercase tracking-wide">For Developers & Designers</h4>
                   <p className="text-xs text-muted-foreground">Format code, encode payloads, transform images, and generate assets in a high-speed local workstation.</p>
                 </div>
-                <div className="p-3.5 rounded-xl border border-border bg-muted/50 space-y-1">
+                <div className="p-3.5 rounded-xl bg-muted/40 space-y-1">
                   <h4 className="font-semibold text-xs text-foreground uppercase tracking-wide">For Small Business Owners</h4>
                   <p className="text-xs text-muted-foreground">Streamline everyday digital workflows with zero software downloads or recurring monthly billings.</p>
                 </div>

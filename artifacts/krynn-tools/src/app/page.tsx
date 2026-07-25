@@ -276,7 +276,7 @@ export default function HomePage() {
         <div className="container-app">
           <span className="section-label">CATEGORIES</span>
           <h2 className="text-center">Browse by Category</h2>
-          <p className="text-center text-muted-foreground mt-3 mb-12">
+          <p className="text-center text-muted-foreground mt-2 mb-8">
             Pick a category and get started instantly.
           </p>
 
@@ -315,7 +315,7 @@ export default function HomePage() {
         <div className="container-app relative z-10">
           <span className="section-label">POPULAR TOOLS</span>
           <h2 className="text-center">Most Used Tools</h2>
-          <p className="text-center text-muted-foreground mt-3 mb-12">
+          <p className="text-center text-muted-foreground mt-2 mb-8">
             Explore our most popular tools, used by thousands every day.
           </p>
 
