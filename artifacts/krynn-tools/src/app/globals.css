@@ -994,3 +994,16 @@ h2 {
     min-width: 0;
   }
 }
+
+/* ── Popular Tool Shimmer & Glow Animations ── */
+@keyframes shimmer-glow {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.badge-shimmer {
+  background: linear-gradient(90deg, rgba(232, 16, 10, 0.12), rgba(232, 16, 10, 0.35), rgba(232, 16, 10, 0.12));
+  background-size: 200% 100%;
+  animation: shimmer-glow 3s infinite linear;
+  border: 1px solid rgba(232, 16, 10, 0.3);
+}

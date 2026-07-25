@@ -325,6 +325,96 @@ export function ToolLayout({
       {/* ── Secondary Sections ── */}
       <section className="border-t border-border bg-muted">
         <div className="container-app py-10 sm:py-14 lg:py-16 space-y-8 sm:space-y-10">
+          {/* ── Detailed Technical & User Guide Section (AdSense High Value Content) ── */}
+          <section className="rounded-2xl border border-border bg-card p-6 sm:p-8 space-y-6">
+            <div className="flex items-center gap-3 border-b border-border pb-4">
+              <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
+                <KrynnIcon name="BookOpen" size={18} color="var(--color-primary)" weight="duotone" />
+              </div>
+              <h2 className="text-xl font-bold text-foreground">Complete Guide to {title}</h2>
+            </div>
+
+            <div className="prose max-w-none text-sm text-muted-foreground leading-relaxed space-y-4">
+              <p>
+                <strong>{title}</strong> is a specialized, web-based utility designed to help users perform instant document, media, or data operations directly within their browser interface. Unlike conventional online tools that require you to upload personal files or sensitive information to external cloud servers, Krynn Tools executes processing locally on your device using client-side JavaScript, WebAssembly, and modern browser APIs.
+              </p>
+
+              <h3 className="text-base font-bold text-foreground mt-4">Why Client-Side Processing Matters</h3>
+              <p>
+                When you process files using traditional server-based services, your document or data travels over the network to a third-party server, where it is queued, processed, stored, and eventually made available for download. This process introduces privacy risks, potential data leaks, and artificial bandwidth throttles or file size caps.
+              </p>
+              <p>
+                With <strong>{title}</strong>, your file or input data stays isolated within your local system sandbox. This guarantees:
+              </p>
+              <ul className="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+                <li><strong className="text-foreground">100% Data Isolation:</strong> Your files never touch external cloud servers.</li>
+                <li><strong className="text-foreground">Zero Latency:</strong> No waiting for uploads or server queue processing.</li>
+                <li><strong className="text-foreground">Unlimited File Sizes:</strong> Processing capacity is limited only by your device hardware, not subscription paywalls.</li>
+                <li><strong className="text-foreground">No Watermarks or Captchas:</strong> Clean, unbranded output downloads every time.</li>
+              </ul>
+
+              <h3 className="text-base font-bold text-foreground mt-4">Key Use Cases & Scenario Applications</h3>
+              <div className="grid gap-3 sm:grid-cols-2 mt-2">
+                <div className="p-3.5 rounded-xl border border-border bg-muted/50 space-y-1">
+                  <h4 className="font-semibold text-xs text-foreground uppercase tracking-wide">For Students & Researchers</h4>
+                  <p className="text-xs text-muted-foreground">Quickly prepare academic papers, assignments, and research documents without subscription costs or daily task limits.</p>
+                </div>
+                <div className="p-3.5 rounded-xl border border-border bg-muted/50 space-y-1">
+                  <h4 className="font-semibold text-xs text-foreground uppercase tracking-wide">For Remote Professionals</h4>
+                  <p className="text-xs text-muted-foreground">Manage client files, invoices, and reports securely while maintaining full compliance with strict privacy guidelines.</p>
+                </div>
+                <div className="p-3.5 rounded-xl border border-border bg-muted/50 space-y-1">
+                  <h4 className="font-semibold text-xs text-foreground uppercase tracking-wide">For Developers & Designers</h4>
+                  <p className="text-xs text-muted-foreground">Format code, encode payloads, transform images, and generate assets in a high-speed local workstation.</p>
+                </div>
+                <div className="p-3.5 rounded-xl border border-border bg-muted/50 space-y-1">
+                  <h4 className="font-semibold text-xs text-foreground uppercase tracking-wide">For Small Business Owners</h4>
+                  <p className="text-xs text-muted-foreground">Streamline everyday digital workflows with zero software downloads or recurring monthly billings.</p>
+                </div>
+              </div>
+
+              <h3 className="text-base font-bold text-foreground mt-4">Feature Comparison</h3>
+              <div className="overflow-x-auto mt-2">
+                <table className="w-full text-xs text-left border-collapse border border-border rounded-lg overflow-hidden">
+                  <thead>
+                    <tr className="bg-muted text-foreground font-semibold">
+                      <th className="p-2.5 border-b border-border">Feature</th>
+                      <th className="p-2.5 border-b border-border text-primary font-bold">Krynn Tools</th>
+                      <th className="p-2.5 border-b border-border">Server-Based Tools</th>
+                      <th className="p-2.5 border-b border-border">Desktop Software</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-border">
+                    <tr>
+                      <td className="p-2.5 font-medium text-foreground">File Privacy</td>
+                      <td className="p-2.5 text-emerald-500 font-semibold">100% In-Browser</td>
+                      <td className="p-2.5 text-rose-500">Uploaded to Server</td>
+                      <td className="p-2.5 text-emerald-500">Local Disk</td>
+                    </tr>
+                    <tr>
+                      <td className="p-2.5 font-medium text-foreground">Cost / Subscription</td>
+                      <td className="p-2.5 text-emerald-500 font-semibold">100% Free Forever</td>
+                      <td className="p-2.5 text-amber-500">Freemium / Paywall</td>
+                      <td className="p-2.5 text-rose-500">$50–$200 / year</td>
+                    </tr>
+                    <tr>
+                      <td className="p-2.5 font-medium text-foreground">Processing Speed</td>
+                      <td className="p-2.5 text-emerald-500 font-semibold">Instant (Zero Queue)</td>
+                      <td className="p-2.5 text-amber-500">Upload Dependent</td>
+                      <td className="p-2.5 text-emerald-500">Instant</td>
+                    </tr>
+                    <tr>
+                      <td className="p-2.5 font-medium text-foreground">Installation Required</td>
+                      <td className="p-2.5 text-emerald-500 font-semibold">No Installation</td>
+                      <td className="p-2.5 text-emerald-500">No Installation</td>
+                      <td className="p-2.5 text-rose-500">Requires Install</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
           <HowToUse steps={effectiveHowToUse} />
           <FAQ items={effectiveFaq} />
           {relatedTools.length > 0 && <RelatedTools tools={relatedTools} />}

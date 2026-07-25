@@ -1,137 +1,53 @@
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useState, useEffect, useRef } from "react";
 
 interface AdSlotProps {
   position: "below-tool" | "in-content" | "sidebar" | "mobile-anchor";
   className?: string;
+  slotId?: string;
 }
 
-const ADS = {
-  "728x90": {
-    key: "1741459308f28a4cad58a3a4e25a6895",
-    width: 728,
-    height: 90,
-    src: "https://www.highperformanceformat.com/1741459308f28a4cad58a3a4e25a6895/invoke.js",
-  },
-  "468x60": {
-    key: "7b9ab21942f6718a465860627615dd2f",
-    width: 468,
-    height: 60,
-    src: "https://www.highperformanceformat.com/7b9ab21942f6718a465860627615dd2f/invoke.js",
-  },
-  "320x50": {
-    key: "575f8448b8d8ec66d5a5c756d62e72c0",
-    width: 320,
-    height: 50,
-    src: "https://www.highperformanceformat.com/575f8448b8d8ec66d5a5c756d62e72c0/invoke.js",
-  },
-};
+// Google AdSense Client ID (configured via environment variable or default publisher ID)
+const ADSENSE_CLIENT = import.meta.env.VITE_ADSENSE_CLIENT_ID || "ca-pub-0000000000000000";
 
-function AdUnit({ size }: { size: keyof typeof ADS }) {
+function AdSenseUnit({ slot, format = "auto", responsive = true }: { slot?: string; format?: string; responsive?: boolean }) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const config = ADS[size];
-  const [loadError, setLoadError] = useState(false);
-  const [adLoaded, setAdLoaded] = useState(false);
-
-  const loadAd = useCallback(() => {
-    if (!containerRef.current || loadError) return;
-    const container = containerRef.current;
-
-    container.innerHTML = "";
-
-    const optScript = document.createElement("script");
-    optScript.textContent = `atOptions = ${JSON.stringify({
-      key: config.key,
-      format: "iframe",
-      height: config.height,
-      width: config.width,
-      params: {},
-    })};`;
-    container.appendChild(optScript);
-
-    const invokeScript = document.createElement("script");
-    invokeScript.src = config.src;
-    invokeScript.async = true;
-    invokeScript.onerror = () => setLoadError(true);
-    container.appendChild(invokeScript);
-  }, [config, loadError]);
+  const [adPushed, setAdPushed] = useState(false);
 
   useEffect(() => {
-    if (!containerRef.current) return;
+    if (!slot || adPushed) return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            if ("requestIdleCallback" in window) {
-              (window as any).requestIdleCallback(loadAd, { timeout: 2000 });
-            } else {
-              setTimeout(loadAd, 0);
-            }
-            observer.disconnect();
-          }
-        });
-      },
-      { rootMargin: "200px" }
-    );
-
-    observer.observe(containerRef.current);
-    return () => observer.disconnect();
-  }, [loadAd]);
-
-  useEffect(() => {
-    if (loadError || !containerRef.current) return;
-
-    const checkForAd = () => {
-      if (containerRef.current && containerRef.current.querySelector("iframe")) {
-        setAdLoaded(true);
-        return true;
+    try {
+      if (typeof window !== "undefined") {
+        ((window as any).adsbygoogle = (window as any).adsbygoogle || []).push({});
+        setAdPushed(true);
       }
-      return false;
-    };
+    } catch (e) {
+      console.warn("AdSense push error:", e);
+    }
+  }, [slot, adPushed]);
 
-    if (checkForAd()) return;
-
-    const observer = new MutationObserver(() => {
-      if (checkForAd()) observer.disconnect();
-    });
-
-    observer.observe(containerRef.current, { childList: true, subtree: true });
-
-    const timer = setTimeout(() => {
-      checkForAd();
-      observer.disconnect();
-    }, 6000);
-
-    return () => {
-      observer.disconnect();
-      clearTimeout(timer);
-    };
-  }, [loadError]);
-
-  if (loadError) return null;
+  if (!slot) {
+    return null;
+  }
 
   return (
-    <div className="flex flex-col items-center w-full">
-      {adLoaded && (
-        <div className="text-center text-[10px] font-medium text-[var(--color-muted-foreground)] mb-1.5 uppercase tracking-wider">
-          Advertisement
-        </div>
-      )}
-      <div
-        ref={containerRef}
-        style={{
-          width: config.width,
-          height: config.height,
-          maxWidth: "100%",
-          overflow: "hidden",
-          minHeight: adLoaded ? undefined : 0,
-        }}
+    <div ref={containerRef} className="flex flex-col items-center w-full min-h-[90px] justify-center overflow-hidden">
+      <div className="text-center text-[10px] font-medium text-[var(--color-muted-foreground)] mb-1.5 uppercase tracking-wider">
+        Advertisement
+      </div>
+      <ins
+        className="adsbygoogle"
+        style={{ display: "block", width: "100%" }}
+        data-ad-client={ADSENSE_CLIENT}
+        data-ad-slot={slot}
+        data-ad-format={format}
+        data-full-width-responsive={responsive ? "true" : "false"}
       />
     </div>
   );
 }
 
-export default function AdSlot({ position, className = "" }: AdSlotProps) {
+export default function AdSlot({ position, className = "", slotId }: AdSlotProps) {
   const [visible, setVisible] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   const [dismissed, setDismissed] = useState(false);
@@ -151,28 +67,24 @@ export default function AdSlot({ position, className = "" }: AdSlotProps) {
           <button
             onClick={() => setDismissed(true)}
             className="absolute -top-1 right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[var(--color-muted)] text-[var(--color-muted-foreground)] hover:bg-[var(--color-border)] transition-colors duration-200 cursor-pointer z-10"
-            aria-label="Close ad"
+            aria-label="Close advertisement"
           >
             <svg className="h-2.5 w-2.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             </svg>
           </button>
-          <AdUnit size="320x50" />
+          <AdSenseUnit slot={slotId} format="horizontal" responsive={false} />
         </div>
       </div>
     );
   }
 
-  const adSize: keyof typeof ADS = isMobile ? "320x50"
-    : position === "sidebar" ? "728x90"
-    : position === "in-content" ? "728x90"
-    : "468x60";
-
   return (
     <div className={`my-6 ${className}`}>
       <div className="flex justify-center">
-        <AdUnit size={adSize} />
+        <AdSenseUnit slot={slotId} />
       </div>
     </div>
   );
 }
+

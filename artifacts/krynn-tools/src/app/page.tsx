@@ -61,6 +61,20 @@ export default function HomePage() {
     return () => { document.head.removeChild(link); };
   }, [dark]);
 
+  const searchInputRef = useRef<HTMLInputElement>(null);
+
+  // Global Ctrl + K / Cmd + K shortcut to focus search input
+  useEffect(() => {
+    function handleGlobalKeyDown(e: KeyboardEvent) {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+      }
+    }
+    window.addEventListener("keydown", handleGlobalKeyDown);
+    return () => window.removeEventListener("keydown", handleGlobalKeyDown);
+  }, []);
+
   const results = useMemo(
     () => (query.length > 0 ? searchTools(query) : []),
     [query]
@@ -114,9 +128,9 @@ export default function HomePage() {
             {/* Left column 55% */}
             <div className="flex-1 w-full max-w-2xl lg:max-w-none text-center lg:text-left">
               <div className="animate-fade-up flex justify-center lg:justify-start mb-5" style={{ animationDelay: "0ms" }}>
-                <span className="badge badge-primary uppercase tracking-wider text-xs font-semibold">
+                <span className="badge badge-primary uppercase tracking-wider text-xs font-semibold badge-shimmer">
                   <Star size={13} weight="fill" />
-                  128+ Free Online Tools
+                  140+ Free In-Browser Tools
                 </span>
               </div>
 
@@ -151,8 +165,9 @@ export default function HomePage() {
               <div className="animate-fade-up relative max-w-lg mx-auto lg:mx-0 mt-8 z-30" style={{ animationDelay: "220ms" }} ref={searchRef}>
                 <MagnifyingGlass size={20} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
                 <input
+                  ref={searchInputRef}
                   type="text"
-                  placeholder="Search any tool..."
+                  placeholder="Search any tool... (Ctrl + K)"
                   aria-label="Search tools"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
@@ -168,8 +183,11 @@ export default function HomePage() {
                     <X size={18} />
                   </button>
                 )}
-                <kbd className="absolute right-4 top-1/2 -translate-y-1/2 hidden md:inline-flex items-center gap-0.5 px-2 py-1 rounded bg-muted border border-border text-[10px] font-mono text-muted-foreground pointer-events-none">
-                  Ctrl + K
+                <kbd
+                  onClick={() => searchInputRef.current?.focus()}
+                  className="absolute right-4 top-1/2 -translate-y-1/2 hidden md:inline-flex items-center gap-0.5 px-2.5 py-1 rounded-lg bg-muted border border-border text-[11px] font-mono text-muted-foreground cursor-pointer hover:border-primary/40 transition-colors"
+                >
+                  ⌘K
                 </kbd>
                 {results.length > 0 && (
                   <div className="absolute top-full mt-2 w-full rounded-2xl border border-border bg-card overflow-hidden shadow-2xl z-50">
@@ -201,8 +219,24 @@ export default function HomePage() {
                 )}
               </div>
 
+              {/* Quick Category Filter Pills */}
+              <div className="animate-fade-up flex flex-wrap items-center gap-2 justify-center lg:justify-start mt-4" style={{ animationDelay: "260ms" }}>
+                <span className="text-xs font-semibold text-muted-foreground mr-1">Categories:</span>
+                {categories.slice(0, 6).map((c) => (
+                  <Link
+                    key={c.slug}
+                    href={`/${c.slug}`}
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border transition-all hover:scale-105"
+                    style={{ backgroundColor: `${c.color}12`, color: c.color, borderColor: `${c.color}30` }}
+                  >
+                    <KrynnIcon name={c.icon} size={13} weight="duotone" color={c.color} />
+                    {c.name.replace(" Tools", "")}
+                  </Link>
+                ))}
+              </div>
+
               {/* Popular shortcuts */}
-              <div className="animate-fade-up flex flex-wrap gap-2 justify-center lg:justify-start mt-4" style={{ animationDelay: "280ms" }}>
+              <div className="animate-fade-up flex flex-wrap gap-2 justify-center lg:justify-start mt-3" style={{ animationDelay: "280ms" }}>
                 <span className="text-xs text-muted-foreground mr-1">Popular searches:</span>
                 {["Compress PDF", "Remove Background", "JSON Formatter", "Word Counter", "QR Code", "Resume Builder", "Image Upscaler", "OCR Text", "Merge PDF", "Grammar Checker", "AI Essay Writer", "File Converter"].map((label) => (
                   <button

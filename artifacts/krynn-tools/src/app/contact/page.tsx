@@ -176,6 +176,40 @@ export default function ContactPage() {
           </div>
         </div>
       </div>
+
+      {/* Support FAQ */}
+      <div className="mt-16 border-t border-[var(--color-border)] pt-12">
+        <h2 className="text-2xl font-bold text-center text-[var(--color-foreground)] mb-8">
+          Frequently Asked Questions About Support
+        </h2>
+        <div className="grid gap-6 sm:grid-cols-2 max-w-4xl mx-auto">
+          <div className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-card)] p-5 space-y-2">
+            <h3 className="font-bold text-sm text-[var(--color-foreground)]">How long does it take to get a response?</h3>
+            <p className="text-xs text-[var(--color-muted-foreground)] leading-relaxed">
+              Our team reviews inquiries daily and responds to all email requests within 24 business hours.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-card)] p-5 space-y-2">
+            <h3 className="font-bold text-sm text-[var(--color-foreground)]">Can I request a custom tool or calculation feature?</h3>
+            <p className="text-xs text-[var(--color-muted-foreground)] leading-relaxed">
+              Yes! We prioritize development based on community feature requests. Select &quot;Request a New Tool&quot; in the contact subject dropdown.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-card)] p-5 space-y-2">
+            <h3 className="font-bold text-sm text-[var(--color-foreground)]">Are my files uploaded when I contact support for assistance?</h3>
+            <p className="text-xs text-[var(--color-muted-foreground)] leading-relaxed">
+              No. We never ask you to email private documents. For bug reports, simply describe the steps and file format used.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-[var(--color-border)] bg-[var(--color-card)] p-5 space-y-2">
+            <h3 className="font-bold text-sm text-[var(--color-foreground)]">Is support free for all users?</h3>
+            <p className="text-xs text-[var(--color-muted-foreground)] leading-relaxed">
+              Yes, Krynn Tools offers free support for all users across all 140+ browser tools and utilities.
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
+
