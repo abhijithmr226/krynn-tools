@@ -120,49 +120,47 @@ export default function HomePage() {
 
       {/* ═══════════ HERO ═══════════ */}
       <section
-        className="section-spacing relative"
+        className="py-8 sm:py-10 lg:py-16 relative"
         style={{ background: dark ? "#000000" : "#ffffff" }}
       >
         <div className="container-app relative z-10">
-          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-8">
+          <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
             {/* Left column 55% */}
             <div className="flex-1 w-full max-w-2xl lg:max-w-none text-center lg:text-left">
-              <div className="animate-fade-up flex justify-center lg:justify-start mb-5" style={{ animationDelay: "0ms" }}>
+              <div className="animate-fade-up flex justify-center lg:justify-start mb-4" style={{ animationDelay: "0ms" }}>
                 <span className="badge badge-primary uppercase tracking-wider text-xs font-semibold badge-shimmer">
                   <Star size={13} weight="fill" />
                   140+ Free In-Browser Tools
                 </span>
               </div>
 
-              <h1 className="animate-fade-up text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight" style={{ animationDelay: "60ms" }}>
-                All-in-One <br className="hidden sm:block" />
-                Online Tools. <br />
+              <h1 className="animate-fade-up text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight" style={{ animationDelay: "60ms" }}>
+                All-in-One Online Tools. <br className="hidden sm:block" />
                 <span className="text-primary">Fast. Private. Free.</span>
               </h1>
 
-              <p className="animate-fade-up text-muted-foreground mt-5 max-w-xl mx-auto lg:mx-0 text-base md:text-lg leading-relaxed" style={{ animationDelay: "120ms" }}>
+              <p className="animate-fade-up text-muted-foreground mt-3 sm:mt-4 max-w-xl mx-auto lg:mx-0 text-sm sm:text-base md:text-lg leading-relaxed" style={{ animationDelay: "120ms" }}>
                 Complete collection of productivity, conversion, development, and AI tools. Everything works in your browser.
               </p>
 
-              {/* Trust badges */}
-              <div className="animate-fade-up grid grid-cols-2 sm:flex sm:flex-wrap gap-2.5 justify-center lg:justify-start mt-7 max-w-md sm:max-w-none mx-auto lg:mx-0" style={{ animationDelay: "160ms" }}>
+              {/* Trust badges (Inline horizontal scroll on mobile) */}
+              <div className="animate-fade-up flex items-center justify-center lg:justify-start gap-2 mt-5 max-w-full overflow-x-auto no-scrollbar py-1" style={{ animationDelay: "160ms" }}>
                 {[
                   { Icon: Shield, label: "100% Private", sub: "No uploads" },
                   { Icon: Lightning, label: "Blazing Fast", sub: "Instant results" },
                   { Icon: CheckCircle, label: "Unlimited", sub: "No restrictions" },
                   { Icon: DeviceMobile, label: "Works Offline", sub: "Browser based" },
                 ].map(({ Icon, label, sub }) => (
-                  <span key={label} className="inline-flex flex-col items-center lg:items-start text-xs font-medium bg-muted/60 border border-border rounded-xl px-4 py-2.5 w-full sm:w-auto sm:min-w-[120px]">
-                    <span className="flex items-center gap-1.5 font-bold text-foreground">
-                      <Icon size={14} weight="fill" className="text-primary" /> {label}
-                    </span>
-                    <span className="text-[10px] text-muted-foreground mt-0.5">{sub}</span>
+                  <span key={label} className="inline-flex items-center gap-1.5 text-xs font-medium bg-muted/60 border border-border rounded-xl px-3 py-1.5 shrink-0">
+                    <Icon size={14} weight="fill" className="text-primary shrink-0" />
+                    <span className="font-bold text-foreground">{label}</span>
+                    <span className="text-[10px] text-muted-foreground hidden sm:inline">({sub})</span>
                   </span>
                 ))}
               </div>
 
               {/* Search bar */}
-              <div className="animate-fade-up relative max-w-lg mx-auto lg:mx-0 mt-8 z-30" style={{ animationDelay: "220ms" }} ref={searchRef}>
+              <div className="animate-fade-up relative max-w-lg mx-auto lg:mx-0 mt-6 z-30" style={{ animationDelay: "220ms" }} ref={searchRef}>
                 <MagnifyingGlass size={20} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
                 <input
                   ref={searchInputRef}
@@ -172,7 +170,7 @@ export default function HomePage() {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   onKeyDown={handleKeyDown}
-                  className="w-full pl-12 pr-28 py-4 rounded-2xl bg-card border border-border text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-all shadow-xl"
+                  className="w-full pl-12 pr-28 py-3.5 sm:py-4 rounded-2xl bg-card border border-border text-sm sm:text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-all shadow-xl"
                 />
                 {query && (
                   <button
@@ -219,14 +217,14 @@ export default function HomePage() {
                 )}
               </div>
 
-              {/* Quick Category Filter Pills */}
-              <div className="animate-fade-up flex flex-wrap items-center gap-2 justify-center lg:justify-start mt-4" style={{ animationDelay: "260ms" }}>
-                <span className="text-xs font-semibold text-muted-foreground mr-1">Categories:</span>
-                {categories.slice(0, 6).map((c) => (
+              {/* Quick Category Filter Pills (Horizontal scroll on mobile) */}
+              <div className="animate-fade-up flex items-center gap-2 justify-center lg:justify-start mt-4 overflow-x-auto no-scrollbar py-1" style={{ animationDelay: "260ms" }}>
+                <span className="text-xs font-semibold text-muted-foreground shrink-0 mr-1">Categories:</span>
+                {categories.slice(0, 7).map((c) => (
                   <Link
                     key={c.slug}
                     href={`/${c.slug}`}
-                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border transition-all hover:scale-105"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border shrink-0 transition-all hover:scale-105"
                     style={{ backgroundColor: `${c.color}12`, color: c.color, borderColor: `${c.color}30` }}
                   >
                     <KrynnIcon name={c.icon} size={13} weight="duotone" color={c.color} />
@@ -237,8 +235,8 @@ export default function HomePage() {
 
               {/* Popular shortcuts */}
               <div className="animate-fade-up flex flex-wrap gap-2 justify-center lg:justify-start mt-3" style={{ animationDelay: "280ms" }}>
-                <span className="text-xs text-muted-foreground mr-1">Popular searches:</span>
-                {["Compress PDF", "Remove Background", "JSON Formatter", "Word Counter", "QR Code", "Resume Builder", "Image Upscaler", "OCR Text", "Merge PDF", "Grammar Checker", "AI Essay Writer", "File Converter"].map((label) => (
+                <span className="text-xs text-muted-foreground mr-1">Popular:</span>
+                {["Compress PDF", "Remove Background", "JSON Formatter", "Word Counter", "QR Code", "Resume Builder", "Image Upscaler"].map((label) => (
                   <button
                     key={label}
                     onClick={() => setQuery(label)}
@@ -250,15 +248,15 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right column 45% — High-Fidelity Hero Graphic */}
-            <div className="flex-1 w-full lg:max-w-none flex items-center justify-center overflow-hidden min-h-[300px] sm:min-h-[400px] lg:min-h-[500px]">
+            {/* Right column 45% — High-Fidelity Hero Graphic (Shown on Desktop) */}
+            <div className="hidden lg:flex flex-1 w-full lg:max-w-none items-center justify-center overflow-hidden lg:min-h-[440px]">
               <img
                 src={dark ? "/images/hero_dark.webp" : "/images/hero_light.webp"}
                 alt="Krynn Tools Platform Overview"
                 width={998}
                 height={544}
                 fetchPriority="high"
-                className="w-[110%] sm:w-[100%] max-w-none lg:max-w-none lg:w-[130%] object-cover lg:object-contain object-right h-full max-h-[480px] select-none pointer-events-none transition-opacity duration-300 lg:-ml-24 xl:-ml-36"
+                className="w-[120%] max-w-none object-contain object-right h-full max-h-[460px] select-none pointer-events-none transition-opacity duration-300 lg:-ml-20 xl:-ml-32"
                 loading="eager"
               />
             </div>
