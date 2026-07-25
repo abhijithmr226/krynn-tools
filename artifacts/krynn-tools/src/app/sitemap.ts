@@ -50,6 +50,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/terms-of-service`, lastModified: getStaticPageMtime("terms-of-service"), changeFrequency: "yearly" as const, priority: 0.2 },
     { url: `${BASE_URL}/cookie-policy`, lastModified: getStaticPageMtime("cookie-policy"), changeFrequency: "yearly" as const, priority: 0.2 },
     { url: `${BASE_URL}/disclaimer`, lastModified: getStaticPageMtime("disclaimer"), changeFrequency: "yearly" as const, priority: 0.2 },
+    { url: `${BASE_URL}/privacy-explainer`, lastModified: getStaticPageMtime("privacy-explainer"), changeFrequency: "monthly" as const, priority: 0.6 },
+    { url: `${BASE_URL}/smallpdf-alternative`, lastModified: getStaticPageMtime("smallpdf-alternative"), changeFrequency: "weekly" as const, priority: 0.8 },
+    { url: `${BASE_URL}/ilovepdf-alternative`, lastModified: getStaticPageMtime("ilovepdf-alternative"), changeFrequency: "weekly" as const, priority: 0.8 },
+    { url: `${BASE_URL}/tinypng-alternative`, lastModified: getStaticPageMtime("tinypng-alternative"), changeFrequency: "weekly" as const, priority: 0.8 },
+    { url: `${BASE_URL}/removebg-alternative`, lastModified: getStaticPageMtime("removebg-alternative"), changeFrequency: "weekly" as const, priority: 0.8 },
+    { url: `${BASE_URL}/pdf24-alternative`, lastModified: getStaticPageMtime("pdf24-alternative"), changeFrequency: "weekly" as const, priority: 0.8 },
+    { url: `${BASE_URL}/trending-news`, lastModified: getStaticPageMtime("trending-news"), changeFrequency: "daily" as const, priority: 0.7 },
   ];
 
   const categoryPages = categories.map((cat) => ({
