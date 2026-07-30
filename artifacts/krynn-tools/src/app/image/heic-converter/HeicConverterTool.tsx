@@ -1,12 +1,13 @@
 import { useState, useCallback, useRef } from "react";
-import { ToolLayout, FileDropZone } from "@/components/ToolLayout";
+import { ToolLayout, FileDropZone, type CompleteGuideSection } from "@/components/ToolLayout";
 
 interface Props {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;
   schema: object;
+  completeGuide?: CompleteGuideSection[];
 }
 
-export default function HeicConverterTool({ relatedTools, schema }: Props) {
+export default function HeicConverterTool({ relatedTools, schema, completeGuide }: Props) {
   const [file, setFile] = useState<File | null>(null);
   const [preview, setPreview] = useState("");
   const [targetFormat, setTargetFormat] = useState<"jpeg" | "png">("jpeg");
@@ -137,6 +138,7 @@ export default function HeicConverterTool({ relatedTools, schema }: Props) {
       ]}
       relatedTools={relatedTools}
       schema={schema}
+      completeGuide={completeGuide}
     >
       <div className="space-y-6">
         {!file && (

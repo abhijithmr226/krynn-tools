@@ -1,14 +1,16 @@
 import { useState, useCallback, useRef } from "react";
-import { ToolLayout, FileDropZone } from "@/components/ToolLayout";
+import { ToolLayout, FileDropZone, type CompleteGuideSection } from "@/components/ToolLayout";
 
 interface ResizeImageToolProps {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;
   schema: object;
+  completeGuide?: CompleteGuideSection[];
 }
 
 export default function ResizeImageTool({
   relatedTools,
   schema,
+  completeGuide,
 }: ResizeImageToolProps) {
   const [file, setFile] = useState<File | null>(null);
   const [preview, setPreview] = useState<string>("");
@@ -142,6 +144,7 @@ export default function ResizeImageTool({
       ]}
       relatedTools={relatedTools}
       schema={schema}
+      completeGuide={completeGuide}
     >
       <div className="space-y-6">
         {!file && <FileDropZone accept=".jpg,.jpeg,.png,.webp" onFile={handleFile} />}

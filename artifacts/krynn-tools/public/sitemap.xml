@@ -86,6 +86,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.krynntools.online/heic-converter-alternative</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/grammarly-alternative</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/privacy-explainer</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -1358,6 +1370,78 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.krynntools.online/trending-news/ftc-sues-hims-hers-for-allegedly-sharing-patients-medical-data-with-advertisers-</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/doge-veterans-are-landing-big-jobs-at-prediction-markets</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/rfc-8890-the-internet-is-for-end-users-2020</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/vpns-are-lawful-technical-tools-says-eu-court-in-landmark-copyright-ruling</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/spotify-adds-a-running-mode-to-its-app</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/inforcer-raises-50m-to-help-prepare-smaller-businesses-for-a-new-world-of-ai-and</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/dili-raises-217m-to-bring-ai-compliance-to-the-infrastructure-boom</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/spotify-running-mode-helps-match-tunes-to-tempo</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/cantina-emerges-from-stealth-with-8-million-in-funding</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/why-is-everyone-trying-to-build-a-solid-state-battery</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/openjdk-interim-policy-on-generative-ai</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/trending-news/amazons-short-story-collections-are-one-of-the-best-reasons-to-own-a-kindle</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>daily</changefreq>
@@ -1370,7 +1454,31 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.krynntools.online/trending-news/why-dont-people-use-formal-methods</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/trending-news/danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/how-old-is-ann</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/what-it-means-for-an-api-to-be-restful</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/cosmosescape-taking-over-every-database-in-azure-cosmos-db</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -1400,6 +1508,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.krynntools.online/trending-news/go-llm-sdk-for-streaming-tool-calling-ai-backends-plus-frontend-react-lib</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/trending-news/microsoft-copilot-for-word-can-copy-hidden-prompts-into-new-documents</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>daily</changefreq>
@@ -1407,6 +1521,12 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/trending-news/gcc-steering-committee-announces-ai-policy</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/i-made-a-game-where-you-build-a-cpu-from-logic-gates</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -1425,6 +1545,12 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/trending-news/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/trending-news/3d-pinball-for-windows-1995</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -2121,24 +2247,6 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/trending-news/nine-year-fraud-campaign-clones-russian-company-sites-to-steal-advance-payments</loc>
-    <lastmod>2026-07-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/us-bans-foreign-made-humanoid-robots-targeting-china-over-national-security</loc>
-    <lastmod>2026-07-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/what-happens-when-you-put-ai-to-work-deciphering-lost-languages</loc>
-    <lastmod>2026-07-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/doordash-is-building-its-own-drone-delivery-business</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>

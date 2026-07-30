@@ -1,7 +1,199 @@
 {
-  "lastUpdated": "2026-07-30T12:54:02.122Z",
-  "totalArticles": 131,
+  "lastUpdated": "2026-07-30T13:35:47.142Z",
+  "totalArticles": 147,
   "articles": [
+    {
+      "id": "17152566f870",
+      "slug": "ftc-sues-hims-hers-for-allegedly-sharing-patients-medical-data-with-advertisers-",
+      "title": "FTC sues Hims & Hers for allegedly sharing patients’ medical data with advertisers Meta and Snap",
+      "summary": "The U.S. federal consumer watchdog said Hims & Hers, which prescribes for sexual wellness and mental health conditions, used website trackers to share customers' information with advertisers.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/07/30/ftc-sues-hims-hers-for-allegedly-sharing-patients-medical-data-with-advertisers-meta-and-snap/",
+      "publishedAt": "Thu, 30 Jul 2026 13:30:52 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "2aeb077df043",
+      "slug": "doge-veterans-are-landing-big-jobs-at-prediction-markets",
+      "title": "DOGE Veterans Are Landing Big Jobs at Prediction Markets",
+      "summary": "Polymarket and Novig have both recently brought ex-DOGE affiliates onboard as scrutiny of the industry intensifies.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/doge-veterans-are-landing-big-jobs-at-prediction-markets/",
+      "publishedAt": "Thu, 30 Jul 2026 13:20:16 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "32005897187a",
+      "slug": "zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service",
+      "title": "Zoox clears final federal hurdle to launch paid robotaxi service",
+      "summary": "Federal safety regulators have given Zoox a temporary exemption that will allow the Amazon-owned autonomous vehicle technology company to charge customers for rides in its custom-built robotaxi.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/07/30/zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service/",
+      "publishedAt": "Thu, 30 Jul 2026 13:09:03 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "55bfc0a7593a",
+      "slug": "rfc-8890-the-internet-is-for-end-users-2020",
+      "title": "RFC 8890 – The Internet is for End Users (2020)",
+      "summary": "Article URL: https://mnot.net/blog/2020/for_the_users Comments URL: https://news.ycombinator.com/item?id=49109474 Points: 7 # Comments: 1",
+      "source": "Hacker News",
+      "sourceUrl": "https://mnot.net/blog/2020/for_the_users",
+      "publishedAt": "Thu, 30 Jul 2026 13:07:53 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "7f35f023de9e",
+      "slug": "vpns-are-lawful-technical-tools-says-eu-court-in-landmark-copyright-ruling",
+      "title": "'VPNs are lawful technical tools,' says EU Court in landmark copyright ruling",
+      "summary": "Article URL: https://remysharp.com/links/2026-07-23-35890312 Comments URL: https://news.ycombinator.com/item?id=49109440 Points: 19 # Comments: 0",
+      "source": "Hacker News",
+      "sourceUrl": "https://remysharp.com/links/2026-07-23-35890312",
+      "publishedAt": "Thu, 30 Jul 2026 13:03:27 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "7bed43928059",
+      "slug": "spotify-adds-a-running-mode-to-its-app",
+      "title": "Spotify adds a running mode to its app",
+      "summary": "Running Mode will be available to Premium users on iOS in select countries",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/07/30/spotify-adds-a-running-mode-to-its-app/",
+      "publishedAt": "Thu, 30 Jul 2026 13:00:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "1a490bc11780",
+      "slug": "inforcer-raises-50m-to-help-prepare-smaller-businesses-for-a-new-world-of-ai-and",
+      "title": "Inforcer raises $50M to help prepare smaller businesses for a new world of AI and security risks",
+      "summary": "London-based Inforcer just closed a $50 million Series C round led by Insight Partners.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/07/30/inforcer-raises-50m-to-help-prepare-smbs-for-a-new-world-of-ai-and-security-risks/",
+      "publishedAt": "Thu, 30 Jul 2026 13:00:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "559d474d4ae0",
+      "slug": "dili-raises-217m-to-bring-ai-compliance-to-the-infrastructure-boom",
+      "title": "Dili raises $21.7M to bring AI compliance to the infrastructure boom",
+      "summary": "The Series A was led by Khosla Ventures, with participation from Allianz, Rebel Fund, Brick and Mortar Ventures’ Darren Bechtel, and Y Combinator’s Garry Tan.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/07/30/dili-raises-15-million-to-bring-ai-compliance-to-the-infrastructure-boom/",
+      "publishedAt": "Thu, 30 Jul 2026 13:00:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "01888601fce9",
+      "slug": "spotify-running-mode-helps-match-tunes-to-tempo",
+      "title": "Spotify Running Mode helps match tunes to tempo",
+      "summary": "Spotify has introduced a new Running Mode feature that makes it easier to curate playlists around your workout goals, music tastes, and desired beats per minute (BPM). The aim is to help you \"spend less time hunting for the right music and more time moving,\" according to Spotify's announcement, prov",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/entertainment/973002/spotify-running-mode-launch-bpm-playlists",
+      "publishedAt": "2026-07-30T09:00:00-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 1,
+      "image": "https://www.theverge.com/entertainment/973002/spotify-running-mode-launch-bpm-playlists"
+    },
+    {
+      "id": "b12e634d24b1",
+      "slug": "cantina-emerges-from-stealth-with-8-million-in-funding",
+      "title": "Cantina Emerges From Stealth With $8 Million in Funding",
+      "summary": "The startup’s community-powered agentic security platform helps proactively identify, prioritize, and remediate vulnerabilities. The post Cantina Emerges From Stealth With $8 Million in Funding appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cantina-emerges-from-stealth-with-8-million-in-funding/",
+      "publishedAt": "Thu, 30 Jul 2026 13:00:00 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "d4fde45ac044",
+      "slug": "why-is-everyone-trying-to-build-a-solid-state-battery",
+      "title": "Why Is Everyone Trying to Build a Solid-State Battery?",
+      "summary": "Article URL: https://www.construction-physics.com/p/why-is-everyone-trying-to-build-a Comments URL: https://news.ycombinator.com/item?id=49109193 Points: 5 # Comments: 1",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.construction-physics.com/p/why-is-everyone-trying-to-build-a",
+      "publishedAt": "Thu, 30 Jul 2026 12:38:51 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "8678d208911b",
+      "slug": "openjdk-interim-policy-on-generative-ai",
+      "title": "OpenJDK Interim Policy on Generative AI",
+      "summary": "Article URL: https://openjdk.org/legal/ai Comments URL: https://news.ycombinator.com/item?id=49109165 Points: 29 # Comments: 13",
+      "source": "Hacker News",
+      "sourceUrl": "https://openjdk.org/legal/ai",
+      "publishedAt": "Thu, 30 Jul 2026 12:36:38 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
     {
       "id": "e35cba800698",
       "slug": "amazons-short-story-collections-are-one-of-the-best-reasons-to-own-a-kindle",
@@ -35,6 +227,22 @@
       "image": ""
     },
     {
+      "id": "4f418f6caaa0",
+      "slug": "why-dont-people-use-formal-methods",
+      "title": "Why Don't People Use Formal Methods?",
+      "summary": "Article URL: https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/ Comments URL: https://news.ycombinator.com/item?id=49109026 Points: 13 # Comments: 4",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/",
+      "publishedAt": "Thu, 30 Jul 2026 12:21:34 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
       "id": "99bf63b6db4a",
       "slug": "danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale",
       "title": "‘DangleGeddon’: AI Could Weaponize Forgotten DNS Records at Global Scale",
@@ -46,6 +254,54 @@
       "tags": [
         "cybersecurity",
         "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "dd5d81640f23",
+      "slug": "how-old-is-ann",
+      "title": "How Old Is Ann?",
+      "summary": "Article URL: https://quuxplusone.github.io/blog/2026/07/29/how-old-is-ann/ Comments URL: https://news.ycombinator.com/item?id=49108971 Points: 8 # Comments: 2",
+      "source": "Hacker News",
+      "sourceUrl": "https://quuxplusone.github.io/blog/2026/07/29/how-old-is-ann/",
+      "publishedAt": "Thu, 30 Jul 2026 12:14:23 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "418c072de1aa",
+      "slug": "what-it-means-for-an-api-to-be-restful",
+      "title": "What it means for an API to be RESTful",
+      "summary": "Article URL: https://en.andros.dev/blog/9761fd2e/what-it-means-for-an-api-to-be-restful/ Comments URL: https://news.ycombinator.com/item?id=49108966 Points: 10 # Comments: 5",
+      "source": "Hacker News",
+      "sourceUrl": "https://en.andros.dev/blog/9761fd2e/what-it-means-for-an-api-to-be-restful/",
+      "publishedAt": "Thu, 30 Jul 2026 12:13:46 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "ac6c45eabd2c",
+      "slug": "cosmosescape-taking-over-every-database-in-azure-cosmos-db",
+      "title": "CosmosEscape: Taking over Every Database in Azure Cosmos DB",
+      "summary": "Article URL: https://www.wiz.io/blog/cosmosescape-taking-over-every-database-in-azure-cosmos-db Comments URL: https://news.ycombinator.com/item?id=49108963 Points: 7 # Comments: 1",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.wiz.io/blog/cosmosescape-taking-over-every-database-in-azure-cosmos-db",
+      "publishedAt": "Thu, 30 Jul 2026 12:13:42 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
       ],
       "readTime": 1,
       "image": ""
@@ -115,6 +371,22 @@
       "image": "https://www.theverge.com/gadgets/972456/dji-osmo-pocket-4p-review"
     },
     {
+      "id": "cdf2d4162bf3",
+      "slug": "go-llm-sdk-for-streaming-tool-calling-ai-backends-plus-frontend-react-lib",
+      "title": "Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)",
+      "summary": "Article URL: https://github.com/grafana/ai-sdk Comments URL: https://news.ycombinator.com/item?id=49108778 Points: 13 # Comments: 0",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/grafana/ai-sdk",
+      "publishedAt": "Thu, 30 Jul 2026 11:55:39 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
       "id": "059cebe6a636",
       "slug": "microsoft-copilot-for-word-can-copy-hidden-prompts-into-new-documents",
       "title": "Microsoft Copilot for Word Can Copy Hidden Prompts Into New Documents",
@@ -138,6 +410,22 @@
       "source": "Hacker News",
       "sourceUrl": "https://lwn.net/Articles/1086041/",
       "publishedAt": "Thu, 30 Jul 2026 11:45:44 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "a77aee042d44",
+      "slug": "i-made-a-game-where-you-build-a-cpu-from-logic-gates",
+      "title": "I made a game where you build a CPU from logic gates",
+      "summary": "Article URL: https://select.supply/game/chipbuilder Comments URL: https://news.ycombinator.com/item?id=49108571 Points: 11 # Comments: 5",
+      "source": "Hacker News",
+      "sourceUrl": "https://select.supply/game/chipbuilder",
+      "publishedAt": "Thu, 30 Jul 2026 11:33:02 +0000",
       "category": "Open Source",
       "tags": [
         "open source",
@@ -186,6 +474,22 @@
       "source": "Hacker News",
       "sourceUrl": "https://www.bloomberg.com/news/articles/2026-07-29/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms",
       "publishedAt": "Thu, 30 Jul 2026 11:30:34 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "0eed6bd3bea0",
+      "slug": "3d-pinball-for-windows-1995",
+      "title": "3D Pinball for Windows (1995)",
+      "summary": "Article URL: https://98.js.org/programs/pinball/space-cadet.html Comments URL: https://news.ycombinator.com/item?id=49108485 Points: 9 # Comments: 0",
+      "source": "Hacker News",
+      "sourceUrl": "https://98.js.org/programs/pinball/space-cadet.html",
+      "publishedAt": "Thu, 30 Jul 2026 11:23:12 +0000",
       "category": "Open Source",
       "tags": [
         "open source",
@@ -2049,54 +2353,6 @@
       ],
       "readTime": 1,
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD9hThKkBhl022O0TklhaF1JKxLj1RKJjnUgfHzzyuxctFOR0UIyUS0FH1No7KlXJHHmQwUKafQf0UYDm0g6v5RU0m1VS-7v-NtgBCW0OXsPhVeX-IAnluUD-FpMoyTc-wrN55GFssISEWcfJNhBPywn7Pp35cww_lLDZdrWxEqpGWgC15vSK_N4Qo1eM/s1600/russian-hacking.jpg"
-    },
-    {
-      "id": "7fd79eb11c6f",
-      "slug": "us-bans-foreign-made-humanoid-robots-targeting-china-over-national-security",
-      "title": "US Bans Foreign-Made Humanoid Robots, Targeting China Over National Security",
-      "summary": "The agency said imports of advanced robots pose cybersecurity and other national security risks. The post US Bans Foreign-Made Humanoid Robots, Targeting China Over National Security appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/us-bans-foreign-made-humanoid-robots-targeting-china-over-national-security/",
-      "publishedAt": "Wed, 29 Jul 2026 13:31:00 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "e80e066b2d95",
-      "slug": "what-happens-when-you-put-ai-to-work-deciphering-lost-languages",
-      "title": "What happens when you put AI to work deciphering lost languages?",
-      "summary": "AI is fantastic at spotting patterns, but human insight is the key.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/science/2026/07/what-happens-when-you-put-ai-to-work-deciphering-lost-languages/",
-      "publishedAt": "Wed, 29 Jul 2026 13:23:31 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/etruscan-1024x648.jpg"
-    },
-    {
-      "id": "839aa17663c3",
-      "slug": "doordash-is-building-its-own-drone-delivery-business",
-      "title": "DoorDash is building its own drone delivery business",
-      "summary": "DoorDash has received FAA approval to operate a commercial drone delivery service in the United States.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/doordash-is-building-its-own-drone-delivery-business/",
-      "publishedAt": "Wed, 29 Jul 2026 13:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
     }
   ]
 }

@@ -48,9 +48,11 @@ async function generateSitemap() {
     { slug: "pdf24-alternative" },
     { slug: "tinypng-alternative" },
     { slug: "removebg-alternative" },
+    { slug: "heic-converter-alternative" },
+    { slug: "grammarly-alternative" },
     { slug: "privacy-explainer" },
   ];
-  const comparisonSlugs = new Set(["ilovepdf-alternative", "smallpdf-alternative", "pdf24-alternative", "tinypng-alternative", "removebg-alternative"]);
+  const comparisonSlugs = new Set(["ilovepdf-alternative", "smallpdf-alternative", "pdf24-alternative", "tinypng-alternative", "removebg-alternative", "heic-converter-alternative", "grammarly-alternative"]);
   staticPages.forEach(({ slug }) => {
     const isComparison = comparisonSlugs.has(slug);
     entries.push({

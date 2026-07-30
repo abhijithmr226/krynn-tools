@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ToolLayout } from "@/components/ToolLayout";
+import { ToolLayout, type CompleteGuideSection } from "@/components/ToolLayout";
 
 interface Props {
   title: string;
@@ -8,6 +8,7 @@ interface Props {
   faq: Array<{ question: string; answer: string }>;
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;
   schema: object;
+  completeGuide?: CompleteGuideSection[];
 }
 
 export default function JsonFormatterTool({
@@ -17,6 +18,7 @@ export default function JsonFormatterTool({
   faq,
   relatedTools,
   schema,
+  completeGuide,
 }: Props) {
   const [input, setInput] = useState("");
   const [output, setOutput] = useState("");
@@ -61,6 +63,7 @@ export default function JsonFormatterTool({
       faq={faq}
       relatedTools={relatedTools}
       schema={schema}
+      completeGuide={completeGuide}
     >
       <div className="rounded-xl border border-[var(--color-border)] bg-[var(--color-card)] p-6">
         <div className="mb-4 flex flex-wrap items-center gap-3">
@@ -132,3 +135,5 @@ export default function JsonFormatterTool({
     </ToolLayout>
   );
 }
+
+export type { Props as JsonFormatterToolProps };
