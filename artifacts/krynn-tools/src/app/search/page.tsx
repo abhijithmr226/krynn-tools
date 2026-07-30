@@ -2,7 +2,8 @@ import { useEffect, useState, useMemo } from "react";
 import { Link, useLocation } from "wouter";
 import KrynnIcon from "@/components/KrynnIcon";
 import { searchTools, categories, tools, getToolColor } from "@/lib/tools";
-import { MagnifyingGlass, ArrowRight, X, CaretRight } from "@phosphor-icons/react";
+import { MagnifyingGlass, ArrowRight, X, CaretRight } from "@/components/common/KrynnIcon";
+
 
 export default function SearchPage() {
   const [location, setLocation] = useLocation();

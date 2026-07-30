@@ -177,8 +177,21 @@
     /* Smooth dark/light mode transition */
     transition: background-color 0.2s ease, color 0.2s ease;
   }
-  /* Apply colour transitions to common elements so theme-toggle feels instant */
-  body *:not(img):not(video):not(svg):not(canvas):not(.no-transition) {
+  /* Targeted transitions on cards, buttons, inputs, and glass headers to avoid forced reflow & layout recalculation */
+  .header-glass,
+  .tool-card,
+  .category-card,
+  .glow-card,
+  .workspace-card,
+  .glass-card,
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost,
+  button,
+  a,
+  input,
+  textarea,
+  select {
     transition-property: background-color, border-color, color, box-shadow;
     transition-duration: 0.15s;
     transition-timing-function: ease;

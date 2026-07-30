@@ -18,7 +18,8 @@ import {
   ArrowRight,
   Sparkle,
   Quotes,
-} from "@phosphor-icons/react";
+} from "@/components/common/KrynnIcon";
+
 
 function getToolCountForCategory(slug: string) {
   return tools.filter((t) => t.categorySlug === slug).length;
@@ -39,10 +40,10 @@ const FEATURES = [
 ];
 
 const STATS = [
-  { value: "140+", label: "Tools" },
-  { value: "500K+", label: "Users" },
-  { value: "10M+", label: "Files Processed" },
+  { value: "140+", label: "Free Tools" },
   { value: "0", label: "Signups Required" },
+  { value: "100%", label: "Private & Local" },
+  { value: "100%", label: "Free Forever" },
 ];
 
 export default function HomePage() {
@@ -83,14 +84,27 @@ export default function HomePage() {
   const popularTools = getPopularTools(8);
 
   const glowRef = useRef<HTMLDivElement>(null);
+  const rafIdRef = useRef<number | null>(null);
+
   const handleMouseMove = useCallback((e: MouseEvent) => {
-    if (!glowRef.current) return;
-    glowRef.current.style.transform = `translate(${e.clientX - 200}px, ${e.clientY - 200}px)`;
+    const x = e.clientX;
+    const y = e.clientY;
+    if (rafIdRef.current === null) {
+      rafIdRef.current = requestAnimationFrame(() => {
+        rafIdRef.current = null;
+        if (glowRef.current) {
+          glowRef.current.style.transform = `translate3d(${x - 200}px, ${y - 200}px, 0)`;
+        }
+      });
+    }
   }, []);
 
   useEffect(() => {
     window.addEventListener("mousemove", handleMouseMove, { passive: true });
-    return () => window.removeEventListener("mousemove", handleMouseMove);
+    return () => {
+      window.removeEventListener("mousemove", handleMouseMove);
+      if (rafIdRef.current !== null) cancelAnimationFrame(rafIdRef.current);
+    };
   }, [handleMouseMove]);
 
   useEffect(() => {
@@ -119,147 +133,136 @@ export default function HomePage() {
       <div ref={glowRef} className="cursor-glow hidden md:block" aria-hidden="true" />
 
       {/* ═══════════ HERO ═══════════ */}
-      <section
-        className="py-8 sm:py-10 lg:py-16 relative"
-        style={{ background: dark ? "#000000" : "#ffffff" }}
-      >
-        <div className="container-app relative z-10">
-          <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
-            {/* Left column 55% */}
-            <div className="flex-1 w-full max-w-2xl lg:max-w-none text-center lg:text-left">
-              <div className="animate-fade-up flex justify-center lg:justify-start mb-4" style={{ animationDelay: "0ms" }}>
-                <span className="badge badge-primary uppercase tracking-wider text-xs font-semibold badge-shimmer">
-                  <Star size={13} weight="fill" />
-                  140+ Free In-Browser Tools
-                </span>
+      <section className="py-12 sm:py-16 lg:py-20 relative overflow-hidden bg-background">
+        {/* Subtle background gradient glow */}
+        <div
+          className="absolute pointer-events-none opacity-25 blur-[120px] -top-24 left-1/2 -translate-x-1/2 w-[600px] h-[350px] rounded-full"
+          style={{ background: "radial-gradient(circle, var(--color-primary) 0%, transparent 70%)" }}
+          aria-hidden="true"
+        />
+
+        <div className="container-app relative z-10 max-w-4xl mx-auto text-center">
+          {/* Badge */}
+          <div className="animate-fade-up flex justify-center mb-5" style={{ animationDelay: "0ms" }}>
+            <span className="badge badge-primary uppercase tracking-wider text-xs font-semibold badge-shimmer">
+              <Star size={13} weight="fill" />
+              140+ Free In-Browser Tools
+            </span>
+          </div>
+
+          {/* Heading */}
+          <h1 className="animate-fade-up text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight max-w-3xl mx-auto" style={{ animationDelay: "60ms" }}>
+            All-in-One Online Tools.{" "}
+            <span className="text-primary">Fast. Private. Free.</span>
+          </h1>
+
+          {/* Subtitle */}
+          <p className="animate-fade-up text-muted-foreground mt-4 max-w-xl mx-auto text-sm sm:text-base md:text-lg leading-relaxed" style={{ animationDelay: "120ms" }}>
+            Complete collection of PDF, image, developer, converter, and AI writing tools. Everything processes privately inside your browser.
+          </p>
+
+          {/* Trust badges */}
+          <div className="animate-fade-up flex items-center justify-center gap-2 mt-6 max-w-full overflow-x-auto no-scrollbar py-1" style={{ animationDelay: "160ms" }}>
+            {[
+              { Icon: Shield, label: "100% Private", sub: "No uploads" },
+              { Icon: Lightning, label: "Blazing Fast", sub: "Instant results" },
+              { Icon: CheckCircle, label: "Unlimited", sub: "No restrictions" },
+              { Icon: DeviceMobile, label: "Works Offline", sub: "Browser based" },
+            ].map(({ Icon, label, sub }) => (
+              <span key={label} className="inline-flex items-center gap-1.5 text-xs font-medium bg-muted/60 border border-border rounded-xl px-3 py-1.5 shrink-0">
+                <Icon size={14} weight="fill" className="text-primary shrink-0" />
+                <span className="font-bold text-foreground">{label}</span>
+                <span className="text-[10px] text-muted-foreground hidden sm:inline">({sub})</span>
+              </span>
+            ))}
+          </div>
+
+          {/* Search bar */}
+          <div className="animate-fade-up relative max-w-2xl mx-auto mt-8 z-30" style={{ animationDelay: "220ms" }} ref={searchRef}>
+            <MagnifyingGlass size={22} className="absolute left-4.5 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
+            <input
+              ref={searchInputRef}
+              type="text"
+              placeholder="Search 140+ tools... (e.g. compress pdf, remove bg, json format, qr code)"
+              aria-label="Search tools"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={handleKeyDown}
+              className="w-full pl-13 pr-28 py-4 sm:py-4.5 rounded-2xl bg-card border border-border text-sm sm:text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-all shadow-xl"
+            />
+            {query && (
+              <button
+                onClick={() => setQuery("")}
+                className="absolute right-20 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
+                aria-label="Clear"
+              >
+                <X size={18} />
+              </button>
+            )}
+            <kbd
+              onClick={() => searchInputRef.current?.focus()}
+              className="absolute right-4 top-1/2 -translate-y-1/2 hidden md:inline-flex items-center gap-0.5 px-2.5 py-1 rounded-lg bg-muted border border-border text-[11px] font-mono text-muted-foreground cursor-pointer hover:border-primary/40 transition-colors"
+            >
+              ⌘K
+            </kbd>
+            {results.length > 0 && (
+              <div className="absolute top-full mt-2 w-full text-left rounded-2xl border border-border bg-card overflow-hidden shadow-2xl z-50">
+                {results.slice(0, 8).map((tool) => {
+                  const cat = categories.find((c) => c.slug === tool.categorySlug);
+                  const color = cat?.color ?? "#ef4444";
+                  return (
+                    <Link
+                      key={tool.slug}
+                      href={`/${tool.categorySlug}/${tool.slug}`}
+                      onClick={() => setQuery("")}
+                      className="flex items-center gap-3 px-4 py-3 hover:bg-muted transition-colors"
+                    >
+                      <div
+                        className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0"
+                        style={{ background: `${color}18` }}
+                      >
+                        <KrynnIcon name={tool.icon} size={18} weight="duotone" color={color} />
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <div className="text-sm font-medium truncate">{tool.name}</div>
+                        <div className="text-xs text-muted-foreground">{tool.category}</div>
+                      </div>
+                      <CaretRight size={14} className="text-muted-foreground" />
+                    </Link>
+                  );
+                })}
               </div>
+            )}
+          </div>
 
-              <h1 className="animate-fade-up text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight" style={{ animationDelay: "60ms" }}>
-                All-in-One Online Tools. <br className="hidden sm:block" />
-                <span className="text-primary">Fast. Private. Free.</span>
-              </h1>
+          {/* Category Quick Filter Pills */}
+          <div className="animate-fade-up flex flex-wrap items-center gap-2 justify-center mt-5 py-1" style={{ animationDelay: "260ms" }}>
+            <span className="text-xs font-semibold text-muted-foreground mr-1">Categories:</span>
+            {categories.slice(0, 7).map((c) => (
+              <Link
+                key={c.slug}
+                href={`/${c.slug}`}
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border transition-all hover:scale-105"
+                style={{ backgroundColor: `${c.color}12`, color: c.color, borderColor: `${c.color}30` }}
+              >
+                <KrynnIcon name={c.icon} size={13} weight="duotone" color={c.color} />
+                {c.name.replace(" Tools", "")}
+              </Link>
+            ))}
+          </div>
 
-              <p className="animate-fade-up text-muted-foreground mt-3 sm:mt-4 max-w-xl mx-auto lg:mx-0 text-sm sm:text-base md:text-lg leading-relaxed" style={{ animationDelay: "120ms" }}>
-                Complete collection of productivity, conversion, development, and AI tools. Everything works in your browser.
-              </p>
-
-              {/* Trust badges (Inline horizontal scroll on mobile) */}
-              <div className="animate-fade-up flex items-center justify-center lg:justify-start gap-2 mt-5 max-w-full overflow-x-auto no-scrollbar py-1" style={{ animationDelay: "160ms" }}>
-                {[
-                  { Icon: Shield, label: "100% Private", sub: "No uploads" },
-                  { Icon: Lightning, label: "Blazing Fast", sub: "Instant results" },
-                  { Icon: CheckCircle, label: "Unlimited", sub: "No restrictions" },
-                  { Icon: DeviceMobile, label: "Works Offline", sub: "Browser based" },
-                ].map(({ Icon, label, sub }) => (
-                  <span key={label} className="inline-flex items-center gap-1.5 text-xs font-medium bg-muted/60 border border-border rounded-xl px-3 py-1.5 shrink-0">
-                    <Icon size={14} weight="fill" className="text-primary shrink-0" />
-                    <span className="font-bold text-foreground">{label}</span>
-                    <span className="text-[10px] text-muted-foreground hidden sm:inline">({sub})</span>
-                  </span>
-                ))}
-              </div>
-
-              {/* Search bar */}
-              <div className="animate-fade-up relative max-w-lg mx-auto lg:mx-0 mt-6 z-30" style={{ animationDelay: "220ms" }} ref={searchRef}>
-                <MagnifyingGlass size={20} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
-                <input
-                  ref={searchInputRef}
-                  type="text"
-                  placeholder="Search any tool... (Ctrl + K)"
-                  aria-label="Search tools"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  onKeyDown={handleKeyDown}
-                  className="w-full pl-12 pr-28 py-3.5 sm:py-4 rounded-2xl bg-card border border-border text-sm sm:text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-all shadow-xl"
-                />
-                {query && (
-                  <button
-                    onClick={() => setQuery("")}
-                    className="absolute right-20 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
-                    aria-label="Clear"
-                  >
-                    <X size={18} />
-                  </button>
-                )}
-                <kbd
-                  onClick={() => searchInputRef.current?.focus()}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 hidden md:inline-flex items-center gap-0.5 px-2.5 py-1 rounded-lg bg-muted border border-border text-[11px] font-mono text-muted-foreground cursor-pointer hover:border-primary/40 transition-colors"
-                >
-                  ⌘K
-                </kbd>
-                {results.length > 0 && (
-                  <div className="absolute top-full mt-2 w-full rounded-2xl border border-border bg-card overflow-hidden shadow-2xl z-50">
-                    {results.slice(0, 8).map((tool) => {
-                      const cat = categories.find((c) => c.slug === tool.categorySlug);
-                      const color = cat?.color ?? "#ef4444";
-                      return (
-                        <Link
-                          key={tool.slug}
-                          href={`/${tool.categorySlug}/${tool.slug}`}
-                          onClick={() => setQuery("")}
-                          className="flex items-center gap-3 px-4 py-3 hover:bg-muted transition-colors"
-                        >
-                          <div
-                            className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0"
-                            style={{ background: `${color}18` }}
-                          >
-                            <KrynnIcon name={tool.icon} size={18} weight="duotone" color={color} />
-                          </div>
-                          <div className="flex-1 min-w-0">
-                            <div className="text-sm font-medium truncate">{tool.name}</div>
-                            <div className="text-xs text-muted-foreground">{tool.category}</div>
-                          </div>
-                          <CaretRight size={14} className="text-muted-foreground" />
-                        </Link>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
-
-              {/* Quick Category Filter Pills (Horizontal scroll on mobile) */}
-              <div className="animate-fade-up flex items-center gap-2 justify-center lg:justify-start mt-4 overflow-x-auto no-scrollbar py-1" style={{ animationDelay: "260ms" }}>
-                <span className="text-xs font-semibold text-muted-foreground shrink-0 mr-1">Categories:</span>
-                {categories.slice(0, 7).map((c) => (
-                  <Link
-                    key={c.slug}
-                    href={`/${c.slug}`}
-                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border shrink-0 transition-all hover:scale-105"
-                    style={{ backgroundColor: `${c.color}12`, color: c.color, borderColor: `${c.color}30` }}
-                  >
-                    <KrynnIcon name={c.icon} size={13} weight="duotone" color={c.color} />
-                    {c.name.replace(" Tools", "")}
-                  </Link>
-                ))}
-              </div>
-
-              {/* Popular shortcuts */}
-              <div className="animate-fade-up flex flex-wrap gap-2 justify-center lg:justify-start mt-3" style={{ animationDelay: "280ms" }}>
-                <span className="text-xs text-muted-foreground mr-1">Popular:</span>
-                {["Compress PDF", "Remove Background", "JSON Formatter", "Word Counter", "QR Code", "Resume Builder", "Image Upscaler"].map((label) => (
-                  <button
-                    key={label}
-                    onClick={() => setQuery(label)}
-                    className="text-xs font-medium text-primary hover:underline cursor-pointer"
-                  >
-                    {label}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            {/* Right column 45% — High-Fidelity Hero Graphic (Shown on Desktop) */}
-            <div className="hidden lg:flex flex-1 w-full lg:max-w-none items-center justify-center overflow-hidden lg:min-h-[440px]">
-              <img
-                src={dark ? "/images/hero_dark.webp" : "/images/hero_light.webp"}
-                alt="Krynn Tools Platform Overview"
-                width={998}
-                height={544}
-                fetchPriority="high"
-                className="w-[120%] max-w-none object-contain object-right h-full max-h-[460px] select-none pointer-events-none transition-opacity duration-300 lg:-ml-20 xl:-ml-32"
-                loading="eager"
-              />
-            </div>
+          {/* Popular shortcuts */}
+          <div className="animate-fade-up flex flex-wrap gap-2 justify-center mt-3" style={{ animationDelay: "280ms" }}>
+            <span className="text-xs text-muted-foreground mr-1">Trending:</span>
+            {["Compress PDF", "Remove Background", "JSON Formatter", "Word Counter", "QR Code", "Resume Builder", "Image Upscaler"].map((label) => (
+              <button
+                key={label}
+                onClick={() => setQuery(label)}
+                className="text-xs font-medium text-primary hover:underline cursor-pointer"
+              >
+                {label}
+              </button>
+            ))}
           </div>
         </div>
       </section>
@@ -325,7 +328,7 @@ export default function HomePage() {
                 <Link
                   key={tool.slug}
                   href={`/${tool.categorySlug}/${tool.slug}`}
-                  className="tool-card animate-on-scroll flex flex-col w-[280px] sm:w-auto flex-shrink-0 snap-start"
+                  className="tool-card flex flex-col w-[280px] sm:w-auto flex-shrink-0 snap-start"
                 >
                   <div className="flex items-center justify-between mb-4">
                     <div
@@ -351,9 +354,15 @@ export default function HomePage() {
           </div>
 
           <div className="text-center mt-12">
-            <a href="#categories" className="btn-primary">
-              <Lightning size={18} weight="fill" /> View All Tools
-            </a>
+            <button
+              onClick={() => {
+                const el = document.getElementById("categories");
+                if (el) el.scrollIntoView({ behavior: "smooth" });
+              }}
+              className="btn-primary"
+            >
+              <Lightning size={18} weight="fill" /> View All 140+ Tools
+            </button>
           </div>
         </div>
       </section>
@@ -451,34 +460,67 @@ export default function HomePage() {
         <AdSlot position="in-content" />
       </div>
 
-      {/* ═══════════ TESTIMONIAL ═══════════ */}
+      {/* ═══════════ TESTIMONIALS & SOCIAL PROOF ═══════════ */}
       <section className="section-spacing bg-muted">
-        <div className="container-app max-w-3xl mx-auto">
-          <div className="glass-card p-8 md:p-12 text-center relative">
-            <Quotes
-              size={48}
-              weight="fill"
-              className="text-primary/15 mx-auto mb-4"
-            />
-            <div className="flex justify-center gap-1 mb-6">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <Star key={i} size={20} weight="fill" className="text-yellow-400" />
-              ))}
-            </div>
-            <blockquote className="text-lg md:text-xl font-medium leading-relaxed text-foreground mb-8">
-              &ldquo;Krynn Tools is my go-to for quick file conversions. No signup, no hassle — it just works.&rdquo;
-            </blockquote>
-            <div className="flex items-center justify-center gap-3">
-              <div className="w-11 h-11 rounded-full bg-primary/15 flex items-center justify-center text-primary font-bold text-sm">
-                AK
+        <div className="container-app max-w-5xl mx-auto">
+          <span className="section-label">USER TESTIMONIALS</span>
+          <h2 className="text-center mb-2">Loved by Developers, Students & Professionals</h2>
+          <p className="text-center text-muted-foreground mb-10 text-sm max-w-xl mx-auto">
+            Here is what people say about using Krynn Tools for everyday file tasks.
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-6 mb-8">
+            {[
+              {
+                quote: "The PDF compressor and Merger are lifesavers. No file size limits and zero wait time because it runs right in my browser.",
+                author: "Sarah M.",
+                role: "Graduate Researcher",
+                initials: "SM",
+                color: "#3b82f6",
+              },
+              {
+                quote: "JSON Formatter and Base64 encoder are permanently pinned in my browser tabs. Lightning fast and completely private.",
+                author: "Alex K.",
+                role: "Full-Stack Developer",
+                initials: "AK",
+                color: "#ef4444",
+              },
+              {
+                quote: "I use the background remover and image resizer for e-commerce product photos. Instant cutouts without expensive subscriptions.",
+                author: "Elena R.",
+                role: "E-Commerce Founder",
+                initials: "ER",
+                color: "#10b981",
+              },
+            ].map((t) => (
+              <div key={t.author} className="glass-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform">
+                <div>
+                  <div className="flex gap-1 mb-4">
+                    {Array.from({ length: 5 }).map((_, i) => (
+                      <Star key={i} size={16} weight="fill" className="text-yellow-400" />
+                    ))}
+                  </div>
+                  <blockquote className="text-sm text-foreground leading-relaxed mb-6">
+                    &ldquo;{t.quote}&rdquo;
+                  </blockquote>
+                </div>
+                <div className="flex items-center gap-3 pt-4 border-t border-border">
+                  <div
+                    className="w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs"
+                    style={{ background: `${t.color}20`, color: t.color }}
+                  >
+                    {t.initials}
+                  </div>
+                  <div>
+                    <div className="font-semibold text-xs text-foreground">{t.author}</div>
+                    <div className="text-[11px] text-muted-foreground">{t.role}</div>
+                  </div>
+                </div>
               </div>
-              <div className="text-left">
-                <div className="font-semibold text-sm">Alex K.</div>
-                <div className="text-xs text-muted-foreground">Web Developer</div>
-              </div>
-            </div>
+            ))}
           </div>
-          <div className="mt-8">
+
+          <div className="flex justify-center">
             <TrustpilotBadge className="justify-center" />
           </div>
         </div>

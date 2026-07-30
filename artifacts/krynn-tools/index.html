@@ -62,9 +62,9 @@
     <!-- Preconnect to critical origins -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://www.clarity.ms" />
-    <link rel="dns-prefetch" href="https://analytics.ahrefs.com" />
     <link rel="dns-prefetch" href="https://openrouter.ai" />
+    <link rel="dns-prefetch" href="https://www.clarity.ms" />
+    <link rel="dns-prefetch" href="https://analytics.ahrefs.com" />
 
     <!-- Preload critical font -->
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" />
@@ -181,42 +181,78 @@
     }
     </script>
 
-    <!-- Google Analytics (GA4) -->
+    <!-- Non-blocking deferred analytics (GA4, Clarity, Ahrefs, Google Tag) -->
     <script>
       (function(){
-        var id = "%VITE_GA4_ID%";
-        if (id && id !== "%" + "VITE_GA4_ID" + "%" && id.trim() !== "") {
-          var s = document.createElement('script');
-          s.async = true;
-          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
-          document.head.appendChild(s);
+        var loaded = false;
+        function loadAnalytics() {
+          if (loaded) return;
+          loaded = true;
+          // GA4
+          var gaId = "%VITE_GA4_ID%";
+          if (gaId && gaId.indexOf("%VITE_GA4_ID%") === -1 && gaId.trim() !== "") {
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+            document.head.appendChild(s);
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', gaId);
+          }
+          // Clarity
+          var clarityId = "%VITE_CLARITY_ID%";
+          if (!clarityId || clarityId.indexOf("%VITE_CLARITY_ID%") !== -1 || !clarityId.trim()) {
+            clarityId = "xmoc1lrlrf";
+          }
+          (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window,document,"clarity","script",clarityId);
+          // GTag
+          var sGtag = document.createElement('script');
+          sGtag.async = true;
+          sGtag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18329765146';
+          document.head.appendChild(sGtag);
           window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', id);
+          function gtag2(){dataLayer.push(arguments);}
+          gtag2('js', new Date());
+          gtag2('config', 'AW-18329765146');
+          // Ahrefs
+          var sAhrefs = document.createElement('script');
+          sAhrefs.async = true;
+          sAhrefs.src = 'https://analytics.ahrefs.com/analytics.js';
+          sAhrefs.setAttribute('data-key', 'PSeygAHiQs7auZ6s4bT9VQ');
+          document.head.appendChild(sAhrefs);
         }
-      })()
-    </script>
-
-    <!-- Microsoft Clarity -->
-    <script>
-      (function(){
-        var id = "%VITE_CLARITY_ID%";
-        if (!id || id === "%" + "VITE_CLARITY_ID" + "%" || id.trim() === "") {
-          id = "xmoc1lrlrf";
+        function trigger() {
+          window.removeEventListener('scroll', trigger);
+          window.removeEventListener('pointerdown', trigger);
+          window.removeEventListener('keydown', trigger);
+          window.removeEventListener('mousemove', trigger);
+          window.removeEventListener('touchstart', trigger);
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadAnalytics, { timeout: 3500 });
+          } else {
+            setTimeout(loadAnalytics, 2500);
+          }
         }
-        (function(c,l,a,r,i,t,y){
-          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-        })(window,document,"clarity","script",id);
-      })()
+        if (document.readyState === 'complete') {
+          setTimeout(trigger, 2500);
+        } else {
+          window.addEventListener('load', function() { setTimeout(trigger, 2500); });
+        }
+        window.addEventListener('scroll', trigger, { passive: true });
+        window.addEventListener('pointerdown', trigger, { passive: true });
+        window.addEventListener('keydown', trigger, { passive: true });
+        window.addEventListener('mousemove', trigger, { passive: true });
+        window.addEventListener('touchstart', trigger, { passive: true });
+      })();
     </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <!-- Analytics loaded after page load -->
-    <script defer src="https://analytics.ahrefs.com/analytics.js" data-key="PSeygAHiQs7auZ6s4bT9VQ"></script>
   </body>
 </html>

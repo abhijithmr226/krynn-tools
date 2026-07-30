@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { CaretDown } from "@phosphor-icons/react";
+import { CaretDown } from "@/components/common/KrynnIcon";
+
 
 interface FaqItem {
   question: string;

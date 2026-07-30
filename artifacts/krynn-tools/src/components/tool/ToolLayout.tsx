@@ -4,7 +4,8 @@ import StickyMobileCTA from "./StickyMobileCTA";
 import AdSlot from "../AdSlot";
 import { categories, tools } from "@/lib/tools";
 import KrynnIcon from "../common/KrynnIcon";
-import { CaretRight, Upload, CheckCircle, Shield, Lightning, DeviceMobile, Star } from "@phosphor-icons/react";
+import { CaretRight, Upload, CheckCircle, Shield, Lightning, DeviceMobile, Star } from "../common/KrynnIcon";
+
 
 /* ── File Drop Zone ── */
 
@@ -195,7 +196,7 @@ export function RelatedTools({ tools: relatedTools }: RelatedToolsProps) {
           const iconName = fullTool?.icon ?? "Lightning";
 
           return (
-            <a
+            <Link
               key={t.slug}
               href={`/${t.categorySlug}/${t.slug}`}
               className="group flex items-center gap-3 p-3.5 rounded-xl border border-border bg-muted hover:border-primary/30 transition-all duration-200"
@@ -208,7 +209,7 @@ export function RelatedTools({ tools: relatedTools }: RelatedToolsProps) {
                 <div className="text-xs text-muted-foreground">Free Browser Tool</div>
               </div>
               <CaretRight size={14} className="text-muted-foreground group-hover:translate-x-0.5 transition-transform" />
-            </a>
+            </Link>
           );
         })}
       </div>

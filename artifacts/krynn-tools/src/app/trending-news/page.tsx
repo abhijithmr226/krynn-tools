@@ -79,9 +79,18 @@ export default function TrendingNewsPage() {
   useEffect(() => { setVisibleCount(ARTICLES_PER_PAGE); }, [activeCategory, search]);
 
   useEffect(() => {
+    let ticking = false;
     const handleScroll = () => {
-      if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 500 && hasMore && !loading) {
-        loadMore();
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(() => {
+          ticking = false;
+          const scrollBottom = window.innerHeight + window.scrollY;
+          const targetHeight = (document.documentElement || document.body).scrollHeight - 500;
+          if (scrollBottom >= targetHeight && hasMore && !loading) {
+            loadMore();
+          }
+        });
       }
     };
     window.addEventListener('scroll', handleScroll, { passive: true });

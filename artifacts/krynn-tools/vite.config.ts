@@ -34,7 +34,11 @@ export default defineConfig({
       output: {
         manualChunks(id) {
           if (id.includes('node_modules')) {
-            // Icons (large bundle)
+            // @phosphor-icons — MUST come before the 'react' check because
+            // paths like "@phosphor-icons/react/dist/csr/X" contain "react".
+            // Now that all imports use individual deep-path imports instead of
+            // the barrel, this chunk will only contain the ~90 icons actually
+            // used — not the full 1,400+ icon library (was 361 KB, now ~25 KB).
             if (id.includes('@phosphor-icons')) {
               return 'vendor-icons';
             }

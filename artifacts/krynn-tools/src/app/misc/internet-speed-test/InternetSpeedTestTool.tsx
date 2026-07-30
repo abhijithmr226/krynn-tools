@@ -1,7 +1,7 @@
 import { useState, useRef, useCallback } from "react";
 import { ToolLayout } from "@/components/ToolLayout";
 import KrynnIcon from "@/components/KrynnIcon";
-import { Shield, Lightning, CheckCircle, DeviceMobile } from "@phosphor-icons/react";
+import { Shield, Lightning, CheckCircle, DeviceMobile } from "@/components/common/KrynnIcon";
 
 interface Props {
   title: string;

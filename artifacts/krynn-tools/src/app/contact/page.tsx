@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Envelope, ChatCenteredText, CheckCircle, Bug, Sparkle } from "@phosphor-icons/react";
+import { Envelope, ChatCenteredText, CheckCircle, Bug, Sparkle } from "@/components/common/KrynnIcon";
+
 
 export default function ContactPage() {
   const [name, setName] = useState("");

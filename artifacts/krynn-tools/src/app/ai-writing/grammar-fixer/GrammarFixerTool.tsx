@@ -1,6 +1,6 @@
 import { useState, useCallback } from "react";
 import { ToolLayout } from "@/components/ToolLayout";
-import { Shield, Lightning, CheckCircle, DeviceMobile } from "@phosphor-icons/react";
+import { Shield, Lightning, CheckCircle, DeviceMobile } from "@/components/common/KrynnIcon";
 
 interface Props {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;

@@ -16,7 +16,8 @@ import {
   CaretDown,
   Gear,
   TrendUp,
-} from "@phosphor-icons/react";
+} from "../common/KrynnIcon";
+
 
 const navCategories = [
   { name: "PDF Tools", slug: "pdf" },
