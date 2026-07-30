@@ -1,10 +1,8 @@
 import { useState, useMemo, useEffect, useRef, useCallback } from "react";
 import { Link } from "wouter";
 import { categories, getPopularTools, searchTools, tools } from "@/lib/tools";
-import { useTheme } from "@/lib/theme-provider";
 import KrynnIcon from "@/components/KrynnIcon";
 import AdSlot from "@/components/AdSlot";
-import TrustpilotBadge from "@/components/TrustpilotBadge";
 import {
   MagnifyingGlass,
   Star,
@@ -12,8 +10,8 @@ import {
   CheckCircle,
   Lock,
   Shield,
-  DeviceMobile,
   CaretRight,
+  CaretDown,
   X,
   ArrowRight,
   Sparkle,
@@ -23,20 +21,10 @@ function getToolCountForCategory(slug: string) {
   return tools.filter((t) => t.categorySlug === slug).length;
 }
 
-const FEATURES = [
-  { icon: Shield, title: "100% Private", desc: "Your files never leave your device. Zero server uploads, zero data collection.", color: "#10b981" },
-  { icon: Lightning, title: "Blazing Fast", desc: "All processing happens inside your browser. No server queues or waiting.", color: "#ef4444" },
-  { icon: Lock, title: "100% Free Forever", desc: "No paywalls, no premium tiers, no hidden limits. Every tool is free.", color: "#a855f7" },
-  { icon: CheckCircle, title: "No Signups", desc: "Start instantly without creating an account or providing an email.", color: "#3b82f6" },
-  { icon: Sparkle, title: "Zero File Limits", desc: "Process files of any size without artificial restrictions or watermarks.", color: "#f59e0b" },
-  { icon: DeviceMobile, title: "Works Anywhere", desc: "Fully responsive browser tools for desktop, tablet, and mobile devices.", color: "#06b6d4" },
-];
-
-const STATS = [
-  { value: "140+", label: "Free Tools" },
-  { value: "0", label: "Signups Needed" },
-  { value: "100%", label: "Private & Local" },
-  { value: "100%", label: "Free Forever" },
+const GUARANTEES = [
+  { icon: Shield, title: "100% In-Browser", desc: "Files process locally in WebAssembly. Zero uploads to external servers.", color: "#10b981" },
+  { icon: Lightning, title: "Instant Execution", desc: "No queue waiting or server latency. Immediate processing and downloads.", color: "#ef4444" },
+  { icon: Lock, title: "100% Free & Unlimited", desc: "No paywalls, hidden subscriptions, file size caps, or watermarks.", color: "#a855f7" },
 ];
 
 const POPULAR_SEARCH_TAGS = [
@@ -44,8 +32,30 @@ const POPULAR_SEARCH_TAGS = [
   "Resume Builder", "Image Upscaler", "Grammar Fixer", "File Converter",
 ];
 
+const FREQUENT_QUESTIONS = [
+  {
+    q: "Is Krynn Tools completely free to use?",
+    a: "Yes. Every tool on Krynn Tools is 100% free with no hidden fees, subscriptions, usage limits, or watermarks."
+  },
+  {
+    q: "Are my files uploaded to your servers?",
+    a: "No. All PDF processing, image editing, conversion, and developer utilities run client-side directly in your browser. Your files never leave your device."
+  },
+  {
+    q: "Do I need to create an account or sign up?",
+    a: "No signup or registration is required. You can use any tool instantly without providing an email address or password."
+  },
+  {
+    q: "What types of tools are available?",
+    a: "We offer 140+ tools spanning PDF manipulation, Image processing, Text editing, Developer utilities, Web design generators, Calculators, Security utilities, and AI Writing assistants."
+  },
+  {
+    q: "Does Krynn Tools work on mobile devices?",
+    a: "Yes. The entire site and all tools are fully responsive and optimized for mobile phones, tablets, and desktop computers."
+  }
+];
+
 export default function HomePage() {
-  const { dark } = useTheme();
   const [query, setQuery] = useState("");
   const searchRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
@@ -93,9 +103,8 @@ export default function HomePage() {
   return (
     <div className="overflow-x-hidden relative bg-background text-foreground">
 
-      {/* ═══════════ SECTION 1: HERO (Canvas Background) ═══════════ */}
-      <section className="py-12 sm:py-16 lg:py-20 relative overflow-hidden bg-background">
-        {/* Subtle background gradient glow */}
+      {/* ═══════════ SECTION 1: HERO ═══════════ */}
+      <section className="py-10 sm:py-14 lg:py-16 relative overflow-hidden bg-background">
         <div
           className="absolute pointer-events-none opacity-20 blur-[120px] -top-24 left-1/2 -translate-x-1/2 w-[600px] h-[350px] rounded-full"
           style={{ background: "radial-gradient(circle, var(--color-primary) 0%, transparent 70%)" }}
@@ -104,7 +113,7 @@ export default function HomePage() {
 
         <div className="container-app relative z-10 max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <div className="flex justify-center mb-5">
+          <div className="flex justify-center mb-4">
             <span className="badge badge-primary uppercase tracking-wider text-xs font-semibold badge-shimmer">
               <Star size={13} weight="fill" />
               140+ Free In-Browser Tools
@@ -118,17 +127,16 @@ export default function HomePage() {
           </h1>
 
           {/* Subtitle */}
-          <p className="text-muted-foreground mt-4 max-w-xl mx-auto text-sm sm:text-base md:text-lg leading-relaxed">
-            Complete collection of PDF, image, developer, converter, and AI writing tools. Everything processes privately inside your browser.
+          <p className="text-muted-foreground mt-3.5 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
+            Free collection of PDF, image, developer, converter, and AI writing tools. Everything processes privately inside your browser.
           </p>
 
-          {/* Trust badges */}
-          <div className="flex items-center justify-center gap-2 mt-6 max-w-full overflow-x-auto no-scrollbar py-1">
+          {/* Technical Trust Pillars */}
+          <div className="flex items-center justify-center gap-2 mt-5 max-w-full overflow-x-auto no-scrollbar py-1">
             {[
-              { Icon: Shield, label: "100% Private", sub: "No uploads" },
-              { Icon: Lightning, label: "Blazing Fast", sub: "Instant results" },
-              { Icon: CheckCircle, label: "Unlimited", sub: "No restrictions" },
-              { Icon: DeviceMobile, label: "Works Offline", sub: "Browser based" },
+              { Icon: Shield, label: "100% Client-Side", sub: "No Server Uploads" },
+              { Icon: Lightning, label: "Instant Execution", sub: "Zero Queue Wait" },
+              { Icon: CheckCircle, label: "No Signup", sub: "Free Forever" },
             ].map(({ Icon, label, sub }) => (
               <span key={label} className="inline-flex items-center gap-1.5 text-xs font-medium bg-muted/60 border border-border rounded-xl px-3 py-1.5 shrink-0">
                 <Icon size={14} weight="fill" className="text-primary shrink-0" />
@@ -139,7 +147,7 @@ export default function HomePage() {
           </div>
 
           {/* Search bar */}
-          <div className="relative max-w-2xl mx-auto mt-8 z-20" ref={searchRef}>
+          <div className="relative max-w-2xl mx-auto mt-7 z-20" ref={searchRef}>
             <MagnifyingGlass size={20} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
             <input
               ref={searchInputRef}
@@ -197,7 +205,7 @@ export default function HomePage() {
             )}
           </div>
 
-          {/* Popular Tag Cloud (8 high-intent tags) */}
+          {/* Clean Popular Tag Cloud */}
           <div className="flex flex-wrap items-center gap-2 justify-center mt-5 py-1">
             <span className="text-xs font-semibold text-muted-foreground mr-1">Popular:</span>
             {POPULAR_SEARCH_TAGS.map((tag) => (
@@ -224,7 +232,7 @@ export default function HomePage() {
           <span className="section-label">TOOL CATEGORIES</span>
           <h2 className="text-center">Browse 140+ Tools by Category</h2>
           <p className="text-center text-muted-foreground mt-2 mb-10 max-w-xl mx-auto text-sm">
-            Select a category to view all specialized browser utilities.
+            Select a category to explore all specialized browser utilities.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
@@ -238,7 +246,7 @@ export default function HomePage() {
                 >
                   <div>
                     <div
-                      className="w-12 h-12 rounded-xl flex items-center justify-center mb-4 transition-transform group-hover:scale-105"
+                      className="w-12 h-12 rounded-xl flex items-center justify-center mb-4 transition-transform group-hover:scale-105 shrink-0"
                       style={{ background: `${cat.color}15` }}
                     >
                       <KrynnIcon name={cat.icon} size={22} weight="duotone" color={cat.color} />
@@ -262,7 +270,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════ SECTION 3: POPULAR TOOLS (Canvas Background) ═══════════ */}
+      {/* ═══════════ SECTION 3: FEATURED TOOLS (Canvas Background) ═══════════ */}
       <section id="popular" className="section-spacing bg-background">
         <div className="container-app">
           <span className="section-label">FEATURED TOOLS</span>
@@ -294,7 +302,7 @@ export default function HomePage() {
                       </span>
                     </div>
                     <h3 className="font-bold text-base mb-2 group-hover:text-primary transition-colors text-foreground">{tool.name}</h3>
-                    <p className="text-xs text-muted-foreground leading-relaxed mb-6">{tool.description}</p>
+                    <p className="text-xs text-muted-foreground leading-relaxed line-clamp-2 overflow-hidden text-ellipsis mb-6">{tool.description}</p>
                   </div>
                   <span className="use-tool-link pt-3 border-t border-border/50">
                     Use Tool <ArrowRight size={13} weight="bold" className="arrow-icon" />
@@ -323,42 +331,28 @@ export default function HomePage() {
         <AdSlot position="in-content" />
       </div>
 
-      {/* ═══════════ SECTION 4: STATS (Surface Background) ═══════════ */}
-      <section className="py-10 bg-surface border-y border-border">
-        <div className="container-app">
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
-            {STATS.map((stat) => (
-              <div key={stat.label} className="p-4 rounded-xl border border-border/60 bg-card">
-                <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-primary">{stat.value}</div>
-                <div className="text-xs text-muted-foreground mt-1.5 font-medium">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════ SECTION 5: WHY KRYNN TOOLS (Canvas Background) ═══════════ */}
-      <section className="section-spacing bg-background">
+      {/* ═══════════ SECTION 4: TECHNICAL PRIVACY GUARANTEES (Surface Background) ═══════════ */}
+      <section className="section-spacing bg-surface border-y border-border">
         <div className="container-app max-w-5xl mx-auto">
-          <span className="section-label">WHY KRYNN TOOLS</span>
+          <span className="section-label">TECHNICAL GUARANTEES</span>
           <h2 className="text-center">Built for Speed & Privacy</h2>
           <p className="text-center text-muted-foreground mt-2 mb-10 max-w-2xl mx-auto text-sm">
             Every tool is engineered to run client-side for maximum performance and confidentiality.
           </p>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {FEATURES.map((f) => {
-              const Icon = f.icon;
+          <div className="grid sm:grid-cols-3 gap-5">
+            {GUARANTEES.map((g) => {
+              const Icon = g.icon;
               return (
-                <div key={f.title} className="p-6 rounded-2xl border border-border bg-card hover:border-primary/20 transition-all duration-200">
+                <div key={g.title} className="p-6 rounded-2xl border border-border bg-card hover:border-primary/20 transition-all duration-200">
                   <div
                     className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
-                    style={{ background: `${f.color}15` }}
+                    style={{ background: `${g.color}15` }}
                   >
-                    <Icon size={24} weight="duotone" color={f.color} />
+                    <Icon size={24} weight="duotone" color={g.color} />
                   </div>
-                  <h3 className="font-bold text-base mb-2 text-foreground">{f.title}</h3>
-                  <p className="text-xs text-muted-foreground leading-relaxed">{f.desc}</p>
+                  <h3 className="font-bold text-base mb-2 text-foreground">{g.title}</h3>
+                  <p className="text-xs text-muted-foreground leading-relaxed">{g.desc}</p>
                 </div>
               );
             })}
@@ -366,73 +360,48 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════ SECTION 6: TESTIMONIALS (Surface Background) ═══════════ */}
-      <section className="section-spacing bg-surface border-y border-border">
-        <div className="container-app max-w-5xl mx-auto">
-          <span className="section-label">USER TESTIMONIALS</span>
-          <h2 className="text-center mb-2">Loved by Developers & Professionals</h2>
-          <p className="text-center text-muted-foreground mb-10 text-sm max-w-xl mx-auto">
-            What people say about using Krynn Tools for everyday file tasks.
+      {/* ═══════════ SECTION 5: FREQUENTLY ASKED QUESTIONS (Canvas Background) ═══════════ */}
+      <section className="section-spacing bg-background">
+        <div className="container-app max-w-3xl mx-auto">
+          <span className="section-label">FAQ</span>
+          <h2 className="text-center mb-2">Frequently Asked Questions</h2>
+          <p className="text-center text-muted-foreground mb-8 text-sm">
+            Everything you need to know about using Krynn Tools.
           </p>
 
-          <div className="grid md:grid-cols-3 gap-5 mb-8">
-            {[
-              {
-                quote: "The PDF compressor and Merger are lifesavers. No file size limits and zero wait time because it runs right in my browser.",
-                author: "Sarah M.",
-                role: "Graduate Researcher",
-                initials: "SM",
-                color: "#3b82f6",
-              },
-              {
-                quote: "JSON Formatter and Base64 encoder are permanently pinned in my browser tabs. Lightning fast and completely private.",
-                author: "Alex K.",
-                role: "Full-Stack Developer",
-                initials: "AK",
-                color: "#ef4444",
-              },
-              {
-                quote: "I use the background remover and image resizer for e-commerce product photos. Instant cutouts without expensive subscriptions.",
-                author: "Elena R.",
-                role: "E-Commerce Founder",
-                initials: "ER",
-                color: "#10b981",
-              },
-            ].map((t) => (
-              <div key={t.author} className="p-6 rounded-2xl border border-border bg-card flex flex-col justify-between hover:-translate-y-1 transition-all duration-200">
-                <div>
-                  <div className="flex gap-1 mb-4">
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <Star key={i} size={15} weight="fill" className="text-yellow-400" />
-                    ))}
-                  </div>
-                  <blockquote className="text-xs sm:text-sm text-foreground leading-relaxed mb-6">
-                    &ldquo;{t.quote}&rdquo;
-                  </blockquote>
-                </div>
-                <div className="flex items-center gap-3 pt-4 border-t border-border">
-                  <div
-                    className="w-8 h-8 rounded-full flex items-center justify-center font-bold text-xs shrink-0"
-                    style={{ background: `${t.color}20`, color: t.color }}
-                  >
-                    {t.initials}
-                  </div>
-                  <div>
-                    <div className="font-semibold text-xs text-foreground">{t.author}</div>
-                    <div className="text-[11px] text-muted-foreground">{t.role}</div>
-                  </div>
-                </div>
-              </div>
+          <div className="space-y-3">
+            {FREQUENT_QUESTIONS.map((item, idx) => (
+              <details key={idx} className="group border border-border rounded-2xl p-4 bg-card transition-all [&[open]]:border-primary/30">
+                <summary className="cursor-pointer font-bold text-sm sm:text-base flex justify-between items-center text-foreground select-none">
+                  {item.q}
+                  <CaretDown size={16} className="text-muted-foreground group-open:rotate-180 transition-transform shrink-0 ml-2" />
+                </summary>
+                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed mt-3 pt-3 border-t border-border/50">
+                  {item.a}
+                </p>
+              </details>
             ))}
           </div>
 
-          <div className="flex justify-center">
-            <TrustpilotBadge className="justify-center" />
-          </div>
+          {/* FAQPage JSON-LD Schema */}
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: FREQUENT_QUESTIONS.map((faq) => ({
+                  "@type": "Question",
+                  name: faq.q,
+                  acceptedAnswer: { "@type": "Answer", text: faq.a },
+                })),
+              }),
+            }}
+          />
         </div>
       </section>
 
-      {/* ═══════════ SECTION 7: CTA BAND (Brand Accent) ═══════════ */}
+      {/* ═══════════ SECTION 6: CTA BAND (Brand Accent) ═══════════ */}
       <section className="band-brand section-spacing relative overflow-hidden">
         <div className="absolute w-[400px] h-[400px] rounded-full bg-white/5 -top-24 -right-24 pointer-events-none" aria-hidden="true" />
         <div className="container-app relative text-center max-w-2xl mx-auto">
