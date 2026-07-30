@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-07-30T12:33:15.575Z",
-  "totalArticles": 130,
+  "lastUpdated": "2026-07-30T12:35:23.985Z",
+  "totalArticles": 131,
   "articles": [
+    {
+      "id": "e35cba800698",
+      "slug": "amazons-short-story-collections-are-one-of-the-best-reasons-to-own-a-kindle",
+      "title": "Amazon’s short story collections are one of the best reasons to own a Kindle",
+      "summary": "Over the last few years, I've gradually shifted away from ebooks. It's been part of a general return to physical media, an attempt to create a deeper sense of ownership over the art I love and collect. A Kindle is obviously more convenient than a paperback: It's tiny, holds a huge library, and you c",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/972612/amazons-kindle-short-stories",
+      "publishedAt": "2026-07-30T08:30:00-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 1,
+      "image": "https://www.theverge.com/tech/972612/amazons-kindle-short-stories"
+    },
     {
       "id": "e44c1d1d2fa1",
       "slug": "onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise",

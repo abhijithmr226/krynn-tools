@@ -7,7 +7,7 @@
     <link>https://www.krynntools.online/trending-news</link>
     <description>Latest trending news in technology, AI, and cybersecurity. Curated from trusted sources, updated automatically.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 30 Jul 2026 12:33:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 30 Jul 2026 12:35:39 GMT</lastBuildDate>
     <atom:link href="https://www.krynntools.online/trending-news/rss.xml" rel="self" type="application/rss+xml" />
     <generator>Krynn Tools News Aggregator</generator>
     <image>
@@ -15,6 +15,18 @@
       <title>Krynn Tools</title>
       <link>https://www.krynntools.online</link>
     </image>
+    <item>
+      <title>Amazon’s short story collections are one of the best reasons to own a Kindle</title>
+      <link>https://www.krynntools.online/trending-news/amazons-short-story-collections-are-one-of-the-best-reasons-to-own-a-kindle</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/amazons-short-story-collections-are-one-of-the-best-reasons-to-own-a-kindle</guid>
+      <description>Over the last few years, I&apos;ve gradually shifted away from ebooks. It&apos;s been part of a general return to physical media, an attempt to create a deeper sense of ownership over the art I love and collect. A Kindle is obviously more convenient than a paperback: It&apos;s tiny, holds a huge library, and you c</description>
+      <dc:creator>The Verge</dc:creator>
+      <pubDate>Thu, 30 Jul 2026 12:30:00 GMT</pubDate>
+        <category>technology</category>
+        <category>the-verge</category>
+      <category>Technology</category>
+      <source url="https://www.theverge.com/tech/972612/amazons-kindle-short-stories">The Verge</source>
+    </item>
     <item>
       <title>Onyx Security Raises $113 Million to Control AI Agents in the Enterprise</title>
       <link>https://www.krynntools.online/trending-news/onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise</link>
@@ -602,18 +614,6 @@
         <category>hacker-news</category>
       <category>Open Source</category>
       <source url="https://noelo.org/blog/kuna-release/">Hacker News</source>
-    </item>
-    <item>
-      <title>Logic for Programmers</title>
-      <link>https://www.krynntools.online/trending-news/logic-for-programmers</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/logic-for-programmers</guid>
-      <description>Article URL: https://logicforprogrammers.com/ Comments URL: https://news.ycombinator.com/item?id=49104937 Points: 143 # Comments: 27</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 00:51:39 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://logicforprogrammers.com/">Hacker News</source>
     </item>
   </channel>
 </rss>
