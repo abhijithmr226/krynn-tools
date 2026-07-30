@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-07-30T12:35:23.985Z",
-  "totalArticles": 131,
+  "lastUpdated": "2026-07-30T12:41:44.290Z",
+  "totalArticles": 132,
   "articles": [
     {
       "id": "e35cba800698",
@@ -49,6 +49,22 @@
       ],
       "readTime": 1,
       "image": ""
+    },
+    {
+      "id": "97aec3fde336",
+      "slug": "the-download-tricking-llms-and-reviving-geothermal-plants",
+      "title": "The Download: tricking LLMs, and reviving geothermal plants",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A fundamental flaw leaves LLMs strikingly vulnerable to attack It is impossible to make large language models fully secure against hacks because of a fundamental ",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/07/30/1140936/the-download-tricking-llms-reviving-geothermal/",
+      "publishedAt": "Thu, 30 Jul 2026 12:10:00 +0000",
+      "category": "AI",
+      "tags": [
+        "ai",
+        "mit-technology-review"
+      ],
+      "readTime": 6,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/Helsing_CA-1_Europa_design_study_2.jpg?w=840"
     },
     {
       "id": "13972eb22f36",

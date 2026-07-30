@@ -23,15 +23,20 @@ export default function Footer() {
 
           {/* Tools */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-4">Tools</h3>
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-4">Categories</h3>
             <ul className="space-y-2.5">
-              {categories.map((cat) => (
+              {categories.slice(0, 6).map((cat) => (
                 <li key={cat.slug}>
                   <Link href={`/${cat.slug}`} className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200">
                     {cat.name}
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link href="/#categories" className="text-xs font-semibold text-primary hover:underline">
+                  View All Categories →
+                </Link>
+              </li>
             </ul>
           </div>
 

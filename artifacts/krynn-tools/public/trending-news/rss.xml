@@ -7,7 +7,7 @@
     <link>https://www.krynntools.online/trending-news</link>
     <description>Latest trending news in technology, AI, and cybersecurity. Curated from trusted sources, updated automatically.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 30 Jul 2026 12:35:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 30 Jul 2026 12:42:03 GMT</lastBuildDate>
     <atom:link href="https://www.krynntools.online/trending-news/rss.xml" rel="self" type="application/rss+xml" />
     <generator>Krynn Tools News Aggregator</generator>
     <image>
@@ -50,6 +50,18 @@
         <category>securityweek</category>
       <category>Cybersecurity</category>
       <source url="https://www.securityweek.com/danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale/">SecurityWeek</source>
+    </item>
+    <item>
+      <title>The Download: tricking LLMs, and reviving geothermal plants</title>
+      <link>https://www.krynntools.online/trending-news/the-download-tricking-llms-and-reviving-geothermal-plants</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/the-download-tricking-llms-and-reviving-geothermal-plants</guid>
+      <description>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A fundamental flaw leaves LLMs strikingly vulnerable to attack It is impossible to make large language models fully secure against hacks because of a fundamental </description>
+      <dc:creator>MIT Technology Review</dc:creator>
+      <pubDate>Thu, 30 Jul 2026 12:10:00 GMT</pubDate>
+        <category>ai</category>
+        <category>mit-technology-review</category>
+      <category>AI</category>
+      <source url="https://www.technologyreview.com/2026/07/30/1140936/the-download-tricking-llms-reviving-geothermal/">MIT Technology Review</source>
     </item>
     <item>
       <title>Mbodi AI (YC P25) Is Hiring Robotics/Research Engineers</title>
@@ -602,18 +614,6 @@
         <category>wired</category>
       <category>Technology</category>
       <source url="https://www.wired.com/story/dyson-cordless-vacuum-promo-code/">WIRED</source>
-    </item>
-    <item>
-      <title>Kuna: Decompiler Development in the Age of Coding Agents</title>
-      <link>https://www.krynntools.online/trending-news/kuna-decompiler-development-in-the-age-of-coding-agents</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/kuna-decompiler-development-in-the-age-of-coding-agents</guid>
-      <description>Article URL: https://noelo.org/blog/kuna-release/ Comments URL: https://news.ycombinator.com/item?id=49105563 Points: 50 # Comments: 10</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 02:41:16 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://noelo.org/blog/kuna-release/">Hacker News</source>
     </item>
   </channel>
 </rss>

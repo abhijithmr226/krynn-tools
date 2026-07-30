@@ -38,6 +38,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.krynntools.online/trending-news/the-download-tricking-llms-and-reviving-geothermal-plants</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Krynn Tools</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:title>The Download: tricking LLMs, and reviving geothermal plants</news:title>
+      <news:publication_date>2026-07-30T12:10:00.000Z</news:publication_date>
+      <news:keywords>ai, mit-technology-review, AI</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/trending-news/mbodi-ai-yc-p25-is-hiring-roboticsresearch-engineers</loc>
     <news:news>
       <news:publication>
