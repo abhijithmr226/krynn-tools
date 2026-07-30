@@ -59,7 +59,7 @@ import { ListDashes }            from "@phosphor-icons/react/dist/csr/ListDashes
 import { ArrowsDownUp }          from "@phosphor-icons/react/dist/csr/ArrowsDownUp";
 import { ArrowsVertical }        from "@phosphor-icons/react/dist/csr/ArrowsVertical";
 import { ListBullets }           from "@phosphor-icons/react/dist/csr/ListBullets";
-import { Link }                  from "@phosphor-icons/react/dist/csr/Link";
+import { Link as LinkIcon }          from "@phosphor-icons/react/dist/csr/Link";
 import { Shuffle }               from "@phosphor-icons/react/dist/csr/Shuffle";
 import { GitFork }               from "@phosphor-icons/react/dist/csr/GitFork";
 import { Code }                  from "@phosphor-icons/react/dist/csr/Code";
@@ -203,7 +203,7 @@ const ICON_MAP: Record<string, Icon> = {
   ArrowUpDown:     ArrowsDownUp,
   Space:           ArrowsVertical,
   ListOrdered:     ListBullets,
-  Link,
+  LinkIcon,
   AlignLeft,
   Shuffle,
   GitCompare:      GitFork,
@@ -277,7 +277,7 @@ const ICON_MAP: Record<string, Icon> = {
 
   // ── Misc ─────────────────────────────────────────────────────
   Dice:            DiceFive,
-  DiceFive,
+  Link:            LinkIcon,
   Coin,
   Sparkles:        Sparkle,
   SortAscending:   ArrowsDownUp,
