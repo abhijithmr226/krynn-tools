@@ -1,0 +1,10 @@
+node_modules
+.git
+.local
+.migration-backup
+.agents
+artifacts/krynn-tools/node_modules
+artifacts/krynn-tools/dist
+artifacts/krynn-tools/tsconfig.tsbuildinfo
+*.log
+*.tmp
