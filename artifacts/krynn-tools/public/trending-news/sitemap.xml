@@ -2,6 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.krynntools.online/trending-news/onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Krynn Tools</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:title>Onyx Security Raises $113 Million to Control AI Agents in the Enterprise</news:title>
+      <news:publication_date>2026-07-30T12:29:03.000Z</news:publication_date>
+      <news:keywords>cybersecurity, securityweek, Cybersecurity</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/trending-news/danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale</loc>
     <news:news>
       <news:publication>
@@ -1547,18 +1559,6 @@
       <news:title>Mate Security Raises $35 Million for Agentic SOC</news:title>
       <news:publication_date>2026-07-29T12:47:13.000Z</news:publication_date>
       <news:keywords>cybersecurity, securityweek, Cybersecurity</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/festival-must-haves-field-tested-at-lost-lands-and-electric-forest</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Krynn Tools</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:title>Festival Must-Haves, Field-Tested at Lost Lands and Electric Forest</news:title>
-      <news:publication_date>2026-07-29T12:33:00.000Z</news:publication_date>
-      <news:keywords>technology, wired, Technology</news:keywords>
     </news:news>
   </url>
 </urlset>

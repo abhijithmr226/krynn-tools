@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-07-30T12:28:18.730Z",
+  "lastUpdated": "2026-07-30T12:33:15.575Z",
   "totalArticles": 130,
   "articles": [
+    {
+      "id": "e44c1d1d2fa1",
+      "slug": "onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise",
+      "title": "Onyx Security Raises $113 Million to Control AI Agents in the Enterprise",
+      "summary": "The Series B funding round brings the total raised by Onyx Security to $153 million. The post Onyx Security Raises $113 Million to Control AI Agents in the Enterprise appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise/",
+      "publishedAt": "Thu, 30 Jul 2026 12:29:03 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
     {
       "id": "99bf63b6db4a",
       "slug": "danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale",
@@ -2062,22 +2078,6 @@
       "tags": [
         "cybersecurity",
         "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "e43b8174977d",
-      "slug": "festival-must-haves-field-tested-at-lost-lands-and-electric-forest",
-      "title": "Festival Must-Haves, Field-Tested at Lost Lands and Electric Forest",
-      "summary": "Our field-tested gear includes power banks, electrolytes, outdoor blankets, earplugs, and more.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/best-festival-gear/",
-      "publishedAt": "Wed, 29 Jul 2026 12:33:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
       ],
       "readTime": 1,
       "image": ""

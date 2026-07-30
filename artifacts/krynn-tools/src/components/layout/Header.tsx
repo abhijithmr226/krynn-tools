@@ -137,7 +137,7 @@ export default function Header() {
                   />
                 </Link>
                 {hoveredNav === cat.slug && (
-                  <div className="absolute top-full left-0 mt-1 w-56 rounded-xl border border-border bg-card shadow-xl z-50 py-2 overflow-hidden">
+                  <div className="absolute top-full left-0 mt-1 w-56 rounded-xl border border-border bg-card shadow-2xl z-[100] py-2 overflow-hidden">
                     {tools
                       .filter((t) => t.categorySlug === cat.slug)
                       .slice(0, 6)
@@ -205,7 +205,7 @@ export default function Header() {
                 />
               </button>
               {moreOpen && (
-                <div className="absolute top-full left-0 mt-1 w-56 rounded-xl border border-border bg-card shadow-xl z-50 py-2 overflow-hidden">
+                <div className="absolute top-full left-0 mt-1 w-56 rounded-xl border border-border bg-card shadow-2xl z-[100] py-2 overflow-hidden">
                   {moreCategories.map((c) => (
                     <Link
                       key={c.slug}

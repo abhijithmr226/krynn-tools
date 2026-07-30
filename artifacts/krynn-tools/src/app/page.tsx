@@ -178,33 +178,34 @@ export default function HomePage() {
           </div>
 
           {/* Search bar */}
-          <div className="animate-fade-up relative max-w-2xl mx-auto mt-8 z-30" style={{ animationDelay: "220ms" }} ref={searchRef}>
-            <MagnifyingGlass size={22} className="absolute left-4.5 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
+          <div className="animate-fade-up relative max-w-2xl mx-auto mt-8 z-20" style={{ animationDelay: "220ms" }} ref={searchRef}>
+            <MagnifyingGlass size={20} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
             <input
               ref={searchInputRef}
               type="text"
-              placeholder="Search 140+ tools... (e.g. compress pdf, remove bg, json format, qr code)"
+              placeholder="Search 140+ free tools..."
               aria-label="Search tools"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={handleKeyDown}
-              className="w-full pl-13 pr-28 py-4 sm:py-4.5 rounded-2xl bg-card border border-border text-sm sm:text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-all shadow-xl"
+              className="w-full pl-11 pr-14 sm:pr-16 py-3.5 sm:py-4 rounded-2xl bg-card border border-border text-sm sm:text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-all shadow-xl"
             />
-            {query && (
+            {query ? (
               <button
                 onClick={() => setQuery("")}
-                className="absolute right-20 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
-                aria-label="Clear"
+                className="absolute right-3.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-lg bg-muted hover:bg-border text-muted-foreground hover:text-foreground flex items-center justify-center transition-colors"
+                aria-label="Clear search"
               >
-                <X size={18} />
+                <X size={15} weight="bold" />
               </button>
+            ) : (
+              <kbd
+                onClick={() => searchInputRef.current?.focus()}
+                className="absolute right-3.5 top-1/2 -translate-y-1/2 hidden md:inline-flex items-center gap-0.5 px-2 py-0.5 rounded-lg bg-muted border border-border text-[11px] font-mono text-muted-foreground cursor-pointer hover:border-primary/40 transition-colors"
+              >
+                ⌘K
+              </kbd>
             )}
-            <kbd
-              onClick={() => searchInputRef.current?.focus()}
-              className="absolute right-4 top-1/2 -translate-y-1/2 hidden md:inline-flex items-center gap-0.5 px-2.5 py-1 rounded-lg bg-muted border border-border text-[11px] font-mono text-muted-foreground cursor-pointer hover:border-primary/40 transition-colors"
-            >
-              ⌘K
-            </kbd>
             {results.length > 0 && (
               <div className="absolute top-full mt-2 w-full text-left rounded-2xl border border-border bg-card overflow-hidden shadow-2xl z-50">
                 {results.slice(0, 8).map((tool) => {
