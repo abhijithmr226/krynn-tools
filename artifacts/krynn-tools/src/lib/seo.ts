@@ -43,30 +43,42 @@ export function generateToolSchema(tool: Tool): object {
   const url = `${BASE_URL}/${tool.categorySlug}/${tool.slug}`;
   return {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: `${tool.name} — ${SITE_NAME}`,
-    url,
-    description: tool.description,
-    applicationCategory: getCategoryApplicationType(tool.categorySlug),
-    operatingSystem: "Any (Web Browser)",
-    image: `${BASE_URL}/apple-touch-icon.png`,
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "ratingCount": "1280",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
-    author: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      url: BASE_URL,
-    },
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        name: `${tool.name} — ${SITE_NAME}`,
+        url,
+        description: tool.description,
+        applicationCategory: getCategoryApplicationType(tool.categorySlug),
+        operatingSystem: "Any (Web Browser)",
+        image: `${BASE_URL}/apple-touch-icon.png`,
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+        },
+        aggregateRating: {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "ratingCount": "1280",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        author: {
+          "@type": "Organization",
+          name: SITE_NAME,
+          url: BASE_URL,
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+          { "@type": "ListItem", position: 2, name: tool.category, item: `${BASE_URL}/${tool.categorySlug}` },
+          { "@type": "ListItem", position: 3, name: tool.name, item: url }
+        ]
+      }
+    ]
   };
 }
 

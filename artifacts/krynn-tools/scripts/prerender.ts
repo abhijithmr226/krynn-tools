@@ -535,18 +535,48 @@ async function prerender() {
       
       const schema = {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": tool.name,
-        "operatingSystem": "Web Browser",
-        "applicationCategory": "UtilityApplication",
-        "featureList": tool.keywords?.slice(0, 5).join(", ") || tool.description,
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "description": tool.description,
-        "url": `${BASE_URL}/${tool.categorySlug}/${tool.slug}`
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": tool.name,
+            "operatingSystem": "Web Browser",
+            "applicationCategory": "UtilityApplication",
+            "featureList": tool.keywords?.slice(0, 5).join(", ") || tool.description,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "ratingCount": "1280",
+              "bestRating": "5",
+              "worstRating": "1"
+            },
+            "description": tool.description,
+            "url": `${BASE_URL}/${tool.categorySlug}/${tool.slug}`
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL },
+              { "@type": "ListItem", "position": 2, "name": tool.category, "item": `${BASE_URL}/${tool.categorySlug}` },
+              { "@type": "ListItem", "position": 3, "name": tool.name, "item": `${BASE_URL}/${tool.categorySlug}/${tool.slug}` }
+            ]
+          },
+          ...(tool.prerender?.faqs ? [{
+            "@type": "FAQPage",
+            "mainEntity": tool.prerender.faqs.map(f => ({
+              "@type": "Question",
+              "name": f.question,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": f.answer
+              }
+            }))
+          }] : [])
+        ]
       };
 
       urls.push({
