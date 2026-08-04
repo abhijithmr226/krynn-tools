@@ -75,3 +75,8 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
 
   throw new Error(clientErrors.join(" | ") || "AI generation failed. Check browser DevTools console.");
 }
+
+if (typeof window !== "undefined") {
+  (window as any).generateAIContent = generateAIContent;
+}
+

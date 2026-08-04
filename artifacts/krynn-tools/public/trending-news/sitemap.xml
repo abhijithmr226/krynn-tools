@@ -1381,16 +1381,4 @@
       <news:keywords>technology, wired, Technology</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/russian-state-apt-linked-to-recent-public-wi-fi-gateway-hacking</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Krynn Tools</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:title>Russian State APT Linked to Recent Public Wi-Fi Gateway Hacking</news:title>
-      <news:publication_date>2026-08-03T09:17:37.000Z</news:publication_date>
-      <news:keywords>cybersecurity, securityweek, Cybersecurity</news:keywords>
-    </news:news>
-  </url>
 </urlset>

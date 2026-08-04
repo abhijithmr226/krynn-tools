@@ -1,4 +1,5 @@
 import { createRoot } from 'react-dom/client';
+import '@/lib/ai-client';
 
 import App from './App';
 
