@@ -49,7 +49,7 @@ export default function SearchPage() {
         <form onSubmit={handleSubmit} className="relative max-w-2xl mx-auto">
           <MagnifyingGlass
             size={20}
-            className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none"
+            className="absolute left-4.5 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none"
           />
           <input
             type="text"
@@ -57,7 +57,7 @@ export default function SearchPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             autoFocus
-            className="w-full pl-12 pr-12 py-4 rounded-2xl bg-card border border-border text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-all shadow-xl"
+            className="w-full pl-[52px] pr-12 py-4 rounded-2xl bg-card border border-border text-base text-foreground placeholder:text-muted-foreground focus:border-primary/60 focus:ring-4 focus:ring-primary/10 focus:outline-none transition-all shadow-xl"
           />
           {query && (
             <button
