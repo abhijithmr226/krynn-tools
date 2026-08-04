@@ -11,16 +11,19 @@ interface VercelResponse {
   end(): void;
 }
 
+/**
+ * NVIDIA NIM GLM-5.2 API Handler
+ * Base URL: https://integrate.api.nvidia.com/v1/chat/completions
+ * Model ID: z-ai/glm-5.2
+ */
 const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
-const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
-
-const DEFAULT_NVIDIA_KEY = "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";
+const DEFAULT_NVIDIA_KEY = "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";
 const PRIMARY_MODEL = "z-ai/glm-5.2";
 
-const FREE_MODELS = [
-  "meta-llama/llama-3.3-70b-instruct:free",
-  "qwen/qwen-2.5-72b-instruct:free",
-  "google/gemini-2.0-flash-exp:free",
+const BACKUP_MODELS = [
+  "z-ai/glm-5.2",
+  "meta/llama-3.3-70b-instruct",
+  "nvidia/llama-3.1-nemotron-70b-instruct",
 ];
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
@@ -34,7 +37,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   if (req.method === "GET") {
-    res.status(200).json({ status: "online", model: PRIMARY_MODEL, endpoint: NVIDIA_URL });
+    res.status(200).json({ status: "online", engine: "NVIDIA NIM", model: PRIMARY_MODEL });
     return;
   }
 
@@ -58,6 +61,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return;
   }
 
+  const apiKey = process.env["NVIDIA_API_KEY"] || DEFAULT_NVIDIA_KEY;
+
   const messages: Array<{ role: string; content: string }> = [];
   if (systemInstruction) {
     messages.push({ role: "system", content: systemInstruction });
@@ -66,76 +71,44 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   let errors: string[] = [];
 
-  // 1. NVIDIA NIM GLM-5.2 Engine
-  const nvidiaKey = process.env["NVIDIA_API_KEY"] || DEFAULT_NVIDIA_KEY;
-  try {
-    const nvidiaRes = await fetch(NVIDIA_URL, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${nvidiaKey}`,
-      },
-      body: JSON.stringify({
-        model: PRIMARY_MODEL,
-        messages,
-        temperature: 0.7,
-        max_tokens: 2048,
-      }),
-    });
-
-    const resText = await nvidiaRes.text();
-    if (nvidiaRes.ok) {
-      let data: any;
-      try { data = JSON.parse(resText); } catch {}
-      const text = data?.choices?.[0]?.message?.content;
-      if (text) {
-        res.status(200).json({ text, engine: `nvidia/${PRIMARY_MODEL}` });
-        return;
-      }
-    } else {
-      errors.push(`NVIDIA GLM-5.2 [HTTP ${nvidiaRes.status}]: ${resText.slice(0, 100)}`);
-    }
-  } catch (err: any) {
-    errors.push(`NVIDIA Exception: ${err?.message || err}`);
-  }
-
-  // 2. OpenRouter Free Models Fallback
-  const openrouterKey = process.env["OPENROUTER_API_KEY"];
-  for (const model of FREE_MODELS) {
+  for (const model of BACKUP_MODELS) {
     try {
-      const headers: Record<string, string> = {
-        "Content-Type": "application/json",
-        "HTTP-Referer": "https://krynntools.online",
-        "X-Title": "Krynn Tools",
-      };
-      if (openrouterKey) {
-        headers["Authorization"] = `Bearer ${openrouterKey}`;
-      }
-
-      const orRes = await fetch(OPENROUTER_URL, {
+      console.log(`[NVIDIA NIM] Requesting model: ${model}`);
+      const nvidiaRes = await fetch(NVIDIA_URL, {
         method: "POST",
-        headers,
-        body: JSON.stringify({ model, messages, temperature: 0.7 }),
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          model,
+          messages,
+          temperature: 0.7,
+          max_tokens: 2048,
+        }),
       });
 
-      const orText = await orRes.text();
-      if (orRes.ok) {
+      const responseText = await nvidiaRes.text();
+      console.log(`[NVIDIA NIM ${model}] Status: ${nvidiaRes.status}`);
+
+      if (nvidiaRes.ok) {
         let data: any;
-        try { data = JSON.parse(orText); } catch {}
+        try { data = JSON.parse(responseText); } catch {}
         const text = data?.choices?.[0]?.message?.content;
         if (text) {
-          res.status(200).json({ text, engine: model });
+          res.status(200).json({ text, engine: `nvidia/${model}` });
           return;
         }
       } else {
-        errors.push(`OpenRouter ${model} [HTTP ${orRes.status}]: ${orText.slice(0, 80)}`);
+        errors.push(`[${model} HTTP ${nvidiaRes.status}]: ${responseText.slice(0, 150)}`);
       }
     } catch (err: any) {
-      errors.push(`OpenRouter ${model} Exception: ${err?.message || err}`);
+      console.error(`[NVIDIA NIM ${model} Exception]:`, err);
+      errors.push(`[${model} Exception]: ${err?.message || err}`);
     }
   }
 
   res.status(500).json({
-    error: `AI Generation Service Busy. Trace: ${errors.join(" | ")}`,
+    error: `NVIDIA GLM-5.2 API Error. Trace: ${errors.join(" | ")}`,
   });
 }

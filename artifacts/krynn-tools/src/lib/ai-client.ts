@@ -1,68 +1,18 @@
 /**
- * Krynn Tools AI Client
- * Puter.js Keyless AI + Serverless Backend Engine
+ * Krynn Tools AI Client — NVIDIA NIM Engine
+ * Model: z-ai/glm-5.2
  */
 
-declare global {
-  interface Window {
-    puter?: {
-      ai: {
-        chat: (prompt: string, options?: { model?: string }) => Promise<any>;
-      };
-    };
-    generateAIContent?: typeof generateAIContent;
-  }
-}
-
-async function ensurePuterLoaded(): Promise<boolean> {
-  if (typeof window === "undefined") return false;
-  if (window.puter?.ai) return true;
-
-  if (!document.querySelector('script[src="https://js.puter.com/v2/"]')) {
-    const script = document.createElement("script");
-    script.src = "https://js.puter.com/v2/";
-    script.async = true;
-    document.head.appendChild(script);
-  }
-
-  // Poll for up to 3000ms for puter.ai to initialize
-  for (let i = 0; i < 30; i++) {
-    if (window.puter?.ai) return true;
-    await new Promise((res) => setTimeout(res, 100));
-  }
-  return !!window.puter?.ai;
-}
+const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
+const NVIDIA_KEY = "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";
+const MODEL_ID = "z-ai/glm-5.2";
 
 export async function generateAIContent(prompt: string, systemInstruction?: string): Promise<string> {
-  console.log("🚀 [AI Engine] Generating content for prompt:", prompt.slice(0, 50));
-  let trace: string[] = [];
+  console.log("🚀 [NVIDIA GLM-5.2] Generating AI content...");
+  let errors: string[] = [];
 
-  // 1. Try Puter.js Free Browser Engine (GPT-4o-mini / Keyless / Instant)
+  // 1. Primary Engine: Serverless Backend Route (/api/ai)
   try {
-    const loaded = await ensurePuterLoaded();
-    if (loaded && window.puter?.ai) {
-      console.log("📡 [AI Engine] Executing Puter.js client chat...");
-      const fullPrompt = systemInstruction
-        ? `[System Directive: ${systemInstruction}]\n\nUser Prompt: ${prompt}`
-        : prompt;
-
-      const res = await window.puter.ai.chat(fullPrompt, { model: "gpt-4o-mini" });
-      const text = typeof res === "string" ? res : res?.text || res?.message?.content || res?.toString();
-      if (text && text.trim()) {
-        console.log("✅ [AI Engine] Puter.js generation successful!");
-        return text.trim();
-      }
-    } else {
-      trace.push("Puter script not ready within timeout");
-    }
-  } catch (err: any) {
-    console.warn("⚠️ [AI Engine] Puter.js failed:", err);
-    trace.push(`Puter AI: ${err?.message || err}`);
-  }
-
-  // 2. Try Vercel Serverless Backend (/api/ai)
-  try {
-    console.log("📡 [AI Engine] Calling /api/ai serverless backend...");
     const response = await fetch("/api/ai", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -74,22 +24,60 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
       let data: any;
       try { data = JSON.parse(responseText); } catch {}
       if (data?.text) {
-        console.log("✅ [AI Engine] Serverless /api/ai generation successful!");
+        console.log("✅ [NVIDIA GLM-5.2] Backend generation successful!");
         return data.text;
       }
     } else {
-      trace.push(`Backend /api/ai [HTTP ${response.status}]: ${responseText.slice(0, 100)}`);
+      errors.push(`Backend /api/ai [HTTP ${response.status}]: ${responseText.slice(0, 150)}`);
     }
   } catch (err: any) {
-    console.warn("⚠️ [AI Engine] /api/ai failed:", err);
-    trace.push(`Backend /api/ai: ${err?.message || err}`);
+    errors.push(`Backend /api/ai Exception: ${err?.message || err}`);
   }
 
-  const errString = trace.join(" | ");
-  console.error("❌ [AI Engine Error]:", errString);
-  throw new Error(`AI generation currently busy. Please click generate again. (Details: ${errString})`);
+  // 2. Direct Browser Fetch Fallback to NVIDIA NIM API (GLM-5.2)
+  try {
+    console.log("📡 [NVIDIA GLM-5.2] Direct browser fetch to NVIDIA NIM API...");
+    const messages: Array<{ role: string; content: string }> = [];
+    if (systemInstruction) {
+      messages.push({ role: "system", content: systemInstruction });
+    }
+    messages.push({ role: "user", content: prompt });
+
+    const res = await fetch(NVIDIA_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${NVIDIA_KEY}`,
+      },
+      body: JSON.stringify({
+        model: MODEL_ID,
+        messages,
+        temperature: 0.7,
+        max_tokens: 2048,
+      }),
+    });
+
+    const resText = await res.text();
+    if (res.ok) {
+      let data: any;
+      try { data = JSON.parse(resText); } catch {}
+      const text = data?.choices?.[0]?.message?.content;
+      if (text) {
+        console.log("✅ [NVIDIA GLM-5.2] Direct NIM fetch successful!");
+        return text.trim();
+      }
+    } else {
+      errors.push(`Direct NVIDIA NIM [HTTP ${res.status}]: ${resText.slice(0, 150)}`);
+    }
+  } catch (err: any) {
+    errors.push(`Direct NVIDIA NIM Exception: ${err?.message || err}`);
+  }
+
+  const finalTrace = errors.join(" | ");
+  console.error("❌ [NVIDIA GLM-5.2 Generation Failed]:", finalTrace);
+  throw new Error(`NVIDIA GLM-5.2 Error: ${finalTrace}`);
 }
 
 if (typeof window !== "undefined") {
-  window.generateAIContent = generateAIContent;
+  (window as any).generateAIContent = generateAIContent;
 }

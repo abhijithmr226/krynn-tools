@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-08-04T09:52:10.269Z",
-  "totalArticles": 116,
+  "lastUpdated": "2026-08-04T09:57:29.665Z",
+  "totalArticles": 117,
   "articles": [
+    {
+      "id": "34f0521459c4",
+      "slug": "decades-old-bmc-vulnerability-exposes-thousands-of-data-centers-to-attacks",
+      "title": "Decades-Old BMC Vulnerability Exposes Thousands of Data Centers to Attacks",
+      "summary": "Over 24,000 internet-accessible server-management interfaces disclose authentication hashes before login. The post Decades-Old BMC Vulnerability Exposes Thousands of Data Centers to Attacks appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/decades-old-bmc-vulnerability-exposes-thousands-of-data-centers-to-attacks/",
+      "publishedAt": "Tue, 04 Aug 2026 09:56:06 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
     {
       "id": "fb1c6ba34178",
       "slug": "ffmpeg-90",

@@ -7,7 +7,7 @@
     <link>https://www.krynntools.online/trending-news</link>
     <description>Latest trending news in technology, AI, and cybersecurity. Curated from trusted sources, updated automatically.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 04 Aug 2026 09:52:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 04 Aug 2026 09:57:45 GMT</lastBuildDate>
     <atom:link href="https://www.krynntools.online/trending-news/rss.xml" rel="self" type="application/rss+xml" />
     <generator>Krynn Tools News Aggregator</generator>
     <image>
@@ -15,6 +15,18 @@
       <title>Krynn Tools</title>
       <link>https://www.krynntools.online</link>
     </image>
+    <item>
+      <title>Decades-Old BMC Vulnerability Exposes Thousands of Data Centers to Attacks</title>
+      <link>https://www.krynntools.online/trending-news/decades-old-bmc-vulnerability-exposes-thousands-of-data-centers-to-attacks</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/decades-old-bmc-vulnerability-exposes-thousands-of-data-centers-to-attacks</guid>
+      <description>Over 24,000 internet-accessible server-management interfaces disclose authentication hashes before login. The post Decades-Old BMC Vulnerability Exposes Thousands of Data Centers to Attacks appeared first on SecurityWeek .</description>
+      <dc:creator>SecurityWeek</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 09:56:06 GMT</pubDate>
+        <category>cybersecurity</category>
+        <category>securityweek</category>
+      <category>Cybersecurity</category>
+      <source url="https://www.securityweek.com/decades-old-bmc-vulnerability-exposes-thousands-of-data-centers-to-attacks/">SecurityWeek</source>
+    </item>
     <item>
       <title>FFmpeg 9.0</title>
       <link>https://www.krynntools.online/trending-news/ffmpeg-90</link>
@@ -602,18 +614,6 @@
         <category>hacker-news</category>
       <category>Open Source</category>
       <source url="https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real">Hacker News</source>
-    </item>
-    <item>
-      <title>Design Arena creators raise $7.9 million to bring taste to AI models</title>
-      <link>https://www.krynntools.online/trending-news/design-arena-creators-raise-79-million-to-bring-taste-to-ai-models</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/design-arena-creators-raise-79-million-to-bring-taste-to-ai-models</guid>
-      <description>Design Arena is used by 5.3 million people around the world, providing critical human evaluations to frontier labs.</description>
-      <dc:creator>TechCrunch</dc:creator>
-      <pubDate>Mon, 03 Aug 2026 19:28:57 GMT</pubDate>
-        <category>technology</category>
-        <category>techcrunch</category>
-      <category>Technology</category>
-      <source url="https://techcrunch.com/2026/08/03/designarena-creators-raise-7-9-million-to-bring-taste-to-ai-models/">TechCrunch</source>
     </item>
   </channel>
 </rss>
