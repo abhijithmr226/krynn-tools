@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-08-04T09:57:29.665Z",
-  "totalArticles": 117,
+  "lastUpdated": "2026-08-04T10:00:43.674Z",
+  "totalArticles": 114,
   "articles": [
     {
       "id": "34f0521459c4",
@@ -1818,54 +1818,6 @@
       "source": "WIRED",
       "sourceUrl": "https://www.wired.com/story/smart-tech-for-a-vintage-home/",
       "publishedAt": "Mon, 03 Aug 2026 10:09:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "a7754f051081",
-      "slug": "a-marc-benioff-backed-startup-thinks-ai-can-solve-the-ai-deployment-problem",
-      "title": "A Marc Benioff-backed startup thinks AI can solve the AI deployment problem",
-      "summary": "June emerged from stealth today with a $20 million pre-seed round to make AI adoption simpler.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/08/03/a-marc-benioff-backed-startup-thinks-ai-can-solve-the-ai-deployment-problem/",
-      "publishedAt": "Mon, 03 Aug 2026 10:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "1ee2448d5a73",
-      "slug": "ice-collected-nearly-1-million-peoples-dna-last-yearincluding-young-children",
-      "title": "ICE Collected Nearly 1 Million People’s DNA Last Year—Including Young Children",
-      "summary": "Internal documents show ICE's DNA collection has skyrocketed in the second Trump administration. Now hundreds of thousands of people never convicted of a crime are in an FBI criminal database forever.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/ice-dna-collection-fbi-codis/",
-      "publishedAt": "Mon, 03 Aug 2026 10:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "8acf9e94f10f",
-      "slug": "ai-conquered-coding-fast-food-is-next",
-      "title": "AI Conquered Coding. Fast Food Is Next",
-      "summary": "Your next drive-thru order might be taken by a bot. And you might not even notice.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/ai-conquered-coding-fast-food-is-next/",
-      "publishedAt": "Mon, 03 Aug 2026 10:00:00 +0000",
       "category": "Technology",
       "tags": [
         "technology",

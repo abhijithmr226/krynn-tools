@@ -12,18 +12,18 @@ interface VercelResponse {
 }
 
 /**
- * NVIDIA NIM GLM-5.2 API Handler
- * Base URL: https://integrate.api.nvidia.com/v1/chat/completions
- * Model ID: z-ai/glm-5.2
+ * Top NVIDIA NIM Models Catalog (build.nvidia.com/models)
+ * Active API Key: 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
  */
 const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
 const DEFAULT_NVIDIA_KEY = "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";
-const PRIMARY_MODEL = "z-ai/glm-5.2";
 
-const BACKUP_MODELS = [
-  "z-ai/glm-5.2",
-  "meta/llama-3.3-70b-instruct",
-  "nvidia/llama-3.1-nemotron-70b-instruct",
+const TOP_NVIDIA_MODELS = [
+  "meta/llama-3.3-70b-instruct",       // #1 Flagship for natural writing & blogs
+  "z-ai/glm-5.2",                      // #2 High intelligence & reasoning
+  "deepseek-ai/deepseek-r1",           // #3 Advanced reasoning & logic
+  "nvidia/llama-3.1-nemotron-70b-instruct", // #4 NVIDIA optimized Nemotron 70B
+  "qwen/qwen2.5-72b-instruct",        // #5 High precision multi-lingual 72B
 ];
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
@@ -37,7 +37,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   if (req.method === "GET") {
-    res.status(200).json({ status: "online", engine: "NVIDIA NIM", model: PRIMARY_MODEL });
+    res.status(200).json({
+      status: "online",
+      engine: "NVIDIA NIM Catalog",
+      primaryModel: TOP_NVIDIA_MODELS[0],
+      availableModels: TOP_NVIDIA_MODELS,
+    });
     return;
   }
 
@@ -51,9 +56,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     try { parsedBody = JSON.parse(parsedBody); } catch { parsedBody = {}; }
   }
 
-  const { prompt, systemInstruction } = (parsedBody ?? {}) as {
+  const { prompt, systemInstruction, model: requestedModel } = (parsedBody ?? {}) as {
     prompt?: string;
     systemInstruction?: string;
+    model?: string;
   };
 
   if (!prompt || typeof prompt !== "string") {
@@ -69,11 +75,15 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
   messages.push({ role: "user", content: prompt });
 
+  const modelList = requestedModel
+    ? [requestedModel, ...TOP_NVIDIA_MODELS.filter((m) => m !== requestedModel)]
+    : TOP_NVIDIA_MODELS;
+
   let errors: string[] = [];
 
-  for (const model of BACKUP_MODELS) {
+  for (const model of modelList) {
     try {
-      console.log(`[NVIDIA NIM] Requesting model: ${model}`);
+      console.log(`[NVIDIA NIM Catalog] Querying model: ${model}`);
       const nvidiaRes = await fetch(NVIDIA_URL, {
         method: "POST",
         headers: {
@@ -89,7 +99,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       });
 
       const responseText = await nvidiaRes.text();
-      console.log(`[NVIDIA NIM ${model}] Status: ${nvidiaRes.status}`);
+      console.log(`[NVIDIA NIM ${model}] HTTP Status: ${nvidiaRes.status}`);
 
       if (nvidiaRes.ok) {
         let data: any;
@@ -100,7 +110,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
           return;
         }
       } else {
-        errors.push(`[${model} HTTP ${nvidiaRes.status}]: ${responseText.slice(0, 150)}`);
+        errors.push(`[${model} HTTP ${nvidiaRes.status}]: ${responseText.slice(0, 120)}`);
       }
     } catch (err: any) {
       console.error(`[NVIDIA NIM ${model} Exception]:`, err);
@@ -109,6 +119,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   res.status(500).json({
-    error: `NVIDIA GLM-5.2 API Error. Trace: ${errors.join(" | ")}`,
+    error: `NVIDIA NIM Catalog Service Busy. Details: ${errors.join(" | ")}`,
   });
 }
