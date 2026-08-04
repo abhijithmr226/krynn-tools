@@ -48,6 +48,119 @@ export const categories: Category[] = [
 ];
 
 export const tools: Tool[] = [
+  // 4 New High-Demand Web Tools
+  {
+    slug: "curl-converter",
+    name: "cURL to Code Converter",
+    description: "Convert cURL commands to JavaScript fetch, Axios, Python requests, Go, or Rust code online free. 100% browser-side parsing.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "Code",
+    keywords: ["curl to fetch", "curl to python converter", "curl to axios", "curl command parser", "convert curl to code", "curl to javascript"],
+    popular: true,
+    seoTitle: "cURL to Code Converter Free — Convert cURL to Fetch, Python, Axios",
+    seoDescription: "Convert cURL syntax to JavaScript fetch, Axios, Python requests, Go, and Rust online free. Parses headers, HTTP methods, and JSON payloads instantly.",
+    prerender: {
+      steps: [
+        "Paste your cURL command into the input panel.",
+        "Select your target language (JavaScript Fetch, Axios, Python, Go, or Rust).",
+        "The tool parses headers, HTTP method, and body data automatically.",
+        "Click Copy Code to copy the ready-to-run code snippet."
+      ],
+      benefits: [
+        "<strong>Multi-Language Export:</strong> Generates clean, formatted code for JS Fetch, Axios, Python, Go, and Rust.",
+        "<strong>Private Execution:</strong> Commands are parsed locally in browser memory without sending API tokens to any server.",
+        "<strong>Header & Payload Detection:</strong> Automatically extracts custom headers, bearer tokens, and JSON bodies."
+      ],
+      faqs: [
+        { question: "Does this tool support POST requests with JSON payloads?", answer: "Yes, it parses -X POST, -H content-type headers, and --data / -d payload bodies." }
+      ]
+    }
+  },
+  {
+    slug: "regex-tester",
+    name: "Regex Tester & Visualizer",
+    description: "Test and debug Regular Expressions (Regex) online free. Real-time match highlighting, flag controls, and match group extraction.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "MagnifyingGlass",
+    keywords: ["regex tester", "regular expression tester", "regex online matcher", "regex debugger", "test regex online free", "regex evaluator"],
+    popular: true,
+    seoTitle: "Regex Tester & Visualizer Free — Test Regular Expressions Online",
+    seoDescription: "Test and evaluate Regular Expressions (Regex) online free with real-time match highlighting, flag toggles (g, i, m), and capture group extraction.",
+    prerender: {
+      steps: [
+        "Enter your Regular Expression pattern and select flags (Global, Case-Insensitive, Multiline).",
+        "Type or paste test string content into the workspace.",
+        "View highlighted matches and captured group parameters in real-time.",
+        "Copy match arrays or formatted regex strings."
+      ],
+      benefits: [
+        "<strong>Instant Feedback:</strong> Evaluates regex patterns as you type with color-coded match highlighting.",
+        "<strong>Capture Group Table:</strong> Displays full regex match indexes, values, and named groups.",
+        "<strong>Zero Server Lag:</strong> Runs 100% in client-side JavaScript."
+      ],
+      faqs: [
+        { question: "Which regex engine does this tool use?", answer: "It uses the native JavaScript RegExp engine supporting ECMAScript regex standards including lookaheads and unicode flags." }
+      ]
+    }
+  },
+  {
+    slug: "add-page-numbers",
+    name: "Add Page Numbers to PDF",
+    description: "Add page numbers to PDF documents online free. Customize font size, position, margins, and page ranges 100% locally.",
+    category: "PDF Tools",
+    categorySlug: "pdf",
+    icon: "FileText",
+    keywords: ["add page numbers to pdf", "number pdf pages online free", "pdf page numberer", "stamp page numbers pdf", "page numbers in pdf"],
+    popular: true,
+    seoTitle: "Add Page Numbers to PDF Free — Number PDF Pages Online",
+    seoDescription: "Add page numbers to PDF documents online free without uploading. Customize page number placement, format (Page X of Y), and margins locally.",
+    prerender: {
+      steps: [
+        "Upload or drag and drop your PDF file into the workspace.",
+        "Select page number position (Bottom Center, Bottom Right, Top Right).",
+        "Choose number format (e.g. 'Page 1 of N' or '1').",
+        "Click Process & Download to export your numbered PDF document."
+      ],
+      benefits: [
+        "<strong>100% Local Privacy:</strong> Stamps page numbers directly inside browser memory via pdf-lib. Files never leave your device.",
+        "<strong>Customizable Styling:</strong> Adjust position, font size, margins, and page format.",
+        "<strong>No Watermarks:</strong> Download pristine numbered PDFs for free."
+      ],
+      faqs: [
+        { question: "Are my PDF files uploaded to a remote server?", answer: "No. Page numbering is rendered locally in your browser using pdf-lib." }
+      ]
+    }
+  },
+  {
+    slug: "svg-optimizer",
+    name: "SVG Code Cleaner & Optimizer",
+    description: "Clean and minify inline SVG code online free. Strip XML comments, metadata tags, and reduce SVG file size.",
+    category: "Web Design Tools",
+    categorySlug: "design",
+    icon: "FileCode",
+    keywords: ["svg optimizer", "clean svg code", "svg minifier online", "compress svg", "optimize svg code", "svg cleaner free"],
+    popular: true,
+    seoTitle: "SVG Code Cleaner & Optimizer Free — Minify SVG Vector Markup",
+    seoDescription: "Optimize and minify SVG markup online free. Strips unwanted metadata, XML tags, comments, and formats clean inline SVG code.",
+    prerender: {
+      steps: [
+        "Paste your SVG code or upload an SVG graphic.",
+        "Toggle cleanup options (Remove Comments, Strip Metadata, Collapse Whitespace).",
+        "View real-time file size reduction and optimized SVG code.",
+        "Copy clean SVG code or download the minified file."
+      ],
+      benefits: [
+        "<strong>File Size Reduction:</strong> Reduces SVG byte size by stripping redundant XML namespace headers and comments.",
+        "<strong>Clean Web Markup:</strong> Outputs clean inline `<svg>` tags ready to paste into React, HTML, or CSS.",
+        "<strong>Instant Live Preview:</strong> Visual preview updates automatically as you optimize."
+      ],
+      faqs: [
+        { question: "Does optimizing SVG alter visual vector quality?", answer: "No. The optimizer strips non-visual metadata and comments without modifying path geometry." }
+      ]
+    }
+  },
   // New Developer & Security Tools
   {
     slug: "jwt-decoder",
