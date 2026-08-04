@@ -1,6 +1,7 @@
 import { useState, useCallback } from "react";
 import { ToolLayout } from "@/components/ToolLayout";
 import { Shield, Lightning, CheckCircle, DeviceMobile } from "@/components/common/KrynnIcon";
+import { generateAIContent } from "@/lib/ai-client";
 
 interface Props {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;

@@ -1393,16 +1393,4 @@
       <news:keywords>cybersecurity, securityweek, Cybersecurity</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/pnld-breach-exposes-uk-police-and-government-contact-details-on-dark-web</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Krynn Tools</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:title>PNLD Breach Exposes U.K. Police and Government Contact Details on Dark Web</news:title>
-      <news:publication_date>2026-08-03T09:13:56.000Z</news:publication_date>
-      <news:keywords>cybersecurity, the-hacker-news, Cybersecurity</news:keywords>
-    </news:news>
-  </url>
 </urlset>
