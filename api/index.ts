@@ -14,6 +14,13 @@ interface VercelResponse {
 const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
 const DEFAULT_NVIDIA_KEY = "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";
 
+const NVIDIA_MODELS = [
+  "z-ai/glm-5.2",
+  "meta/llama-3.3-70b-instruct",
+  "nvidia/llama-3.1-nemotron-70b-instruct",
+  "deepseek-ai/deepseek-r1",
+];
+
 const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
 
 const OPENROUTER_MODELS = [
@@ -22,7 +29,7 @@ const OPENROUTER_MODELS = [
   "meta-llama/llama-3.3-70b-instruct:free",
 ];
 
-async function callNVIDIA(messages: Array<{ role: string; content: string }>, apiKey: string) {
+async function callNVIDIA(model: string, messages: Array<{ role: string; content: string }>, apiKey: string) {
   return fetch(NVIDIA_URL, {
     method: "POST",
     headers: {
@@ -30,7 +37,7 @@ async function callNVIDIA(messages: Array<{ role: string; content: string }>, ap
       Authorization: `Bearer ${apiKey}`,
     },
     body: JSON.stringify({
-      model: "z-ai/glm-5.2",
+      model,
       messages,
       temperature: 0.7,
       top_p: 1,
@@ -75,7 +82,16 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return;
   }
 
-  const { prompt, systemInstruction } = (req.body ?? {}) as {
+  let parsedBody = req.body;
+  if (typeof parsedBody === "string") {
+    try {
+      parsedBody = JSON.parse(parsedBody);
+    } catch {
+      parsedBody = {};
+    }
+  }
+
+  const { prompt, systemInstruction } = (parsedBody ?? {}) as {
     prompt?: string;
     systemInstruction?: string;
   };
@@ -91,22 +107,24 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
   messages.push({ role: "user", content: prompt });
 
-  // 1. Try Primary Engine: NVIDIA NIM API (GLM-5.2)
+  // 1. Try Primary Engine: NVIDIA NIM API (GLM-5.2 & Llama 3.3)
   const nvidiaKey = process.env["NVIDIA_API_KEY"] || DEFAULT_NVIDIA_KEY;
-  try {
-    const nvidiaRes = await callNVIDIA(messages, nvidiaKey);
-    if (nvidiaRes.ok) {
-      const data = (await nvidiaRes.json()) as {
-        choices?: Array<{ message?: { content?: string } }>;
-      };
-      const text = data?.choices?.[0]?.message?.content;
-      if (text) {
-        res.status(200).json({ text, engine: "nvidia/glm-5.2" });
-        return;
+  for (const model of NVIDIA_MODELS) {
+    try {
+      const nvidiaRes = await callNVIDIA(model, messages, nvidiaKey);
+      if (nvidiaRes.ok) {
+        const data = (await nvidiaRes.json()) as {
+          choices?: Array<{ message?: { content?: string } }>;
+        };
+        const text = data?.choices?.[0]?.message?.content;
+        if (text) {
+          res.status(200).json({ text, engine: `nvidia/${model}` });
+          return;
+        }
       }
+    } catch (err) {
+      console.warn(`NVIDIA model ${model} failed, trying next model:`, err);
     }
-  } catch (err) {
-    console.warn("NVIDIA GLM-5.2 API call failed, falling back to OpenRouter:", err);
   }
 
   // 2. Fallback Engine: OpenRouter API
