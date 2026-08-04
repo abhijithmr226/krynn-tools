@@ -10,6 +10,42 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "100-best-free-ai-tools-2026",
+    title: "100 Best Free AI Tools in 2026 — Ultimate Productivity Directory",
+    description: "Discover the top 100 best free AI tools for writing, image generation, coding, and SEO. Includes prompt engineering guides for ChatGPT, Claude, and Midjourney.",
+    date: "August 4, 2026",
+    category: "AI & Productivity",
+    readingTime: "18 min",
+    image: "/images/blog/home.png",
+  },
+  {
+    slug: "free-tools-every-developer-needs-2026",
+    title: "Free Tools Every Developer Needs in 2026 — Formatting, JWT, Regex & cURL",
+    description: "Curated list of essential browser utilities for software developers. Format JSON, decode JWTs, test Regex, convert cURL commands, and generate UUIDs locally.",
+    date: "August 4, 2026",
+    category: "Developer Utilities",
+    readingTime: "12 min",
+    image: "/images/blog/json-formatter.png",
+  },
+  {
+    slug: "ultimate-chatgpt-prompt-collection",
+    title: "Ultimate ChatGPT Prompt Collection for Coding, Writing & Business",
+    description: "Over 50+ battle-tested system prompts for ChatGPT, Claude 3.5 Sonnet, and Gemini. Boost AI response quality with role-based prompt engineering.",
+    date: "August 4, 2026",
+    category: "AI Writing",
+    readingTime: "15 min",
+    image: "/images/blog/grammar-fixer.png",
+  },
+  {
+    slug: "ultimate-seo-checklist-2026",
+    title: "2026 SEO & GEO Checklist — Technical SEO, Meta Tags & Schema Markup",
+    description: "Complete technical SEO and Generative Engine Optimization (GEO) checklist for ranking in Google and getting cited by ChatGPT, Perplexity, and Gemini.",
+    date: "August 4, 2026",
+    category: "SEO Guide",
+    readingTime: "14 min",
+    image: "/images/blog/home.png",
+  },
+  {
     slug: "best-free-online-tools-2026",
     title: "Best Free Online Tools 2026: 140+ Tools for Every Task",
     description: "Complete guide to the best free online tools in 2026. 140+ tools for PDF, Image, Text, Developer, AI Writing, and more. No signup, no limits.",

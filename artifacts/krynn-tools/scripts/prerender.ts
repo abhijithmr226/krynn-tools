@@ -451,6 +451,43 @@ async function prerender() {
         desc: "Free PDF Candy alternative with 20+ PDF tools. Convert PDF to Word, compress, merge, and OCR PDF documents with zero task limits.",
         keywords: "pdf candy alternative, pdf candy free alternative, free pdf tools unlimited, no task limit pdf, krynn tools"
       },
+      // Curated Toolkits Pre-rendering
+      {
+        slug: "toolkit/best-ai-tools",
+        title: "Best Free AI Tools & Prompt Generators 2026 | Krynn Tools",
+        desc: "Curated toolkit of the best free AI tools and prompt generators for ChatGPT, Claude, Midjourney, and Gemini. 100% free.",
+        keywords: "best ai tools, free ai prompt generator, chatgpt prompt builder, midjourney prompts"
+      },
+      {
+        slug: "toolkit/developer-toolkit",
+        title: "Developer Toolkit — Formatting, JWT, Regex & Encoders | Krynn Tools",
+        desc: "The ultimate browser-based developer toolkit. Format JSON, decode JWTs, test Regex, convert cURL commands, and generate UUIDs.",
+        keywords: "developer tools online, json formatter, jwt decoder, regex tester, curl converter"
+      },
+      {
+        slug: "toolkit/best-pdf-tools",
+        title: "Best Free PDF Tools Suite 2026 | Krynn Tools",
+        desc: "Top rated free PDF utilities. Compress PDF files, convert PDF to Word, merge documents, and stamp page numbers locally.",
+        keywords: "best pdf tools, free pdf compressor, pdf to word, add page numbers to pdf"
+      },
+      {
+        slug: "toolkit/best-seo-tools",
+        title: "Best Free SEO & Webmaster Tools 2026 | Krynn Tools",
+        desc: "Essential SEO generators for webmasters. Build Meta Tags, JSON-LD Schema markup, and robots.txt files with live previews.",
+        keywords: "best seo tools, meta tag generator, json ld schema generator, robots txt generator"
+      },
+      {
+        slug: "toolkit/designer-toolkit",
+        title: "Designer Toolkit — CSS & Color Utilities 2026 | Krynn Tools",
+        desc: "UI/UX design generators for web designers. Build CSS linear/radial gradients, Glassmorphism cards, and border-radius shapes.",
+        keywords: "designer tools, css gradient generator, glassmorphism generator, border radius generator"
+      },
+      {
+        slug: "toolkit/content-creator-toolkit",
+        title: "Content Creator Toolkit 2026 | Krynn Tools",
+        desc: "Must-have tools for content creators and social media managers. Compress images, generate Instagram captions, hashtags, and resize photos.",
+        keywords: "content creator tools, image compressor, hashtag generator, instagram caption generator"
+      },
     ];
     comparisonPages.forEach((p) => {
       const schema = {

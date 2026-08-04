@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-08-04T04:02:06.191Z",
-  "totalArticles": 99,
+  "lastUpdated": "2026-08-04T04:09:47.097Z",
+  "totalArticles": 100,
   "articles": [
     {
       "id": "76680fe3743f",
@@ -62,6 +62,22 @@
       "tags": [
         "cybersecurity",
         "bleepingcomputer"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "30d4afaa170d",
+      "slug": "why-did-we-wait-so-long-for-the-bicycle-2019",
+      "title": "Why did we wait so long for the bicycle? (2019)",
+      "summary": "Article URL: https://blog.rootsofprogress.org/why-did-we-wait-so-long-for-the-bicycle Comments URL: https://news.ycombinator.com/item?id=49162787 Points: 11 # Comments: 1",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.rootsofprogress.org/why-did-we-wait-so-long-for-the-bicycle",
+      "publishedAt": "Mon, 03 Aug 2026 23:44:19 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
       ],
       "readTime": 1,
       "image": ""

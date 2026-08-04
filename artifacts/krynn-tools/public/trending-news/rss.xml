@@ -7,7 +7,7 @@
     <link>https://www.krynntools.online/trending-news</link>
     <description>Latest trending news in technology, AI, and cybersecurity. Curated from trusted sources, updated automatically.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 04 Aug 2026 04:02:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 04 Aug 2026 04:10:24 GMT</lastBuildDate>
     <atom:link href="https://www.krynntools.online/trending-news/rss.xml" rel="self" type="application/rss+xml" />
     <generator>Krynn Tools News Aggregator</generator>
     <image>
@@ -62,6 +62,18 @@
         <category>bleepingcomputer</category>
       <category>Cybersecurity</category>
       <source url="https://www.bleepingcomputer.com/news/security/new-pass-ta-key-attacks-let-malware-hijack-google-synced-passkeys/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Why did we wait so long for the bicycle? (2019)</title>
+      <link>https://www.krynntools.online/trending-news/why-did-we-wait-so-long-for-the-bicycle-2019</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/why-did-we-wait-so-long-for-the-bicycle-2019</guid>
+      <description>Article URL: https://blog.rootsofprogress.org/why-did-we-wait-so-long-for-the-bicycle Comments URL: https://news.ycombinator.com/item?id=49162787 Points: 11 # Comments: 1</description>
+      <dc:creator>Hacker News</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 23:44:19 GMT</pubDate>
+        <category>open source</category>
+        <category>hacker-news</category>
+      <category>Open Source</category>
+      <source url="https://blog.rootsofprogress.org/why-did-we-wait-so-long-for-the-bicycle">Hacker News</source>
     </item>
     <item>
       <title>There Will Come Soft Rains (1950) [pdf]</title>
@@ -602,18 +614,6 @@
         <category>securityweek</category>
       <category>Cybersecurity</category>
       <source url="https://www.securityweek.com/black-hat-usa-2026-summary-of-vendor-announcements-part-1/">SecurityWeek</source>
-    </item>
-    <item>
-      <title>Visa to Acquire Fraud Intelligence Firm BioCatch for $2.4 Billion</title>
-      <link>https://www.krynntools.online/trending-news/visa-to-acquire-fraud-intelligence-firm-biocatch-for-24-billion</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/visa-to-acquire-fraud-intelligence-firm-biocatch-for-24-billion</guid>
-      <description>The payments giant says BioCatch’s behavioral and device intelligence will help financial institutions combat account takeovers, scams and other forms of digital fraud. The post Visa to Acquire Fraud Intelligence Firm BioCatch for $2.4 Billion appeared first on SecurityWeek .</description>
-      <dc:creator>SecurityWeek</dc:creator>
-      <pubDate>Mon, 03 Aug 2026 15:32:05 GMT</pubDate>
-        <category>cybersecurity</category>
-        <category>securityweek</category>
-      <category>Cybersecurity</category>
-      <source url="https://www.securityweek.com/visa-to-acquire-fraud-intelligence-firm-biocatch-for-2-4-billion/">SecurityWeek</source>
     </item>
   </channel>
 </rss>

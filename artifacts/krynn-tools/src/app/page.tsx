@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useRef, useCallback } from "react";
 import { Link } from "wouter";
 import { categories, getPopularTools, searchTools, tools } from "@/lib/tools";
+import { TrendingToolsSection } from "@/components/home/TrendingToolsSection";
 import KrynnIcon from "@/components/KrynnIcon";
 import AdSlot from "@/components/AdSlot";
 import {
