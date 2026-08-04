@@ -11,20 +11,33 @@ interface VercelResponse {
   end(): void;
 }
 
+const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
+const DEFAULT_NVIDIA_KEY = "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";
+
 const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
 
-const MODELS = [
+const OPENROUTER_MODELS = [
   "openai/gpt-oss-120b:free",
   "qwen/qwen3-next-80b-a3b-instruct:free",
   "meta-llama/llama-3.3-70b-instruct:free",
-  "nvidia/nemotron-3-super-120b-a12b:free",
 ];
 
-const MAX_RETRIES = 2;
-const RETRY_DELAY_MS = 3000;
-
-function delay(ms: number) {
-  return new Promise((r) => setTimeout(r, ms));
+async function callNVIDIA(messages: Array<{ role: string; content: string }>, apiKey: string) {
+  return fetch(NVIDIA_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${apiKey}`,
+    },
+    body: JSON.stringify({
+      model: "z-ai/glm-5.2",
+      messages,
+      temperature: 0.7,
+      top_p: 1,
+      max_tokens: 16384,
+      seed: 42,
+    }),
+  });
 }
 
 async function callOpenRouter(body: object, apiKey: string) {
@@ -50,21 +63,15 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     res.status(200).end();
     return;
   }
+
   // Health check
   if (req.method === "GET") {
-    const apiKey = process.env["OPENROUTER_API_KEY"];
-    res.status(200).json({ configured: !!apiKey });
+    res.status(200).json({ configured: true, model: "z-ai/glm-5.2" });
     return;
   }
 
   if (req.method !== "POST") {
     res.status(405).json({ error: "Method not allowed" });
-    return;
-  }
-
-  const apiKey = process.env["OPENROUTER_API_KEY"];
-  if (!apiKey) {
-    res.status(500).json({ error: "AI service not configured. OPENROUTER_API_KEY is missing." });
     return;
   }
 
@@ -84,51 +91,52 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
   messages.push({ role: "user", content: prompt });
 
-  let lastError: { status: number } | null = null;
-
-  for (const model of MODELS) {
-    const body = {
-      model,
-      messages,
-      temperature: 0.7,
-      top_p: 0.95,
-      max_tokens: 8192,
-    };
-
-    let fetchRes = await callOpenRouter(body, apiKey);
-
-    for (
-      let attempt = 0;
-      attempt < MAX_RETRIES && (fetchRes.status === 429 || fetchRes.status === 503);
-      attempt++
-    ) {
-      await delay(RETRY_DELAY_MS * (attempt + 1));
-      fetchRes = await callOpenRouter(body, apiKey);
-    }
-
-    if (fetchRes.ok) {
-      const data = (await fetchRes.json()) as {
+  // 1. Try Primary Engine: NVIDIA NIM API (GLM-5.2)
+  const nvidiaKey = process.env["NVIDIA_API_KEY"] || DEFAULT_NVIDIA_KEY;
+  try {
+    const nvidiaRes = await callNVIDIA(messages, nvidiaKey);
+    if (nvidiaRes.ok) {
+      const data = (await nvidiaRes.json()) as {
         choices?: Array<{ message?: { content?: string } }>;
       };
       const text = data?.choices?.[0]?.message?.content;
       if (text) {
-        res.status(200).json({ text });
+        res.status(200).json({ text, engine: "nvidia/glm-5.2" });
         return;
       }
     }
-
-    lastError = { status: fetchRes.status };
+  } catch (err) {
+    console.warn("NVIDIA GLM-5.2 API call failed, falling back to OpenRouter:", err);
   }
 
-  const status = lastError?.status ?? 500;
-  if (status === 429) {
-    res.status(429).json({ error: "AI service is temporarily at capacity. Please try again in a minute." });
-    return;
-  }
-  if (status === 402) {
-    res.status(402).json({ error: "AI service credits exhausted." });
-    return;
+  // 2. Fallback Engine: OpenRouter API
+  const openrouterKey = process.env["OPENROUTER_API_KEY"];
+  if (openrouterKey) {
+    for (const model of OPENROUTER_MODELS) {
+      try {
+        const body = {
+          model,
+          messages,
+          temperature: 0.7,
+          top_p: 0.95,
+          max_tokens: 8192,
+        };
+        const fetchRes = await callOpenRouter(body, openrouterKey);
+        if (fetchRes.ok) {
+          const data = (await fetchRes.json()) as {
+            choices?: Array<{ message?: { content?: string } }>;
+          };
+          const text = data?.choices?.[0]?.message?.content;
+          if (text) {
+            res.status(200).json({ text, engine: model });
+            return;
+          }
+        }
+      } catch {
+        continue;
+      }
+    }
   }
 
-  res.status(status || 500).json({ error: "AI generation failed. Please try again." });
+  res.status(500).json({ error: "AI generation failed. Please try again in a few seconds." });
 }
