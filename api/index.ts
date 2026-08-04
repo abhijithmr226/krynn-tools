@@ -39,10 +39,6 @@ async function callNVIDIA(model: string, messages: Array<{ role: string; content
     body: JSON.stringify({
       model,
       messages,
-      temperature: 0.7,
-      top_p: 1,
-      max_tokens: 16384,
-      seed: 42,
     }),
   });
 }
@@ -109,6 +105,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   // 1. Try Primary Engine: NVIDIA NIM API (GLM-5.2 & Llama 3.3)
   const nvidiaKey = process.env["NVIDIA_API_KEY"] || DEFAULT_NVIDIA_KEY;
+  let nvidiaErrors: string[] = [];
+
   for (const model of NVIDIA_MODELS) {
     try {
       const nvidiaRes = await callNVIDIA(model, messages, nvidiaKey);
@@ -121,9 +119,14 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
           res.status(200).json({ text, engine: `nvidia/${model}` });
           return;
         }
+      } else {
+        const errText = await nvidiaRes.text();
+        console.error(`NVIDIA API [${model}] HTTP ${nvidiaRes.status}:`, errText);
+        nvidiaErrors.push(`[${model}] HTTP ${nvidiaRes.status}: ${errText.slice(0, 150)}`);
       }
-    } catch (err) {
-      console.warn(`NVIDIA model ${model} failed, trying next model:`, err);
+    } catch (err: any) {
+      console.error(`NVIDIA API [${model}] exception:`, err);
+      nvidiaErrors.push(`[${model}] ${err?.message || "Fetch failed"}`);
     }
   }
 
@@ -156,5 +159,5 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     }
   }
 
-  res.status(500).json({ error: "AI generation failed. Please try again in a few seconds." });
+  res.status(500).json({ error: nvidiaErrors.join(" | ") || "AI generation failed. Please try again." });
 }

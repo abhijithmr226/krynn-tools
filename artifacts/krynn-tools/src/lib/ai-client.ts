@@ -1,6 +1,6 @@
 /**
  * Krynn Tools AI Client
- * Fail-safe AI Content Generation using NVIDIA NIM API (GLM-5.2 Model)
+ * Powered by NVIDIA NIM API (GLM-5.2 Model)
  */
 
 const DEFAULT_NVIDIA_KEY = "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";
@@ -27,6 +27,9 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
     if (response.ok) {
       const data = await response.json();
       if (data.text) return data.text;
+    } else {
+      const errText = await response.text();
+      console.warn("Backend /api/ai response:", response.status, errText);
     }
   } catch (err) {
     console.warn("Backend API route call failed, attempting direct NVIDIA API client call:", err);
@@ -39,7 +42,7 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
   }
   messages.push({ role: "user", content: prompt });
 
-  let lastErrorMsg = "";
+  let clientErrors: string[] = [];
 
   for (const model of NVIDIA_MODELS) {
     try {
@@ -52,10 +55,6 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
         body: JSON.stringify({
           model,
           messages,
-          temperature: 0.7,
-          top_p: 1,
-          max_tokens: 4096,
-          seed: 42,
         }),
       });
 
@@ -64,13 +63,15 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
         const text = data?.choices?.[0]?.message?.content;
         if (text) return text;
       } else {
-        const errData = await res.json().catch(() => ({}));
-        lastErrorMsg = errData?.detail || errData?.message || `HTTP ${res.status}`;
+        const errText = await res.text();
+        console.error(`NVIDIA API [${model}] HTTP ${res.status}:`, errText);
+        clientErrors.push(`[${model}] ${res.status}: ${errText.slice(0, 100)}`);
       }
     } catch (e: any) {
-      lastErrorMsg = e?.message || "Network error";
+      console.error(`NVIDIA API [${model}] client exception:`, e);
+      clientErrors.push(`[${model}] ${e?.message || "CORS/Network error"}`);
     }
   }
 
-  throw new Error(lastErrorMsg ? `AI API Error: ${lastErrorMsg}` : "AI generation failed. Please try again.");
+  throw new Error(clientErrors.join(" | ") || "AI generation failed. Check browser DevTools console.");
 }
