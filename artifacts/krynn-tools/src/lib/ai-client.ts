@@ -1,6 +1,6 @@
 /**
  * Krynn Tools AI Client
- * Puter.js Keyless AI + Serverless Multi-Tier Engine
+ * Puter.js Keyless AI + Serverless Backend Engine
  */
 
 declare global {
@@ -14,54 +14,55 @@ declare global {
   }
 }
 
-async function loadPuterScript(): Promise<void> {
-  if (typeof window === "undefined") return;
-  if (window.puter?.ai) return;
+async function ensurePuterLoaded(): Promise<boolean> {
+  if (typeof window === "undefined") return false;
+  if (window.puter?.ai) return true;
 
-  const existingScript = document.querySelector('script[src="https://js.puter.com/v2/"]');
-  if (existingScript) {
-    await new Promise((resolve) => setTimeout(resolve, 500));
-    return;
-  }
-
-  return new Promise((resolve, reject) => {
+  if (!document.querySelector('script[src="https://js.puter.com/v2/"]')) {
     const script = document.createElement("script");
     script.src = "https://js.puter.com/v2/";
     script.async = true;
-    script.onload = () => resolve();
-    script.onerror = () => reject(new Error("Failed to load Puter AI script"));
     document.head.appendChild(script);
-  });
+  }
+
+  // Poll for up to 3000ms for puter.ai to initialize
+  for (let i = 0; i < 30; i++) {
+    if (window.puter?.ai) return true;
+    await new Promise((res) => setTimeout(res, 100));
+  }
+  return !!window.puter?.ai;
 }
 
 export async function generateAIContent(prompt: string, systemInstruction?: string): Promise<string> {
-  console.log("🚀 [AI Client] Generating AI content...");
-  let errors: string[] = [];
+  console.log("🚀 [AI Engine] Generating content for prompt:", prompt.slice(0, 50));
+  let trace: string[] = [];
 
-  // 1. Primary Engine: Puter.js Free AI Engine (GPT-4o-mini / Keyless / No CORS / 100% Free)
+  // 1. Try Puter.js Free Browser Engine (GPT-4o-mini / Keyless / Instant)
   try {
-    console.log("📡 [AI Client] Trying Puter AI Engine...");
-    await loadPuterScript();
-    if (window.puter?.ai) {
+    const loaded = await ensurePuterLoaded();
+    if (loaded && window.puter?.ai) {
+      console.log("📡 [AI Engine] Executing Puter.js client chat...");
       const fullPrompt = systemInstruction
-        ? `[Instruction: ${systemInstruction}]\n\nTask: ${prompt}`
+        ? `[System Directive: ${systemInstruction}]\n\nUser Prompt: ${prompt}`
         : prompt;
 
-      const response = await window.puter.ai.chat(fullPrompt, { model: "gpt-4o-mini" });
-      const text = typeof response === "string" ? response : response?.text || response?.message?.content || response?.toString();
+      const res = await window.puter.ai.chat(fullPrompt, { model: "gpt-4o-mini" });
+      const text = typeof res === "string" ? res : res?.text || res?.message?.content || res?.toString();
       if (text && text.trim()) {
-        console.log("✅ [AI Client] Puter AI Success!");
+        console.log("✅ [AI Engine] Puter.js generation successful!");
         return text.trim();
       }
+    } else {
+      trace.push("Puter script not ready within timeout");
     }
   } catch (err: any) {
-    console.warn("⚠️ Puter AI attempt failed:", err);
-    errors.push(`Puter AI: ${err?.message || err}`);
+    console.warn("⚠️ [AI Engine] Puter.js failed:", err);
+    trace.push(`Puter AI: ${err?.message || err}`);
   }
 
-  // 2. Secondary Engine: Vercel Serverless Backend (/api/ai)
+  // 2. Try Vercel Serverless Backend (/api/ai)
   try {
-    console.log("📡 [AI Client] Trying /api/ai serverless backend...");
+    console.log("📡 [AI Engine] Calling /api/ai serverless backend...");
     const response = await fetch("/api/ai", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -73,19 +74,20 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
       let data: any;
       try { data = JSON.parse(responseText); } catch {}
       if (data?.text) {
-        console.log("✅ [AI Client] Serverless /api/ai Success!");
+        console.log("✅ [AI Engine] Serverless /api/ai generation successful!");
         return data.text;
       }
     } else {
-      errors.push(`Backend /api/ai [HTTP ${response.status}]: ${responseText.slice(0, 100)}`);
+      trace.push(`Backend /api/ai [HTTP ${response.status}]: ${responseText.slice(0, 100)}`);
     }
   } catch (err: any) {
-    errors.push(`Backend /api/ai Exception: ${err?.message || err}`);
+    console.warn("⚠️ [AI Engine] /api/ai failed:", err);
+    trace.push(`Backend /api/ai: ${err?.message || err}`);
   }
 
-  const finalTrace = errors.join(" | ");
-  console.error("❌ [AI Client Exhausted]:", finalTrace);
-  throw new Error(`AI Service Unavailable. Trace: ${finalTrace}`);
+  const errString = trace.join(" | ");
+  console.error("❌ [AI Engine Error]:", errString);
+  throw new Error(`AI generation currently busy. Please click generate again. (Details: ${errString})`);
 }
 
 if (typeof window !== "undefined") {

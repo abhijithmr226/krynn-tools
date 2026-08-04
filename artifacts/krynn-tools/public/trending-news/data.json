@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-08-04T09:47:59.058Z",
-  "totalArticles": 114,
+  "lastUpdated": "2026-08-04T09:52:10.269Z",
+  "totalArticles": 116,
   "articles": [
+    {
+      "id": "fb1c6ba34178",
+      "slug": "ffmpeg-90",
+      "title": "FFmpeg 9.0",
+      "summary": "Article URL: https://github.com/FFmpeg/FFmpeg/blob/n9.0/RELEASE_NOTES Comments URL: https://news.ycombinator.com/item?id=49166202 Points: 22 # Comments: 1",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/FFmpeg/FFmpeg/blob/n9.0/RELEASE_NOTES",
+      "publishedAt": "Tue, 04 Aug 2026 09:30:33 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
     {
       "id": "e7340102b4f8",
       "slug": "the-real-story-behind-the-2018-google-walkout",
@@ -58,6 +74,22 @@
       "source": "Hacker News",
       "sourceUrl": "https://www.publictechnology.net/2026/08/03/health-and-social-care/nhs-apologises-and-admits-palantir-engineers-have-access-to-identifiable-patient-data/",
       "publishedAt": "Tue, 04 Aug 2026 08:27:02 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "3b89bc123b49",
+      "slug": "you-dont-need-react-creating-a-minimal-ui-library-in-vanilla-javascript",
+      "title": "You don't need React: creating a minimal UI library in Vanilla JavaScript",
+      "summary": "Article URL: https://pedroth.github.io/?p=post/NoNeedReact Comments URL: https://news.ycombinator.com/item?id=49165665 Points: 14 # Comments: 2",
+      "source": "Hacker News",
+      "sourceUrl": "https://pedroth.github.io/?p=post/NoNeedReact",
+      "publishedAt": "Tue, 04 Aug 2026 08:11:02 +0000",
       "category": "Open Source",
       "tags": [
         "open source",

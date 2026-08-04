@@ -7,7 +7,7 @@
     <link>https://www.krynntools.online/trending-news</link>
     <description>Latest trending news in technology, AI, and cybersecurity. Curated from trusted sources, updated automatically.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 04 Aug 2026 09:48:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 04 Aug 2026 09:52:24 GMT</lastBuildDate>
     <atom:link href="https://www.krynntools.online/trending-news/rss.xml" rel="self" type="application/rss+xml" />
     <generator>Krynn Tools News Aggregator</generator>
     <image>
@@ -15,6 +15,18 @@
       <title>Krynn Tools</title>
       <link>https://www.krynntools.online</link>
     </image>
+    <item>
+      <title>FFmpeg 9.0</title>
+      <link>https://www.krynntools.online/trending-news/ffmpeg-90</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/ffmpeg-90</guid>
+      <description>Article URL: https://github.com/FFmpeg/FFmpeg/blob/n9.0/RELEASE_NOTES Comments URL: https://news.ycombinator.com/item?id=49166202 Points: 22 # Comments: 1</description>
+      <dc:creator>Hacker News</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 09:30:33 GMT</pubDate>
+        <category>open source</category>
+        <category>hacker-news</category>
+      <category>Open Source</category>
+      <source url="https://github.com/FFmpeg/FFmpeg/blob/n9.0/RELEASE_NOTES">Hacker News</source>
+    </item>
     <item>
       <title>The Real Story Behind the 2018 Google Walkout</title>
       <link>https://www.krynntools.online/trending-news/the-real-story-behind-the-2018-google-walkout</link>
@@ -62,6 +74,18 @@
         <category>hacker-news</category>
       <category>Open Source</category>
       <source url="https://www.publictechnology.net/2026/08/03/health-and-social-care/nhs-apologises-and-admits-palantir-engineers-have-access-to-identifiable-patient-data/">Hacker News</source>
+    </item>
+    <item>
+      <title>You don&apos;t need React: creating a minimal UI library in Vanilla JavaScript</title>
+      <link>https://www.krynntools.online/trending-news/you-dont-need-react-creating-a-minimal-ui-library-in-vanilla-javascript</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/you-dont-need-react-creating-a-minimal-ui-library-in-vanilla-javascript</guid>
+      <description>Article URL: https://pedroth.github.io/?p=post/NoNeedReact Comments URL: https://news.ycombinator.com/item?id=49165665 Points: 14 # Comments: 2</description>
+      <dc:creator>Hacker News</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 08:11:02 GMT</pubDate>
+        <category>open source</category>
+        <category>hacker-news</category>
+      <category>Open Source</category>
+      <source url="https://pedroth.github.io/?p=post/NoNeedReact">Hacker News</source>
     </item>
     <item>
       <title>CollectWise (YC F24) Is Hiring</title>
@@ -590,30 +614,6 @@
         <category>techcrunch</category>
       <category>Technology</category>
       <source url="https://techcrunch.com/2026/08/03/designarena-creators-raise-7-9-million-to-bring-taste-to-ai-models/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Fake Roblox Xeno script launcher pushes infostealer, RAT malware</title>
-      <link>https://www.krynntools.online/trending-news/fake-roblox-xeno-script-launcher-pushes-infostealer-rat-malware</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/fake-roblox-xeno-script-launcher-pushes-infostealer-rat-malware</guid>
-      <description>Fake Xeno Executor installers are infecting unsuspecting Roblox players with malware that provides remote access and steals sensitive information. [...]</description>
-      <dc:creator>BleepingComputer</dc:creator>
-      <pubDate>Mon, 03 Aug 2026 19:25:10 GMT</pubDate>
-        <category>cybersecurity</category>
-        <category>bleepingcomputer</category>
-      <category>Cybersecurity</category>
-      <source url="https://www.bleepingcomputer.com/news/security/fake-roblox-xeno-script-launcher-pushes-infostealer-rat-malware/">BleepingComputer</source>
-    </item>
-    <item>
-      <title>Lego deploys Hubble Space Telescope as detailed desktop model</title>
-      <link>https://www.krynntools.online/trending-news/lego-deploys-hubble-space-telescope-as-detailed-desktop-model</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/lego-deploys-hubble-space-telescope-as-detailed-desktop-model</guid>
-      <description>The orbiting observatory in minifigure scale.</description>
-      <dc:creator>Ars Technica</dc:creator>
-      <pubDate>Mon, 03 Aug 2026 19:21:16 GMT</pubDate>
-        <category>technology</category>
-        <category>ars-technica</category>
-      <category>Technology</category>
-      <source url="https://arstechnica.com/space/2026/08/lego-deploys-hubble-space-telescope-as-detailed-desktop-model/">Ars Technica</source>
     </item>
   </channel>
 </rss>
