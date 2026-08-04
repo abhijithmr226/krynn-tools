@@ -1,95 +1,64 @@
 /**
  * Krynn Tools AI Client
- * Multi-Tier Fail-Safe AI Generation Engine
+ * Diagnostic Logging & Multi-Tier AI Generation Engine
  */
 
 export async function generateAIContent(prompt: string, systemInstruction?: string): Promise<string> {
-  let errorDetails: string[] = [];
+  console.log("🚀 [AI Client] Prompt:", prompt.slice(0, 80));
+  let clientErrors: string[] = [];
 
   // 1. Try Vercel Serverless Backend (/api/ai)
   try {
+    console.log("📡 [AI Client] Fetching /api/ai serverless backend...");
     const response = await fetch("/api/ai", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ prompt, systemInstruction }),
     });
 
+    const responseText = await response.text();
+    console.log("📡 [AI Client] /api/ai Status Code:", response.status);
+    console.log("📡 [AI Client] /api/ai Response Body:", responseText);
+
     if (response.ok) {
-      const data = await response.json();
-      if (data.text) return data.text;
+      let data: any;
+      try { data = JSON.parse(responseText); } catch {}
+      if (data?.text) return data.text;
     } else {
-      const errText = await response.text();
-      errorDetails.push(`Serverless: ${response.status} ${errText.slice(0, 80)}`);
+      let errorMsg = responseText;
+      try {
+        const json = JSON.parse(responseText);
+        if (json.error) errorMsg = typeof json.error === "string" ? json.error : JSON.stringify(json.error);
+      } catch {}
+      clientErrors.push(`[Backend /api/ai HTTP ${response.status}] ${errorMsg}`);
     }
   } catch (err: any) {
-    errorDetails.push(`Serverless: ${err?.message || "Fetch failed"}`);
+    console.error("❌ [AI Client] /api/ai fetch exception:", err);
+    clientErrors.push(`[Backend /api/ai Exception] ${err?.message || err}`);
   }
 
-  // 2. Pollinations AI POST (supports long prompts without 414 URL limits)
+  // 2. Direct Pollinations AI GET Engine (CORS-friendly fallback)
   try {
-    const res = await fetch("https://text.pollinations.ai/", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        messages: [
-          ...(systemInstruction ? [{ role: "system", content: systemInstruction }] : []),
-          { role: "user", content: prompt }
-        ],
-        model: "openai",
-        seed: Math.floor(Math.random() * 1000000),
-      }),
-    });
+    console.log("📡 [AI Client] Attempting Pollinations AI GET fallback...");
+    const url = `https://text.pollinations.ai/${encodeURIComponent(prompt)}?system=${encodeURIComponent(systemInstruction || "You are an AI assistant.")}`;
+    const res = await fetch(url);
+    const polText = await res.text();
+    console.log("📡 [AI Client] Pollinations GET Status:", res.status);
 
-    if (res.ok) {
-      const text = await res.text();
-      if (text && text.trim()) return text.trim();
+    if (res.ok && polText && polText.trim()) {
+      return polText.trim();
     } else {
-      const errText = await res.text();
-      errorDetails.push(`Pollinations POST: ${res.status} ${errText.slice(0, 80)}`);
+      clientErrors.push(`[Pollinations GET HTTP ${res.status}] ${polText.slice(0, 100)}`);
     }
   } catch (err: any) {
-    errorDetails.push(`Pollinations POST: ${err?.message || "Network error"}`);
+    console.error("❌ [AI Client] Pollinations GET exception:", err);
+    clientErrors.push(`[Pollinations GET Exception] ${err?.message || err}`);
   }
 
-  // 3. Pollinations AI GET Fallback (for short prompts)
-  if (prompt.length < 1500) {
-    try {
-      const url = `https://text.pollinations.ai/${encodeURIComponent(prompt)}?system=${encodeURIComponent(systemInstruction || "You are a helpful AI assistant.")}`;
-      const res = await fetch(url);
-      if (res.ok) {
-        const text = await res.text();
-        if (text && text.trim()) return text.trim();
-      } else {
-        errorDetails.push(`Pollinations GET: ${res.status}`);
-      }
-    } catch (err: any) {
-      errorDetails.push(`Pollinations GET: ${err?.message || "Fetch error"}`);
-    }
-  }
-
-  // 4. Puter AI Public Chat Endpoint Fallback
-  try {
-    const res = await fetch("https://api.puter.com/v2/ai/chat", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        messages: [
-          ...(systemInstruction ? [{ role: "system", content: systemInstruction }] : []),
-          { role: "user", content: prompt }
-        ],
-        model: "gpt-4o-mini",
-      }),
-    });
-    if (res.ok) {
-      const data = await res.json();
-      const text = data?.message?.content || data?.text;
-      if (text) return text;
-    }
-  } catch (err: any) {
-    errorDetails.push(`Puter AI: ${err?.message || "Failed"}`);
-  }
-
-  throw new Error(`AI generation error: ${errorDetails.join(" | ")}`);
+  // Surface the exact, unhidden diagnostic errors directly to console and caller!
+  const finalError = clientErrors.join("\n\n");
+  console.error("❌ [AI Client Diagnostics] Full Failure Trace:\n" + finalError);
+  throw new Error(finalError);
 }
 
 if (typeof window !== "undefined") {

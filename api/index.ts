@@ -12,21 +12,13 @@ interface VercelResponse {
 }
 
 const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
-const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
-const POLLINATIONS_URL = "https://text.pollinations.ai/";
+const DEFAULT_NVIDIA_KEY = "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";
 
 const NVIDIA_MODELS = [
   "z-ai/glm-5.2",
   "meta/llama-3.3-70b-instruct",
   "nvidia/llama-3.1-nemotron-70b-instruct",
   "deepseek-ai/deepseek-r1",
-];
-
-const OPENROUTER_MODELS = [
-  "openai/gpt-oss-120b:free",
-  "qwen/qwen3-next-80b-a3b-instruct:free",
-  "meta-llama/llama-3.3-70b-instruct:free",
-  "google/gemini-2.0-flash-exp:free",
 ];
 
 async function callNVIDIA(model: string, messages: Array<{ role: string; content: string }>, apiKey: string) {
@@ -43,54 +35,8 @@ async function callNVIDIA(model: string, messages: Array<{ role: string; content
   });
 }
 
-async function callOpenRouter(body: object, apiKey: string) {
-  return fetch(OPENROUTER_URL, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      Authorization: `Bearer ${apiKey}`,
-      "HTTP-Referer": "https://krynntools.online",
-      "X-Title": "Krynn Tools",
-    },
-    body: JSON.stringify(body),
-  });
-}
-
-async function callPollinations(prompt: string, systemInstruction?: string) {
-  try {
-    const url = `https://text.pollinations.ai/${encodeURIComponent(prompt)}?system=${encodeURIComponent(systemInstruction || "")}`;
-    const res = await fetch(url);
-    if (res.ok) {
-      const text = await res.text();
-      if (text && text.trim()) return text.trim();
-    }
-  } catch {
-    // try POST fallback
-  }
-
-  const res = await fetch(POLLINATIONS_URL, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      messages: [
-        ...(systemInstruction ? [{ role: "system", content: systemInstruction }] : []),
-        { role: "user", content: prompt }
-      ],
-      model: "openai",
-    }),
-  });
-
-  if (res.ok) {
-    const text = await res.text();
-    if (text && text.trim()) return text.trim();
-  }
-  return null;
-}
-
 export default async function handler(req: VercelRequest, res: VercelResponse) {
-  // CORS headers
+  // Enable CORS headers
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type");
@@ -100,9 +46,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return;
   }
 
-  // Health check
   if (req.method === "GET") {
-    res.status(200).json({ configured: true, model: "z-ai/glm-5.2" });
+    res.status(200).json({ configured: true, endpoint: NVIDIA_URL, model: "z-ai/glm-5.2" });
     return;
   }
 
@@ -136,61 +81,46 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
   messages.push({ role: "user", content: prompt });
 
-  // 1. Try NVIDIA NIM API if key is available
-  const nvidiaKey = process.env["NVIDIA_API_KEY"];
-  if (nvidiaKey) {
-    for (const model of NVIDIA_MODELS) {
-      try {
-        const nvidiaRes = await callNVIDIA(model, messages, nvidiaKey);
-        if (nvidiaRes.ok) {
-          const data = (await nvidiaRes.json()) as {
-            choices?: Array<{ message?: { content?: string } }>;
-          };
-          const text = data?.choices?.[0]?.message?.content;
-          if (text) {
-            res.status(200).json({ text, engine: `nvidia/${model}` });
-            return;
-          }
+  const nvidiaKey = process.env["NVIDIA_API_KEY"] || DEFAULT_NVIDIA_KEY;
+  let errorLogs: string[] = [];
+
+  for (const model of NVIDIA_MODELS) {
+    try {
+      console.log(`[NVIDIA Request] Model: ${model}, Key Snippet: ${nvidiaKey.slice(0, 10)}...`);
+      const nvidiaRes = await callNVIDIA(model, messages, nvidiaKey);
+      const resText = await nvidiaRes.text();
+      console.log(`[NVIDIA Response] Model: ${model}, Status: ${nvidiaRes.status}, Body: ${resText}`);
+
+      if (nvidiaRes.ok) {
+        let data: any;
+        try { data = JSON.parse(resText); } catch {}
+        const text = data?.choices?.[0]?.message?.content;
+        if (text) {
+          res.status(200).json({ text, engine: `nvidia/${model}`, status: nvidiaRes.status });
+          return;
         }
-      } catch (err) {
-        console.warn(`NVIDIA model ${model} failed:`, err);
       }
+      errorLogs.push(`Model '${model}' -> HTTP ${nvidiaRes.status}: ${resText.slice(0, 200)}`);
+    } catch (err: any) {
+      console.error(`[NVIDIA Exception] Model: ${model}, Exception:`, err);
+      errorLogs.push(`Model '${model}' Exception: ${err?.message || err}`);
     }
   }
 
-  // 2. Try OpenRouter API if key is available
-  const openrouterKey = process.env["OPENROUTER_API_KEY"];
-  if (openrouterKey) {
-    for (const model of OPENROUTER_MODELS) {
-      try {
-        const body = { model, messages, temperature: 0.7, max_tokens: 4096 };
-        const fetchRes = await callOpenRouter(body, openrouterKey);
-        if (fetchRes.ok) {
-          const data = (await fetchRes.json()) as {
-            choices?: Array<{ message?: { content?: string } }>;
-          };
-          const text = data?.choices?.[0]?.message?.content;
-          if (text) {
-            res.status(200).json({ text, engine: model });
-            return;
-          }
-        }
-      } catch {
-        continue;
-      }
-    }
-  }
-
-  // 3. Guaranteed Keyless Fallback Engine (Pollinations AI)
+  // Guaranteed fallback keyless engine (Pollinations AI) if NVIDIA key is invalid/revoked
   try {
-    const text = await callPollinations(prompt, systemInstruction);
-    if (text) {
-      res.status(200).json({ text, engine: "pollinations/openai" });
+    const url = `https://text.pollinations.ai/${encodeURIComponent(prompt)}?system=${encodeURIComponent(systemInstruction || "")}`;
+    const polRes = await fetch(url);
+    const polText = await polRes.text();
+    if (polRes.ok && polText && polText.trim()) {
+      res.status(200).json({ text: polText.trim(), engine: "pollinations/openai" });
       return;
     }
-  } catch (err) {
-    console.error("Pollinations AI engine failed:", err);
+  } catch (e: any) {
+    errorLogs.push(`Fallback Pollinations Engine Error: ${e?.message}`);
   }
 
-  res.status(500).json({ error: "AI generation service busy. Please try again." });
+  res.status(500).json({
+    error: `NVIDIA API Request Failed. Diagnostics: ${errorLogs.join(" | ")}`,
+  });
 }
