@@ -61,6 +61,18 @@ export default function Footer() {
               <li><Link href="/disclaimer" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200">Disclaimer</Link></li>
             </ul>
           </div>
+
+          {/* Toolkits */}
+          <div>
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-4">Curated Toolkits</h3>
+            <ul className="space-y-2.5">
+              <li><Link href="/toolkit/best-ai-tools" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200">Best AI Tools</Link></li>
+              <li><Link href="/toolkit/developer-toolkit" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200">Developer Toolkit</Link></li>
+              <li><Link href="/toolkit/best-pdf-tools" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200">Best PDF Tools</Link></li>
+              <li><Link href="/toolkit/best-seo-tools" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200">Best SEO Tools</Link></li>
+              <li><Link href="/toolkit/designer-toolkit" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200">Designer Toolkit</Link></li>
+            </ul>
+          </div>
         </div>
 
         {/* Bottom */}

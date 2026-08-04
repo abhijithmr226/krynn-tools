@@ -1,0 +1,720 @@
+# Krynn Tools — Full AI & Developer Knowledge Base Specification
+
+> Krynn Tools is a privacy-first collection of 140+ browser-based web tools for PDF manipulation, image processing, developer utilities, web design generators, calculators, and AI prompt engineering.
+> **Privacy Guarantee:** All tools execute 100% client-side in local browser memory using WebAssembly and Web APIs. Files and user inputs are never uploaded to remote servers.
+
+---
+
+## 🛠️ Complete Category Directory
+
+### PDF Tools (pdf)
+Compress, merge, split, convert, crop, watermark, and edit PDF files online for free.
+
+#### [Add Page Numbers to PDF](https://www.krynntools.online/pdf/add-page-numbers)
+- **Description:** Add page numbers to PDF documents online free. Customize font size, position, margins, and page ranges 100% locally.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload or drag and drop your PDF file into the workspace. → Select page number position (Bottom Center, Bottom Right, Top Right). → Choose number format (e.g. 'Page 1 of N' or '1'). → Click Process & Download to export your numbered PDF document.
+
+#### [Compress PDF](https://www.krynntools.online/pdf/compress-pdf)
+- **Description:** Reduce PDF file size online free without losing quality. 100% client-side processing.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Click the upload area or drag your PDF file into the drop zone. → Select your preferred compression quality — low, medium, or high. → Click Compress to reduce file size using client-side processing. → Download your optimized PDF instantly — no server upload needed.
+
+#### [PDF to Word](https://www.krynntools.online/pdf/pdf-to-word)
+- **Description:** Convert PDF to Word DOCX documents online free while preserving formatting and layout.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload your PDF file by dragging it into the conversion zone. → The tool will analyze the PDF content and prepare it for DOCX conversion. → Click Convert to transform the PDF into an editable Word document. → Download your Word DOCX file — ready to edit in Microsoft Word or Google Docs.
+
+#### [Word to PDF](https://www.krynntools.online/pdf/word-to-pdf)
+- **Description:** Convert Word documents to PDF format with perfect layout retention and formatting.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Merge PDF](https://www.krynntools.online/pdf/merge-pdf)
+- **Description:** Combine multiple PDF files into a single document in any order you choose.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload two or more PDF files by dragging them into the merge zone. → Reorder the files by dragging them into your desired sequence. → Click Merge PDF to combine all documents into one. → Download the merged PDF file — ready to share or archive.
+
+#### [Split PDF](https://www.krynntools.online/pdf/split-pdf)
+- **Description:** Extract specific pages or ranges from a PDF into separate files instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload your PDF file by dragging it into the drop zone or clicking to browse. → Choose how to split — by page range, individual pages, or every N pages. → Select the specific pages or ranges you want to extract. → Click Split and download your separated PDF files.
+
+#### [Rotate PDF](https://www.krynntools.online/pdf/rotate-pdf)
+- **Description:** Rotate all or selected PDF pages by 90, 180, or 270 degrees instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Delete PDF Pages](https://www.krynntools.online/pdf/delete-pdf-pages)
+- **Description:** Remove unwanted pages from a PDF file with a simple page selector and preview.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Protect PDF](https://www.krynntools.online/pdf/protect-pdf)
+- **Description:** Encrypt your PDF with a strong password to prevent unauthorized access and sharing.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload the PDF you want to protect by dragging it into the drop zone. → Enter a strong password in the password field. → Choose permissions — whether to allow printing, copying, and editing. → Click Protect PDF and download your encrypted document.
+
+#### [Unlock PDF](https://www.krynntools.online/pdf/unlock-pdf)
+- **Description:** Remove password protection from a locked PDF file for unrestricted viewing and editing.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload your password-protected PDF by dragging it into the drop zone. → Enter the password that was used to encrypt the document. → Click Unlock PDF to remove the password protection. → Download your unlocked PDF — no password required to open it.
+
+#### [PDF to JPG](https://www.krynntools.online/pdf/pdf-to-jpg)
+- **Description:** Convert each PDF page into a high-resolution JPG image for easy sharing and editing.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Drag your PDF into the conversion zone or click to browse for a file. → Select output quality — standard, high, or maximum resolution. → Click Convert to render each PDF page as a JPG image. → Download individual JPG images or a ZIP archive of all pages.
+
+#### [JPG to PDF](https://www.krynntools.online/pdf/jpg-to-pdf)
+- **Description:** Turn JPG photos into a polished PDF document with adjustable page size and layout.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Excel to PDF](https://www.krynntools.online/pdf/excel-to-pdf)
+- **Description:** Export Excel spreadsheets to PDF with accurate table and chart rendering.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [PowerPoint to PDF](https://www.krynntools.online/pdf/ppt-to-pdf)
+- **Description:** Convert PowerPoint presentations to PDF while keeping slides and animations intact.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Extract Images from PDF](https://www.krynntools.online/pdf/extract-images-from-pdf)
+- **Description:** Pull out every embedded image from a PDF as individual files instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [OCR PDF](https://www.krynntools.online/pdf/ocr-pdf)
+- **Description:** Recognize and extract text from scanned PDFs and image-based documents using OCR technology.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Rearrange PDF Pages](https://www.krynntools.online/pdf/rearrange-pdf)
+- **Description:** Drag and drop to reorder PDF pages in any sequence you want with a visual editor.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Crop PDF](https://www.krynntools.online/pdf/crop-pdf)
+- **Description:** Crop PDF pages by setting custom margin values to trim edges and adjust page layout.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Add Page Numbers](https://www.krynntools.online/pdf/add-page-numbers)
+- **Description:** Add page numbers to every page of your PDF with custom position, font, and style.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Add Watermark to PDF](https://www.krynntools.online/pdf/add-watermark)
+- **Description:** Overlay text watermarks on every page of your PDF with custom font, size, and opacity.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Repair PDF](https://www.krynntools.online/pdf/repair-pdf)
+- **Description:** Fix corrupted or damaged PDF files by re-encoding them with pdf-lib for recovery.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Sign PDF](https://www.krynntools.online/pdf/sign-pdf)
+- **Description:** Add a signature image overlay to any page of your PDF document for electronic signing.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload your PDF document by dragging it into the signing zone. → Draw, type, or upload your signature image. → Position the signature on the desired page and resize as needed. → Click Sign PDF and download your signed document.
+
+#### [HTML to PDF](https://www.krynntools.online/pdf/html-to-pdf)
+- **Description:** Convert HTML code or web pages into a downloadable PDF document instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### Image Tools (image)
+Compress, resize, convert, and edit images without uploading to a server.
+
+#### [Compress Image](https://www.krynntools.online/image/compress-image)
+- **Description:** Shrink JPEG, PNG, and WebP file sizes while keeping visual quality high.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Drag your image (JPEG, PNG, WebP) into the compression zone or click to browse. → Choose compression quality — low, medium, or high. → Click Compress to optimize the image using Canvas API processing. → Download your compressed image with reduced file size.
+
+#### [Resize Image](https://www.krynntools.online/image/resize-image)
+- **Description:** Scale images to exact pixel dimensions or percentage with aspect ratio lock.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Crop Image](https://www.krynntools.online/image/crop-image)
+- **Description:** Trim unwanted areas from photos using preset or custom crop dimensions.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Rotate Image](https://www.krynntools.online/image/rotate-image)
+- **Description:** Spin images to any angle or flip them horizontally and vertically.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Flip Image](https://www.krynntools.online/image/flip-image)
+- **Description:** Mirror images horizontally or vertically to correct orientation issues.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [PNG to JPG](https://www.krynntools.online/image/png-to-jpg)
+- **Description:** Convert PNG images to lightweight JPG format with adjustable quality slider.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [JPG to PNG](https://www.krynntools.online/image/jpg-to-png)
+- **Description:** Transform JPG photos into lossless PNG files with optional transparency support.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [WEBP Converter](https://www.krynntools.online/image/webp-converter)
+- **Description:** Convert images to or from modern WebP format for faster web loading and storage.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [SVG to PNG](https://www.krynntools.online/image/svg-to-png)
+- **Description:** Rasterize vector SVG graphics into pixel-perfect PNG images at any resolution.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Remove Background](https://www.krynntools.online/image/remove-background)
+- **Description:** Automatically strip backgrounds from photos to get clean transparent cutouts.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload your photo by dragging it into the drop zone or clicking to browse. → The AI automatically detects the subject and removes the background. → Preview the result with a transparent or solid color background. → Download your cutout as a PNG with transparent background.
+
+#### [Blur Image](https://www.krynntools.online/image/blur-image)
+- **Description:** Apply adjustable Gaussian blur to images for privacy protection or artistic effect.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Sharpen Image](https://www.krynntools.online/image/sharpen-image)
+- **Description:** Enhance blurry or soft images by boosting edge contrast and fine detail.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Watermark Image](https://www.krynntools.online/image/watermark-image)
+- **Description:** Overlay custom text or logo watermarks on photos to protect ownership and branding.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Add Text to Image](https://www.krynntools.online/image/add-text-to-image)
+- **Description:** Place styled text overlays on any image with custom font, color, and size controls.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Image Color Picker](https://www.krynntools.online/image/color-picker)
+- **Description:** Click anywhere on an image to extract its exact HEX, RGB, and HSL color values.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [GIF to JPG](https://www.krynntools.online/image/gif-to-jpg)
+- **Description:** Convert animated or static GIF images to high-quality JPG format instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [HEIC Converter](https://www.krynntools.online/image/heic-converter)
+- **Description:** Convert Apple HEIC photos to JPG or PNG format for universal compatibility.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Drag your HEIC photos into the conversion zone — batch upload supported. → Choose your output format: JPG or PNG. → Click Convert to transform Apple HEIC files to universal formats. → Download converted images individually or as a ZIP archive.
+
+#### [TIFF Converter](https://www.krynntools.online/image/tiff-converter)
+- **Description:** Convert TIFF images to JPG, PNG, or WebP format with quality controls.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [PSD Converter](https://www.krynntools.online/image/psd-converter)
+- **Description:** Convert Photoshop PSD files to PNG, JPG, or WebP without Photoshop installed.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [RAW Converter](https://www.krynntools.online/image/raw-converter)
+- **Description:** Convert camera RAW files (CR2, NEF, ARW, DNG) to standard JPG or PNG images.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [HTML to Image](https://www.krynntools.online/image/html-to-image)
+- **Description:** Convert HTML code or web page snippets into downloadable PNG or JPG images.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Meme Generator](https://www.krynntools.online/image/meme-generator)
+- **Description:** Create custom memes by adding top and bottom text to any image with styling options.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload your image by dragging it into the meme zone or clicking to browse. → Type your top text and bottom text with custom font, size, and color. → Preview your meme in real-time with the classic meme layout. → Download your meme as a PNG or JPG — no watermark added.
+
+#### [Image Upscaler](https://www.krynntools.online/image/image-upscaler)
+- **Description:** Enlarge images up to 4x while enhancing quality using AI-powered interpolation.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload your image by dragging it into the upscaling zone. → Select the upscale factor — 2x or 4x the original dimensions. → Click Upscale to enhance the image using AI interpolation. → Download your upscaled image with improved resolution and detail.
+
+#### [OCR Image to Text](https://www.krynntools.online/image/ocr-image-to-text)
+- **Description:** Extract text from images using OCR technology. Supports JPG, PNG, WebP, and BMP formats. 100% client-side.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### Text Tools (text)
+Count words, convert case, sort text, generate content, and more.
+
+#### [Word Counter](https://www.krynntools.online/text/word-counter)
+- **Description:** Instantly count words, characters, sentences, and paragraphs in any text with detailed stats.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste or type your text into the input area. → View instant stats — word count, character count, sentences, and paragraphs. → See reading time and speaking time estimates automatically. → Copy the stats or clear the input to start over.
+
+#### [Character Counter](https://www.krynntools.online/text/character-counter)
+- **Description:** Get detailed character stats including letters, digits, spaces, and whitespace counts.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Case Converter](https://www.krynntools.online/text/case-converter)
+- **Description:** Switch text between UPPERCASE, lowercase, Title Case, and Sentence case instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste your text into the input field. → Choose from UPPERCASE, lowercase, Title Case, Sentence case, or camelCase. → Click the desired case button to transform your text instantly. → Copy the converted text to your clipboard.
+
+#### [Remove Duplicate Lines](https://www.krynntools.online/text/remove-duplicate-lines)
+- **Description:** Strip out repeated lines from text while preserving original order and formatting.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Text Sorter](https://www.krynntools.online/text/text-sorter)
+- **Description:** Arrange lines alphabetically, reverse order, or numerically in one click.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Reverse Text](https://www.krynntools.online/text/reverse-text)
+- **Description:** Reverse entire text strings, individual words, or character sequences instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Remove Extra Spaces](https://www.krynntools.online/text/remove-extra-spaces)
+- **Description:** Clean up double spaces, tabs, and trailing whitespace from any text automatically.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Line Number Generator](https://www.krynntools.online/text/line-number-generator)
+- **Description:** Prepend sequential line numbers to every line of your pasted text or code.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Slug Generator](https://www.krynntools.online/text/slug-generator)
+- **Description:** Transform any text into a URL-safe slug with hyphens and lowercase letters for SEO.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Lorem Ipsum Generator](https://www.krynntools.online/text/lorem-ipsum-generator)
+- **Description:** Generate realistic placeholder text with custom paragraph and word counts for design.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Random Text Generator](https://www.krynntools.online/text/random-text-generator)
+- **Description:** Produce random words, sentences, or paragraphs for testing and mockups.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Text Diff Checker](https://www.krynntools.online/text/text-diff-checker)
+- **Description:** Compare two text blocks side by side with highlighted additions and removals.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [HTML Encoder](https://www.krynntools.online/text/html-encoder)
+- **Description:** Convert special characters to HTML entity codes for safe web embedding.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [HTML Decoder](https://www.krynntools.online/text/html-decoder)
+- **Description:** Translate HTML entity codes back into readable plain text characters instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Markdown Previewer](https://www.krynntools.online/text/markdown-previewer)
+- **Description:** Render Markdown to a live HTML preview with split-pane editing and real-time updates.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### Developer Tools (dev)
+Format JSON, encode Base64, generate UUIDs, test regex, and more.
+
+#### [UUID v4 & v7 Generator](https://www.krynntools.online/dev/uuid-generator)
+- **Description:** Generate bulk cryptographically secure UUID v4 and time-ordered UUID v7 strings online free. 1-click copy and JSON array export.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Choose UUID version (v4 Random or v7 Time-Ordered). → Set quantity (1 to 100 UUIDs). → Click Generate to produce fresh UUID strings instantly. → Copy individual UUIDs or export as bulk list.
+
+#### [URL Encoder & Decoder](https://www.krynntools.online/dev/url-encoder-decoder)
+- **Description:** Encode or decode URLs online free. Convert special characters, spaces, and query parameters into percentage-encoded URI format.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste your URL or raw string into the workspace. → Choose Encode URL or Decode URL. → The converted output is rendered instantly. → Click Copy Result to clipboard.
+
+#### [cURL to Code Converter](https://www.krynntools.online/dev/curl-converter)
+- **Description:** Convert cURL commands to JavaScript fetch, Axios, Python requests, Go, or Rust code online free. 100% browser-side parsing.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste your cURL command into the input panel. → Select your target language (JavaScript Fetch, Axios, Python, Go, or Rust). → The tool parses headers, HTTP method, and body data automatically. → Click Copy Code to copy the ready-to-run code snippet.
+
+#### [Regex Tester & Visualizer](https://www.krynntools.online/dev/regex-tester)
+- **Description:** Test and debug Regular Expressions (Regex) online free. Real-time match highlighting, flag controls, and match group extraction.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter your Regular Expression pattern and select flags (Global, Case-Insensitive, Multiline). → Type or paste test string content into the workspace. → View highlighted matches and captured group parameters in real-time. → Copy match arrays or formatted regex strings.
+
+#### [JWT Decoder & Inspector](https://www.krynntools.online/dev/jwt-decoder)
+- **Description:** Decode JSON Web Tokens (JWT) online free. Inspect Header, Payload, and Signature parameters locally in your browser with expiration tracking.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste your encoded JWT string into the input panel. → The decoder automatically splits and parses the Header, Payload, and Signature. → Inspect claims, expiration dates (exp), issued time (iat), and user parameters. → Copy formatted JSON payloads instantly.
+
+#### [JSON Formatter](https://www.krynntools.online/dev/json-formatter)
+- **Description:** Prettify minified JSON with syntax highlighting, error detection, and tree view.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [JSON Validator](https://www.krynntools.online/dev/json-validator)
+- **Description:** Check JSON syntax and pinpoint exact error locations with line numbers and suggestions.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [JSON to CSV](https://www.krynntools.online/dev/json-to-csv)
+- **Description:** Flatten nested JSON arrays into downloadable CSV spreadsheets instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [CSV to JSON](https://www.krynntools.online/dev/csv-to-json)
+- **Description:** Parse CSV data into structured JSON arrays with proper type inference and formatting.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [XML Formatter](https://www.krynntools.online/dev/xml-formatter)
+- **Description:** Pretty-print minified XML with correct indentation and syntax coloring.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Base64 Encoder & Decoder](https://www.krynntools.online/dev/base64-encode)
+- **Description:** Encode text or files to Base64 and decode Base64 strings back to plain text.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Base64 Decoder](https://www.krynntools.online/dev/base64-decode)
+- **Description:** Paste a Base64 string and instantly get the original text or binary data.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [URL Encoder](https://www.krynntools.online/dev/url-encode)
+- **Description:** Encode special characters in URLs to make them safe for web transmission.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [URL Decoder](https://www.krynntools.online/dev/url-decode)
+- **Description:** Decode percent-encoded URL strings back to their original readable form.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Regex Tester](https://www.krynntools.online/dev/regex-tester)
+- **Description:** Test regular expressions with live match highlighting and capture group display.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [UUID Generator](https://www.krynntools.online/dev/uuid-generator)
+- **Description:** Generate UUID v4 identifiers one at a time or in batches up to 1000.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Hash Generator](https://www.krynntools.online/dev/hash-generator)
+- **Description:** Compute MD5, SHA1, SHA256, and SHA512 hashes from any input text securely.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [JWT Decoder](https://www.krynntools.online/dev/jwt-decoder)
+- **Description:** Decode JSON Web Tokens to view the header, payload, and signature clearly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [SQL Formatter](https://www.krynntools.online/dev/sql-formatter)
+- **Description:** Beautify and indent messy SQL queries with keyword-aware formatting and highlighting.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [CSS Minifier](https://www.krynntools.online/dev/css-minifier)
+- **Description:** Strip whitespace and comments from CSS to produce compact production-ready code.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [JSON to TypeScript](https://www.krynntools.online/dev/json-to-typescript)
+- **Description:** Convert JSON objects into clean TypeScript interfaces or Zod schemas instantly in your browser.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste your JSON payload into the input editor. → Optionally change the Root Type Name (e.g. User, Product, Response). → Toggle between TypeScript Interface and Zod Schema generation. → Click Copy Code to copy the formatted TypeScript or Zod code directly to your clipboard.
+
+### Web Design Tools (design)
+Generate CSS gradients, box shadows, color palettes, and more.
+
+#### [CSS Border Radius Generator](https://www.krynntools.online/design/border-radius-generator)
+- **Description:** Create custom CSS border-radius curves and organic 8-point shapes online free. Live interactive preview and 1-click CSS code copy.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Adjust corner sliders (Top-Left, Top-Right, Bottom-Right, Bottom-Left). → Toggle 8-point advanced mode for organic blob curves. → Copy generated CSS `border-radius` code instantly.
+
+#### [Glassmorphism CSS Generator](https://www.krynntools.online/design/glassmorphism-generator)
+- **Description:** Design modern glassmorphic frosted UI cards online free. Customize backdrop blur, background transparency, border, and shadows.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Adjust backdrop blur slider (0px to 30px). → Set background opacity and border highlight color. → View live glass card preview against dynamic background. → Copy CSS code including `backdrop-filter: blur(...)` snippet.
+
+#### [SVG Code Cleaner & Optimizer](https://www.krynntools.online/design/svg-optimizer)
+- **Description:** Clean and minify inline SVG code online free. Strip XML comments, metadata tags, and reduce SVG file size.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste your SVG code or upload an SVG graphic. → Toggle cleanup options (Remove Comments, Strip Metadata, Collapse Whitespace). → View real-time file size reduction and optimized SVG code. → Copy clean SVG code or download the minified file.
+
+#### [CSS Gradient Generator](https://www.krynntools.online/design/gradient-generator)
+- **Description:** Create beautiful linear, radial, and conic CSS gradients online free. Customize color stops, angles, and export clean CSS code.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Choose your gradient type — Linear, Radial, or Conic. → Set colors using the color pickers or choose from popular design presets. → Adjust direction angle sliders and color stop percentages. → Click Copy CSS to copy clean CSS background code to your clipboard.
+
+#### [CSS Gradient Generator](https://www.krynntools.online/design/css-gradient-generator)
+- **Description:** Build linear, radial, and conic CSS gradients with a live visual editor and code export.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Box Shadow Generator](https://www.krynntools.online/design/box-shadow-generator)
+- **Description:** Design CSS box shadows with interactive controls for blur, spread, and color.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Border Radius Generator](https://www.krynntools.online/design/border-radius-generator)
+- **Description:** Create complex CSS border-radius values with a visual corner editor and live preview.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [CSS Clip Path Generator](https://www.krynntools.online/design/clip-path-generator)
+- **Description:** Shape element clipping paths using circles, polygons, and custom points visually.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Color Palette Generator](https://www.krynntools.online/design/color-palette-generator)
+- **Description:** Generate harmonious color schemes from a base color using color theory rules.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [HEX to RGB Converter](https://www.krynntools.online/design/hex-rgb-converter)
+- **Description:** Convert between HEX, RGB, HSL, and CSS color formats with one click.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Tailwind Color Generator](https://www.krynntools.online/design/tailwind-color-generator)
+- **Description:** Find the closest Tailwind CSS class for any custom HEX or RGB color value.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Font Pairing Tool](https://www.krynntools.online/design/font-pairing-tool)
+- **Description:** Discover complementary Google Font combinations for headings and body text.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [SVG Wave Generator](https://www.krynntools.online/design/svg-wave-generator)
+- **Description:** Design smooth SVG wave dividers with customizable amplitude and segments.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [CSS Animation Generator](https://www.krynntools.online/design/css-animation-generator)
+- **Description:** Craft CSS keyframe animations with a timeline editor and live preview.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### Calculators (calculators)
+BMI, age, percentage, EMI, unit converters, and more free calculators.
+
+#### [BMI Calculator](https://www.krynntools.online/calculators/bmi-calculator)
+- **Description:** Compute your Body Mass Index from height and weight with WHO category labels.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter your weight in kilograms or pounds. → Enter your height in centimeters or feet/inches. → Click Calculate to compute your Body Mass Index. → View your BMI result with WHO category classification and health range.
+
+#### [Age Calculator](https://www.krynntools.online/calculators/age-calculator)
+- **Description:** Find your exact age in years, months, days, hours, and total days lived.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Percentage Calculator](https://www.krynntools.online/calculators/percentage-calculator)
+- **Description:** Solve percentage problems including increase, decrease, and difference formulas.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Loan EMI Calculator](https://www.krynntools.online/calculators/loan-emi-calculator)
+- **Description:** Calculate monthly EMI payments with a full amortization schedule breakdown.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Compound Interest Calculator](https://www.krynntools.online/calculators/compound-interest-calculator)
+- **Description:** Project investment growth with compounding frequency and time period options.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Discount Calculator](https://www.krynntools.online/calculators/discount-calculator)
+- **Description:** Determine the final sale price and total savings after applying a discount percentage.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [GST/VAT Calculator](https://www.krynntools.online/calculators/gst-vat-calculator)
+- **Description:** Add GST or VAT to any amount or reverse-calculate tax from a total price.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Tip Calculator](https://www.krynntools.online/calculators/tip-calculator)
+- **Description:** Split restaurant bills and calculate tip amounts with per-person breakdowns.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Time Difference Calculator](https://www.krynntools.online/calculators/time-difference-calculator)
+- **Description:** Find the exact duration between two dates including days, hours, and minutes.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Date Calculator](https://www.krynntools.online/calculators/date-calculator)
+- **Description:** Add or subtract days, weeks, months, or years from any starting date easily.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Unit Converter](https://www.krynntools.online/calculators/unit-converter)
+- **Description:** Convert units for length, weight, temperature, volume, and area instantly online.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Select the measurement category — length, weight, temperature, volume, or area. → Choose the 'from' and 'to' units from the dropdown menus. → Enter your value in the input field. → View the converted result instantly — no button click needed.
+
+#### [Currency Converter](https://www.krynntools.online/calculators/currency-converter)
+- **Description:** Convert between world currencies using up-to-date exchange rate data in real time.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Scientific Calculator](https://www.krynntools.online/calculators/scientific-calculator)
+- **Description:** Perform trigonometry, logarithms, exponents, and other advanced math operations.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Fuel Cost Calculator](https://www.krynntools.online/calculators/fuel-cost-calculator)
+- **Description:** Estimate total fuel expenses for a trip using distance, mileage, and fuel price.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Calorie Calculator](https://www.krynntools.online/calculators/calorie-calculator)
+- **Description:** Calculate daily calorie needs based on age, weight, height, and activity level.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### Security Tools (security)
+Generate passwords, hashes, QR codes, and check password strength.
+
+#### [Password Strength & Entropy Meter](https://www.krynntools.online/security/password-meter)
+- **Description:** Check password strength and calculate entropy bits online free. Test vulnerability, time-to-crack estimates, and character pool analysis.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Type or paste a password into the test field. → View entropy score (bits), estimated brute-force crack time, and strength level. → Review character pool breakdown (lowercase, uppercase, numbers, symbols). → Generate a strong, high-entropy password if needed.
+
+#### [Password Generator](https://www.krynntools.online/security/password-generator)
+- **Description:** Create strong random passwords with customizable length and character rules for maximum security.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Set your desired password length using the slider or input field. → Toggle character options — uppercase, lowercase, numbers, and symbols. → Click Generate to create a new random password instantly. → Copy the password to your clipboard with one click.
+
+#### [Password Strength Checker](https://www.krynntools.online/security/password-strength-checker)
+- **Description:** Analyze password security with crack-time estimates and improvement tips.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [MD5 Generator](https://www.krynntools.online/security/md5-generator)
+- **Description:** Generate MD5 hash digests from any text string for integrity verification and security.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [SHA256 Generator](https://www.krynntools.online/security/sha256-generator)
+- **Description:** Compute SHA-256 cryptographic hashes for secure data fingerprinting and verification.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [QR Code Generator](https://www.krynntools.online/security/qr-code-generator)
+- **Description:** Create QR codes for URLs, text, WiFi credentials, and contact details instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter the URL, text, or WiFi credentials you want to encode. → Customize the QR code size, error correction level, and colors. → Click Generate to create your QR code instantly. → Download the QR code as PNG, SVG, or copy it to your clipboard.
+
+#### [QR Code Scanner](https://www.krynntools.online/security/qr-code-scanner)
+- **Description:** Decode QR codes by uploading an image file or using your device camera instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Random Token Generator](https://www.krynntools.online/security/random-token-generator)
+- **Description:** Produce cryptographically secure tokens in hex, base64, or alphanumeric formats.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### Misc Tools (misc)
+Random numbers, dice roller, coin flip, barcode generator, and more.
+
+#### [Barcode Generator](https://www.krynntools.online/misc/barcode-generator)
+- **Description:** Create scannable barcodes in CODE128, EAN, UPC, and other popular formats instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Random Number Generator](https://www.krynntools.online/misc/random-number-generator)
+- **Description:** Generate random integers or decimals within any minimum and maximum range.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Dice Roller](https://www.krynntools.online/misc/dice-roller)
+- **Description:** Roll virtual D4, D6, D8, D10, D12, and D20 dice with animated visible results.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Coin Flip](https://www.krynntools.online/misc/coin-flip)
+- **Description:** Flip a virtual coin for fair heads-or-tails random decision making online.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [UUID Batch Generator](https://www.krynntools.online/misc/uuid-batch-generator)
+- **Description:** Generate up to 1000 unique UUID v4 values at once for bulk data and testing needs.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Time Zone Converter](https://www.krynntools.online/misc/time-zone-converter)
+- **Description:** Convert a date and time between any two of the world's time zones instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [File Checksum Calculator](https://www.krynntools.online/misc/file-checksum-calculator)
+- **Description:** Compute MD5, SHA-256, and SHA-512 checksums for any uploaded file to verify integrity.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Internet Speed Test](https://www.krynntools.online/misc/internet-speed-test)
+- **Description:** Measure your download and upload connection speed with a lightweight client-side test.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Spinner Wheel](https://www.krynntools.online/misc/spinner-wheel)
+- **Description:** Spin the wheel with custom options for random picking, giveaways, and decisions.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [File Converter](https://www.krynntools.online/misc/file-converter)
+- **Description:** Convert files between formats instantly. Supports images, text, and more. 100% client-side, no upload needed.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Resume Builder](https://www.krynntools.online/misc/resume-builder)
+- **Description:** Create a professional resume in minutes with multiple templates and instant PDF export.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### Social Media Tools (social-media)
+Character counters, image resizers, hashtag tools, and more for social media.
+
+#### [Instagram Bio Counter](https://www.krynntools.online/social-media/instagram-bio-counter)
+- **Description:** Count characters, words, and lines for Instagram bios and captions with live character limits.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Username Validator](https://www.krynntools.online/social-media/username-validator)
+- **Description:** Check if usernames meet Instagram, TikTok, and Twitter/X format requirements instantly.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Social Media Image Resizer](https://www.krynntools.online/social-media/social-image-resizer)
+- **Description:** Resize images for Instagram, Facebook, Twitter, LinkedIn, and YouTube with preset sizes.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [Hashtag Counter](https://www.krynntools.online/social-media/hashtag-counter)
+- **Description:** Count hashtags in your text and get platform-specific limits for Instagram and TikTok.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### AI Writing Tools (ai-writing)
+AI-powered writing assistants for essays, blogs, social posts, and more.
+
+#### [ChatGPT Prompt Generator](https://www.krynntools.online/ai-writing/chatgpt-prompt-generator)
+- **Description:** Generate structured, high-performing ChatGPT prompts online free. Build role, context, task instructions, and format rules for GPT-4o.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Select your AI Persona/Role (e.g., Senior Software Engineer, Copywriter, SEO Specialist). → Enter your topic or task details in the input workspace. → Choose desired output format (Markdown table, bullet points, step-by-step). → Click Copy Prompt to copy your optimized ChatGPT prompt.
+
+#### [Midjourney Prompt Generator](https://www.krynntools.online/ai-writing/midjourney-prompt-generator)
+- **Description:** Build detailed Midjourney v6 and Niji image prompts online free. Customize aspect ratios (--ar), lighting, style, and chaos parameters.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Type your subject description into the prompt box. → Select art style (Photorealistic, Anime, Cyberpunk, 3D Render, Oil Painting). → Set aspect ratio (--ar 16:9, 1:1, 9:16) and lighting effects. → Click Copy Midjourney Prompt and paste into Discord /imagine.
+
+#### [Claude AI Prompt Generator](https://www.krynntools.online/ai-writing/claude-prompt-generator)
+- **Description:** Generate structured Anthropic Claude 3.5 Sonnet prompts online free. Implements XML tags <instructions>, system prompts, and thinking steps.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Specify your system instructions and target domain. → Wrap context data in clean XML tags (<context>, <documents>, <instructions>). → Set output constraints and format guidelines. → Copy your structured Claude prompt instantly.
+
+#### [AI Essay Writer](https://www.krynntools.online/ai-writing/essay-writer)
+- **Description:** Generate well-structured essays on any topic with AI-powered writing assistance and research support.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter your essay topic or prompt in the text field. → Select the essay type — argumentative, narrative, expository, or descriptive. → Choose the desired length and tone — formal, casual, or academic. → Click Generate to create your essay — edit and copy the result.
+
+#### [AI Paragraph Writer](https://www.krynntools.online/ai-writing/paragraph-writer)
+- **Description:** Generate coherent paragraphs on any subject with AI writing assistance and topic control.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI Story Generator](https://www.krynntools.online/ai-writing/story-generator)
+- **Description:** Create engaging short stories and narratives with AI-powered creativity and genre options.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI Blog Generator](https://www.krynntools.online/ai-writing/blog-generator)
+- **Description:** Generate complete blog posts on any topic with proper structure and SEO-friendly content.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI Blog Outline](https://www.krynntools.online/ai-writing/blog-outline)
+- **Description:** Generate structured blog outlines with headings, subheadings, and key points for any topic.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI FAQ Generator](https://www.krynntools.online/ai-writing/faq-generator)
+- **Description:** Automatically generate relevant FAQ sections from any content or topic with AI.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI Grammar Fixer](https://www.krynntools.online/ai-writing/grammar-fixer)
+- **Description:** Fix grammar, spelling, and punctuation errors in your text instantly with AI.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI Sentence Rewriter](https://www.krynntools.online/ai-writing/sentence-rewriter)
+- **Description:** Rewrite sentences to improve clarity, tone, or style while preserving the original meaning.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI Content Improver](https://www.krynntools.online/ai-writing/content-improver)
+- **Description:** Enhance and polish your writing for better readability, engagement, and professionalism.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI Business Name Generator](https://www.krynntools.online/ai-writing/business-name-generator)
+- **Description:** Generate creative and memorable business name ideas for your startup or brand.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI LinkedIn Post Generator](https://www.krynntools.online/ai-writing/linkedin-post-generator)
+- **Description:** Create professional LinkedIn posts that drive engagement and grow your network.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+#### [AI Instagram Caption Generator](https://www.krynntools.online/ai-writing/instagram-caption-generator)
+- **Description:** Generate creative Instagram captions with hashtags and emoji suggestions for more engagement.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+
+### SEO Tools (seo)
+Meta tags, robots.txt, sitemaps, Open Graph, and JSON-LD schema markup generators.
+
+#### [Meta Tag Generator & Previewer](https://www.krynntools.online/seo/meta-tag-generator)
+- **Description:** Create HTML meta tags, title tags, descriptions, Open Graph, and Twitter card tags online free with live Google snippet preview.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter your Page Title, Meta Description, and Canonical URL. → Upload or link an Open Graph social preview image. → Preview how your link will display on Google, Facebook, and Twitter. → Copy the clean `<meta>` tags into your HTML `<head>`.
+
+#### [JSON-LD Schema Markup Generator](https://www.krynntools.online/seo/schema-generator)
+- **Description:** Generate Schema.org JSON-LD structured data online free for SoftwareApplication, Article, FAQPage, Organization, and Local Business.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Select your Schema type (SoftwareApplication, FAQPage, Article, Organization). → Fill in name, description, rating, author, and price fields. → The generator formats valid JSON-LD code instantly. → Copy and paste the script tag into your web page `<head>`.
+
+#### [Robots.txt Generator & Validator](https://www.krynntools.online/seo/robots-txt-generator)
+- **Description:** Create and validate clean robots.txt files online free. Configure User-agent rules, Disallow paths, delay rules, and XML sitemap links.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Set default permissions for all web crawlers (User-agent: *). → Add Disallow paths for admin or private directories (e.g. /admin/, /api/). → Specify your XML Sitemap URL. → Copy your formatted robots.txt file or download it directly.
+
+---
+
+## ⭐ Curated Toolkits & Collections
+
+### [Best AI Tools & Prompt Generators](https://www.krynntools.online/toolkit/best-ai-tools)
+Supercharge your AI workflows with optimized prompt engineering tools for ChatGPT, Claude, Midjourney, and Gemini.
+**Included Tools:** https://www.krynntools.online/ai-writing/chatgpt-prompt-generator, https://www.krynntools.online/ai-writing/midjourney-prompt-generator, https://www.krynntools.online/ai-writing/claude-prompt-generator, https://www.krynntools.online/tool/ai-essay-writer, https://www.krynntools.online/tool/ai-paragraph-writer, https://www.krynntools.online/tool/ai-summarizer, https://www.krynntools.online/tool/ai-rephraser
+
+### [Developer Toolkit — Formatting & Encoders](https://www.krynntools.online/toolkit/developer-toolkit)
+Essential utilities for software engineers, backend developers, and web architects with 100% client-side execution.
+**Included Tools:** https://www.krynntools.online/dev/json-formatter, https://www.krynntools.online/dev/jwt-decoder, https://www.krynntools.online/dev/curl-converter, https://www.krynntools.online/dev/regex-tester, https://www.krynntools.online/dev/uuid-generator, https://www.krynntools.online/dev/json-to-typescript, https://www.krynntools.online/dev/url-encoder-decoder, https://www.krynntools.online/tool/base64-encoder, https://www.krynntools.online/dev/hash-generator
+
+### [Best PDF Tools Suite](https://www.krynntools.online/toolkit/best-pdf-tools)
+Private PDF document utilities processed 100% inside your web browser. No watermarks, no file size caps.
+**Included Tools:** https://www.krynntools.online/pdf/compress-pdf, https://www.krynntools.online/pdf/pdf-to-word, https://www.krynntools.online/pdf/add-page-numbers, https://www.krynntools.online/pdf/ocr-pdf, https://www.krynntools.online/pdf/pdf-to-jpg, https://www.krynntools.online/pdf/unlock-pdf, https://www.krynntools.online/tool/organize-pdf-pages
+
+### [Best SEO & Webmaster Tools](https://www.krynntools.online/toolkit/best-seo-tools)
+Optimize web pages for Google Search and AI answer engines like Perplexity, ChatGPT, and Gemini.
+**Included Tools:** https://www.krynntools.online/seo/meta-tag-generator, https://www.krynntools.online/seo/schema-generator, https://www.krynntools.online/seo/robots-txt-generator, https://www.krynntools.online/tool/sitemap-generator, https://www.krynntools.online/tool/open-graph-generator, https://www.krynntools.online/tool/keyword-density-checker
+
+### [Designer Toolkit — CSS & Color Utilities](https://www.krynntools.online/toolkit/designer-toolkit)
+Generate cross-browser modern CSS code and vibrant color palettes with live interactive previews.
+**Included Tools:** https://www.krynntools.online/design/gradient-generator, https://www.krynntools.online/design/glassmorphism-generator, https://www.krynntools.online/design/border-radius-generator, https://www.krynntools.online/tool/color-palette, https://www.krynntools.online/tool/box-shadow, https://www.krynntools.online/design/svg-optimizer
+
+### [Content Creator Toolkit](https://www.krynntools.online/toolkit/content-creator-toolkit)
+Speed up content creation for YouTube, Instagram, TikTok, LinkedIn, and blogs with fast web utilities.
+**Included Tools:** https://www.krynntools.online/image/compress-image, https://www.krynntools.online/tool/instagram-caption, https://www.krynntools.online/tool/hashtag-generator, https://www.krynntools.online/text/word-counter, https://www.krynntools.online/tool/image-resizer, https://www.krynntools.online/tool/qr-code
+
