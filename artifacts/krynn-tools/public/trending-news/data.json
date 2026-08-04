@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-08-04T09:30:59.952Z",
+  "lastUpdated": "2026-08-04T09:34:12.898Z",
   "totalArticles": 113,
   "articles": [
+    {
+      "id": "e7340102b4f8",
+      "slug": "the-real-story-behind-the-2018-google-walkout",
+      "title": "The Real Story Behind the 2018 Google Walkout",
+      "summary": "In 2018, more than 20,000 employees walked out to protest how Google handled allegations of sexual harassment. Here’s how they organized it from inside the company.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/2018-google-walkout-dont-be-evil-claire-stapleton/",
+      "publishedAt": "Tue, 04 Aug 2026 09:30:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
     {
       "id": "e0daafab940f",
       "slug": "150000-impacted-by-madera-community-hospital-data-breach",
@@ -1790,22 +1806,6 @@
       "tags": [
         "technology",
         "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "d97d14653326",
-      "slug": "prevent-cognitive-debt-by-manually-retyping-llm-generated-code",
-      "title": "Prevent cognitive debt by manually retyping LLM-generated code",
-      "summary": "Article URL: https://ankursethi.com/blog/prevent-cognitive-debt-by-manually-retyping-llm-generated-code/ Comments URL: https://news.ycombinator.com/item?id=49153374 Points: 402 # Comments: 342",
-      "source": "Hacker News",
-      "sourceUrl": "https://ankursethi.com/blog/prevent-cognitive-debt-by-manually-retyping-llm-generated-code/",
-      "publishedAt": "Mon, 03 Aug 2026 09:32:07 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
       ],
       "readTime": 1,
       "image": ""

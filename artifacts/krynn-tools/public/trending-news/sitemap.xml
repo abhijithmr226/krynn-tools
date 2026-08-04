@@ -2,6 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.krynntools.online/trending-news/the-real-story-behind-the-2018-google-walkout</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Krynn Tools</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:title>The Real Story Behind the 2018 Google Walkout</news:title>
+      <news:publication_date>2026-08-04T09:30:00.000Z</news:publication_date>
+      <news:keywords>technology, wired, Technology</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/trending-news/150000-impacted-by-madera-community-hospital-data-breach</loc>
     <news:news>
       <news:publication>
@@ -1343,18 +1355,6 @@
       <news:title>AI Conquered Coding. Fast Food Is Next</news:title>
       <news:publication_date>2026-08-03T10:00:00.000Z</news:publication_date>
       <news:keywords>technology, wired, Technology</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/prevent-cognitive-debt-by-manually-retyping-llm-generated-code</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Krynn Tools</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:title>Prevent cognitive debt by manually retyping LLM-generated code</news:title>
-      <news:publication_date>2026-08-03T09:32:07.000Z</news:publication_date>
-      <news:keywords>open source, hacker-news, Open Source</news:keywords>
     </news:news>
   </url>
 </urlset>
