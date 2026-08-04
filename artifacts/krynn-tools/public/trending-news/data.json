@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-08-04T09:27:58.644Z",
-  "totalArticles": 115,
+  "lastUpdated": "2026-08-04T09:30:59.952Z",
+  "totalArticles": 113,
   "articles": [
     {
       "id": "e0daafab940f",
@@ -1806,38 +1806,6 @@
       "tags": [
         "open source",
         "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "4d93f7acfebb",
-      "slug": "nothing-ear-3a-wireless-earbuds-review-style-meets-value",
-      "title": "Nothing Ear (3a) Wireless Earbuds Review: Style Meets Value",
-      "summary": "The $100 earbuds look and sound better than earbuds nearly twice the price—as long as you can stomach just average noise canceling.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/review/nothing-ear-3a/",
-      "publishedAt": "Mon, 03 Aug 2026 09:30:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "bca6c75f939a",
-      "slug": "the-guardrail-guy-went-viral-for-posting-about-flock-cameras-then-someone-destro",
-      "title": "The ‘Guardrail Guy’ Went Viral for Posting About Flock Cameras. Then Someone Destroyed Them",
-      "summary": "Steve Eimers, also known as the “Guardrail Guy,” is done calling out license plate readers after two that appeared in his videos were vandalized.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/flock-cameras-guardrail-guy-advocacy-damage-people-dont-like-alprs/",
-      "publishedAt": "Mon, 03 Aug 2026 09:30:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
       ],
       "readTime": 1,
       "image": ""

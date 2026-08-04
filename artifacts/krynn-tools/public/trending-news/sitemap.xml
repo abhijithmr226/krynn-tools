@@ -1357,28 +1357,4 @@
       <news:keywords>open source, hacker-news, Open Source</news:keywords>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/nothing-ear-3a-wireless-earbuds-review-style-meets-value</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Krynn Tools</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:title>Nothing Ear (3a) Wireless Earbuds Review: Style Meets Value</news:title>
-      <news:publication_date>2026-08-03T09:30:00.000Z</news:publication_date>
-      <news:keywords>technology, wired, Technology</news:keywords>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/trending-news/the-guardrail-guy-went-viral-for-posting-about-flock-cameras-then-someone-destro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Krynn Tools</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:title>The ‘Guardrail Guy’ Went Viral for Posting About Flock Cameras. Then Someone Destroyed Them</news:title>
-      <news:publication_date>2026-08-03T09:30:00.000Z</news:publication_date>
-      <news:keywords>technology, wired, Technology</news:keywords>
-    </news:news>
-  </url>
 </urlset>

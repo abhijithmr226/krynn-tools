@@ -56,18 +56,37 @@ async function callOpenRouter(body: object, apiKey: string) {
   });
 }
 
-async function callPollinations(messages: Array<{ role: string; content: string }>) {
-  return fetch(POLLINATIONS_URL, {
+async function callPollinations(prompt: string, systemInstruction?: string) {
+  try {
+    const url = `https://text.pollinations.ai/${encodeURIComponent(prompt)}?system=${encodeURIComponent(systemInstruction || "")}`;
+    const res = await fetch(url);
+    if (res.ok) {
+      const text = await res.text();
+      if (text && text.trim()) return text.trim();
+    }
+  } catch {
+    // try POST fallback
+  }
+
+  const res = await fetch(POLLINATIONS_URL, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      messages,
+      messages: [
+        ...(systemInstruction ? [{ role: "system", content: systemInstruction }] : []),
+        { role: "user", content: prompt }
+      ],
       model: "openai",
-      seed: 42,
     }),
   });
+
+  if (res.ok) {
+    const text = await res.text();
+    if (text && text.trim()) return text.trim();
+  }
+  return null;
 }
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
@@ -164,13 +183,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   // 3. Guaranteed Keyless Fallback Engine (Pollinations AI)
   try {
-    const polRes = await callPollinations(messages);
-    if (polRes.ok) {
-      const text = await polRes.text();
-      if (text && text.trim()) {
-        res.status(200).json({ text: text.trim(), engine: "pollinations/openai" });
-        return;
-      }
+    const text = await callPollinations(prompt, systemInstruction);
+    if (text) {
+      res.status(200).json({ text, engine: "pollinations/openai" });
+      return;
     }
   } catch (err) {
     console.error("Pollinations AI engine failed:", err);
