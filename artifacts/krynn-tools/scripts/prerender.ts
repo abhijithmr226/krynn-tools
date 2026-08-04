@@ -488,6 +488,79 @@ async function prerender() {
         desc: "Must-have tools for content creators and social media managers. Compress images, generate Instagram captions, hashtags, and resize photos.",
         keywords: "content creator tools, image compressor, hashtag generator, instagram caption generator"
       },
+      // Programmatic SEO Hubs
+      {
+        slug: "convert/png-to-jpg",
+        title: "PNG to JPG Converter Online Free — No Upload | Krynn Tools",
+        desc: "Convert PNG images to JPG format online for free with zero sign-up and 100% private in-browser WebAssembly processing.",
+        keywords: "png to jpg converter, convert png to jpg online free, png to jpg no upload"
+      },
+      {
+        slug: "convert/csv-to-json",
+        title: "CSV to JSON Converter Online Free — Private & Fast | Krynn Tools",
+        desc: "Convert CSV spreadsheets to structured JSON arrays online free. 100% private browser processing.",
+        keywords: "csv to json converter, convert csv to json free, csv to json array online"
+      },
+      {
+        slug: "generators/uuid",
+        title: "UUID v4 & v7 Generator Online Free | Krynn Tools",
+        desc: "Generate cryptographically secure random UUID v4 and time-ordered UUID v7 strings free online.",
+        keywords: "uuid generator, generate uuid v4, uuid v7 generator, guid generator free"
+      },
+      {
+        slug: "generators/password",
+        title: "Strong Password Generator Online Free | Krynn Tools",
+        desc: "Generate random, high-entropy passwords with custom length, numbers, and special symbols free online.",
+        keywords: "password generator free, strong password generator, random password builder"
+      },
+      {
+        slug: "generators/slug",
+        title: "SEO URL Slug Generator Online Free | Krynn Tools",
+        desc: "Convert headlines and titles into clean, lowercase, hyphenated URL slugs for web pages.",
+        keywords: "seo slug generator, url slug builder, generate slug from text"
+      },
+      {
+        slug: "calculators/reading-time",
+        title: "Reading Time Calculator Online Free | Krynn Tools",
+        desc: "Estimate reading time in minutes for blog posts, essays, and articles based on WPM.",
+        keywords: "reading time calculator, estimate article reading time, wpm reading time"
+      },
+      {
+        slug: "calculators/profit-margin",
+        title: "Profit Margin Calculator Online Free | Krynn Tools",
+        desc: "Calculate gross profit margin and markup percentages for products and services.",
+        keywords: "profit margin calculator, gross margin calculator, profit markup calculator"
+      },
+      {
+        slug: "css/glassmorphism",
+        title: "Glassmorphism CSS Generator Online Free | Krynn Tools",
+        desc: "Design frosted glass UI cards with CSS backdrop-filter blur and border styling online free.",
+        keywords: "glassmorphism generator, css frosted glass builder, backdrop filter blur css"
+      },
+      {
+        slug: "css/buttons",
+        title: "CSS Button Generator Online Free | Krynn Tools",
+        desc: "Design custom CSS buttons with gradient backgrounds, hover effects, and rounded borders.",
+        keywords: "css button generator, button generator online, gradient css button"
+      },
+      {
+        slug: "css/shadows",
+        title: "CSS Box Shadow Generator Online Free | Krynn Tools",
+        desc: "Build smooth, multi-layered CSS box shadows with live visual preview and 1-click code copy.",
+        keywords: "css shadow generator, box shadow builder, layered css shadow"
+      },
+      {
+        slug: "prompts/seo",
+        title: "AI SEO Prompt Generator & Prompts Collection | Krynn Tools",
+        desc: "High-performing ChatGPT and Claude prompts for keyword research, meta tag writing, and SEO content outlines.",
+        keywords: "ai seo prompts, chatgpt seo prompt generator, claude seo prompts"
+      },
+      {
+        slug: "prompts/coding",
+        title: "AI Coding Prompt Generator & Prompts Collection | Krynn Tools",
+        desc: "Structured ChatGPT, Cursor, and Claude prompts for code generation, bug fixing, and refactoring.",
+        keywords: "ai coding prompts, chatgpt code prompt generator, cursor prompts"
+      },
     ];
     comparisonPages.forEach((p) => {
       const schema = {

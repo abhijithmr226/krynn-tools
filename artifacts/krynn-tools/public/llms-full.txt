@@ -288,6 +288,41 @@ Count words, convert case, sort text, generate content, and more.
 ### Developer Tools (dev)
 Format JSON, encode Base64, generate UUIDs, test regex, and more.
 
+#### [.env File Generator](https://www.krynntools.online/dev/env-file-generator)
+- **Description:** Generate secure, formatted .env environment variable files with random JWT secrets, database connection strings, and API keys.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Add key-value environment pairs. → Generate random 64-char secret keys. → Download .env file.
+
+#### [Docker Compose Generator](https://www.krynntools.online/dev/docker-compose-generator)
+- **Description:** Visual generator for docker-compose.yml files. Configure PostgreSQL, Redis, Nginx, Node.js, and Python services with environment ports.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Select stack services (Web, DB, Cache). → Configure ports and volume paths. → Copy docker-compose.yml.
+
+#### [Gitignore Generator](https://www.krynntools.online/dev/gitignore-generator)
+- **Description:** Generate customized .gitignore files for Node.js, Python, Go, Rust, React, Next.js, and macOS/Windows system files.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Select your stack (Node, Python, VSCode, macOS). → Click Generate .gitignore. → Download or copy file content.
+
+#### [README Generator](https://www.krynntools.online/dev/readme-generator)
+- **Description:** Create professional GitHub & GitLab README.md files with tech stack badges, license notices, installation steps, and shields.io tags.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Fill in project name & description. → Select shields.io badges. → Copy formatted Markdown.
+
+#### [SQL Query Builder](https://www.krynntools.online/dev/sql-query-builder)
+- **Description:** Visual query builder for SQL SELECT, INSERT, UPDATE, and DELETE statements with JOIN clauses and WHERE filters.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Select database table name. → Choose columns and JOIN types. → Copy formatted SQL code.
+
+#### [JWT Inspector & Decoder](https://www.krynntools.online/dev/jwt-inspector)
+- **Description:** Decode and inspect JSON Web Token (JWT) header, payload claims, expiration timestamps, and signature algorithms safely in your browser.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste JWT token string. → View decoded Header and Payload JSON. → Check token expiration countdown.
+
+#### [CRON Expression Builder](https://www.krynntools.online/dev/cron-builder)
+- **Description:** Visual 5-field CRON expression builder with human-readable schedule explanations and next execution predictions.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Select schedule frequency (minutes, hours, days). → Review human-readable sentence. → Copy 5-field CRON string.
+
 #### [UUID v4 & v7 Generator](https://www.krynntools.online/dev/uuid-generator)
 - **Description:** Generate bulk cryptographically secure UUID v4 and time-ordered UUID v7 strings online free. 1-click copy and JSON array export.
 - **Privacy Model:** 100% Client-side browser execution (zero server upload).
@@ -509,6 +544,21 @@ BMI, age, percentage, EMI, unit converters, and more free calculators.
 ### Security Tools (security)
 Generate passwords, hashes, QR codes, and check password strength.
 
+#### [Password Entropy Calculator](https://www.krynntools.online/security/password-entropy-calculator)
+- **Description:** Calculate exact mathematical entropy bits ($E = L \times \log_2(R)$) and estimated brute-force crack time for passwords.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter password or passphrase. → View Shannon entropy score (bits). → Review character pool breakdown.
+
+#### [Bcrypt Hash Generator](https://www.krynntools.online/security/bcrypt-generator)
+- **Description:** Generate secure bcrypt password hashes with customizable cost factors (work factor 10 to 12) 100% locally in browser memory.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter text string. → Select cost factor (10, 11, 12). → Copy bcrypt hash string.
+
+#### [Multi-Hash Generator (MD5, SHA-256, SHA-512)](https://www.krynntools.online/security/hash-generator)
+- **Description:** Compute cryptographic hashes (MD5, SHA-1, SHA-256, SHA-384, SHA-512) for text strings using Web Crypto API.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste input text. → View instant SHA-256 and SHA-512 hex hashes. → Copy hash to clipboard.
+
 #### [Password Strength & Entropy Meter](https://www.krynntools.online/security/password-meter)
 - **Description:** Check password strength and calculate entropy bits online free. Test vulnerability, time-to-crack estimates, and character pool analysis.
 - **Privacy Model:** 100% Client-side browser execution (zero server upload).
@@ -618,6 +668,36 @@ AI-powered writing assistants for essays, blogs, social posts, and more.
 - **Privacy Model:** 100% Client-side browser execution (zero server upload).
 - **Usage Steps:** Select your AI Persona/Role (e.g., Senior Software Engineer, Copywriter, SEO Specialist). → Enter your topic or task details in the input workspace. → Choose desired output format (Markdown table, bullet points, step-by-step). → Click Copy Prompt to copy your optimized ChatGPT prompt.
 
+#### [AI Prompt Improver](https://www.krynntools.online/ai-writing/ai-prompt-improver)
+- **Description:** Transform basic ChatGPT & Claude text prompts into structured system prompts with role, context, constraints, and output format rules.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste raw prompt text. → Select desired output tone and format rules. → Click Improve Prompt to format. → Copy optimized prompt.
+
+#### [Prompt to JSON Converter](https://www.krynntools.online/ai-writing/prompt-to-json-converter)
+- **Description:** Convert freeform text instructions into valid JSON schema prompts for OpenAI Function Calling & Structured Outputs.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Type plain text rules. → Click Convert to JSON. → Copy JSON schema output.
+
+#### [Prompt Variable Generator](https://www.krynntools.online/ai-writing/prompt-variable-generator)
+- **Description:** Create dynamic prompt templates with reusable variables like {{input}}, {{target}}, and {{style}} for AI workflows.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Write template text with brackets. → Define input variables. → Generate reusable template.
+
+#### [AI Prompt Optimizer](https://www.krynntools.online/ai-writing/ai-prompt-optimizer)
+- **Description:** Optimize token usage and remove redundant fluff from prompts for GPT-4o, Claude 3.5 Sonnet, and Gemini 1.5 Pro.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste prompt text. → Click Compress & Optimize. → View token count savings.
+
+#### [AI Negative Prompt Generator](https://www.krynntools.online/ai-writing/ai-negative-prompt-generator)
+- **Description:** Generate negative prompts for Midjourney, Stable Diffusion, and DALL-E to remove artifacts, extra fingers, and blurry backgrounds.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Select art style (portrait, anime, architecture). → Toggle unwanted attributes. → Copy negative prompt string.
+
+#### [Prompt Token Counter](https://www.krynntools.online/ai-writing/prompt-token-counter)
+- **Description:** Calculate exact BPE token count and estimated API cost for OpenAI GPT-4o, Claude 3.5, and Llama 3.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste text prompt. → View real-time token count. → See cost breakdown by model.
+
 #### [Midjourney Prompt Generator](https://www.krynntools.online/ai-writing/midjourney-prompt-generator)
 - **Description:** Build detailed Midjourney v6 and Niji image prompts online free. Customize aspect ratios (--ar), lighting, style, and chaos parameters.
 - **Privacy Model:** 100% Client-side browser execution (zero server upload).
@@ -680,6 +760,26 @@ AI-powered writing assistants for essays, blogs, social posts, and more.
 ### SEO Tools (seo)
 Meta tags, robots.txt, sitemaps, Open Graph, and JSON-LD schema markup generators.
 
+#### [Robots.txt Tester & Validator](https://www.krynntools.online/seo/robots-txt-tester)
+- **Description:** Test and validate robots.txt rules against Googlebot, Bingbot, and AI crawlers to prevent indexing leaks.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Paste robots.txt content. → Enter target URL to check. → View ALLOW / BLOCKED result.
+
+#### [Canonical URL Checker](https://www.krynntools.online/seo/canonical-checker)
+- **Description:** Verify self-referencing canonical URL tags, trailing slashes, and protocol consistency to prevent duplicate content penalties.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter page URL or HTML snippet. → Extract canonical tag value. → Verify canonical match.
+
+#### [Meta Tag & SERP Previewer](https://www.krynntools.online/seo/meta-tag-preview)
+- **Description:** Live simulator for Google search snippets, Facebook Open Graph cards, and Twitter X share cards.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Enter Title, Description, and Image URL. → View live Desktop & Mobile Google previews. → Copy HTML meta tags.
+
+#### [SEO Slug Generator](https://www.krynntools.online/seo/slug-generator)
+- **Description:** Convert article titles and headlines into clean, lowercase, hyphenated URL slugs stripped of special characters.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Type or paste headline. → Choose hyphen or underscore separator. → Copy clean slug.
+
 #### [Meta Tag Generator & Previewer](https://www.krynntools.online/seo/meta-tag-generator)
 - **Description:** Create HTML meta tags, title tags, descriptions, Open Graph, and Twitter card tags online free with live Google snippet preview.
 - **Privacy Model:** 100% Client-side browser execution (zero server upload).
@@ -705,7 +805,7 @@ Supercharge your AI workflows with optimized prompt engineering tools for ChatGP
 
 ### [Developer Toolkit — Formatting & Encoders](https://www.krynntools.online/toolkit/developer-toolkit)
 Essential utilities for software engineers, backend developers, and web architects with 100% client-side execution.
-**Included Tools:** https://www.krynntools.online/dev/json-formatter, https://www.krynntools.online/dev/jwt-decoder, https://www.krynntools.online/dev/curl-converter, https://www.krynntools.online/dev/regex-tester, https://www.krynntools.online/dev/uuid-generator, https://www.krynntools.online/dev/json-to-typescript, https://www.krynntools.online/dev/url-encoder-decoder, https://www.krynntools.online/tool/base64-encoder, https://www.krynntools.online/dev/hash-generator
+**Included Tools:** https://www.krynntools.online/dev/json-formatter, https://www.krynntools.online/dev/jwt-decoder, https://www.krynntools.online/dev/curl-converter, https://www.krynntools.online/dev/regex-tester, https://www.krynntools.online/dev/uuid-generator, https://www.krynntools.online/dev/json-to-typescript, https://www.krynntools.online/dev/url-encoder-decoder, https://www.krynntools.online/tool/base64-encoder, https://www.krynntools.online/security/hash-generator
 
 ### [Best PDF Tools Suite](https://www.krynntools.online/toolkit/best-pdf-tools)
 Private PDF document utilities processed 100% inside your web browser. No watermarks, no file size caps.
@@ -717,7 +817,7 @@ Optimize web pages for Google Search and AI answer engines like Perplexity, Chat
 
 ### [Designer Toolkit — CSS & Color Utilities](https://www.krynntools.online/toolkit/designer-toolkit)
 Generate cross-browser modern CSS code and vibrant color palettes with live interactive previews.
-**Included Tools:** https://www.krynntools.online/design/gradient-generator, https://www.krynntools.online/design/glassmorphism-generator, https://www.krynntools.online/design/border-radius-generator, https://www.krynntools.online/tool/color-palette, https://www.krynntools.online/tool/box-shadow, https://www.krynntools.online/design/svg-optimizer
+**Included Tools:** https://www.krynntools.online/design/gradient-generator, https://www.krynntools.online/css/glassmorphism-generator, https://www.krynntools.online/design/border-radius-generator, https://www.krynntools.online/tool/color-palette, https://www.krynntools.online/tool/box-shadow, https://www.krynntools.online/design/svg-optimizer
 
 ### [Content Creator Toolkit](https://www.krynntools.online/toolkit/content-creator-toolkit)
 Speed up content creation for YouTube, Instagram, TikTok, LinkedIn, and blogs with fast web utilities.

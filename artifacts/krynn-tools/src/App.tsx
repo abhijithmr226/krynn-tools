@@ -30,6 +30,7 @@ const _NewsArticlePage = lazy(() => import('./app/trending-news/[slug]/page'));
 const _ToolkitPage      = lazy(() => import('./app/toolkit/[slug]/page'));
 const _BlogPostTemplate = lazy(() => import('./app/blog/BlogPostTemplate'));
 const _ComparisonPage   = lazy(() => import('./app/comparison/ComparisonPage'));
+const _ProgrammaticHubPage = lazy(() => import('./app/programmatic/ProgrammaticHubPage'));
 
 const toolModules = import.meta.glob('./app/*/*/page.tsx') as Record<string, () => Promise<{ default: ComponentType<unknown> }>>;
 const blogModules = import.meta.glob('./app/blog/*/page.tsx') as Record<string, () => Promise<{ default: ComponentType<unknown> }>>;
@@ -249,6 +250,10 @@ function ToolkitRoute() {
   return <LazyPage Page={_ToolkitPage} />;
 }
 
+function ProgrammaticRoute() {
+  return <LazyPage Page={_ProgrammaticHubPage} />;
+}
+
 function ToolRoute() {
   const { category, tool } = useParams<{ category: string; tool: string }>();
   const Page = getOrCreateLazy(`./app/${category}/${tool}/page.tsx`, toolModules);
@@ -262,7 +267,8 @@ const comparisonSlugs = new Set([
 ]);
 
 function CategoryOrSlugRoute() {
-  const { slug } = useParams<{ slug: string }>();
+  const params = useParams<{ slug?: string }>();
+  const slug = params?.slug;
   if (slug && comparisonSlugs.has(slug)) {
     return <LazyPage Page={_ComparisonPage} />;
   }
@@ -294,6 +300,11 @@ function AppRouter() {
           <Route path="/blog"             component={BlogPage} />
           <Route path="/blog/:slug"       component={BlogPostRoute} />
           <Route path="/toolkit/:slug"    component={ToolkitRoute} />
+          <Route path="/convert/:slug"    component={ProgrammaticRoute} />
+          <Route path="/generators/:slug" component={ProgrammaticRoute} />
+          <Route path="/calculators/:slug" component={ProgrammaticRoute} />
+          <Route path="/css/:slug"        component={ProgrammaticRoute} />
+          <Route path="/prompts/:slug"    component={ProgrammaticRoute} />
           <Route path="/about"            component={AboutPage} />
           <Route path="/contact"          component={ContactPage} />
           <Route path="/privacy-policy"   component={PrivacyPage} />

@@ -7,7 +7,7 @@
     <link>https://www.krynntools.online/trending-news</link>
     <description>Latest trending news in technology, AI, and cybersecurity. Curated from trusted sources, updated automatically.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 04 Aug 2026 08:39:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 04 Aug 2026 08:53:00 GMT</lastBuildDate>
     <atom:link href="https://www.krynntools.online/trending-news/rss.xml" rel="self" type="application/rss+xml" />
     <generator>Krynn Tools News Aggregator</generator>
     <image>
@@ -26,6 +26,18 @@
         <category>securityweek</category>
       <category>Cybersecurity</category>
       <source url="https://www.securityweek.com/150000-impacted-by-madera-community-hospital-data-breach/">SecurityWeek</source>
+    </item>
+    <item>
+      <title>NHS apologises and admits Palantir have access to identifiable patient data</title>
+      <link>https://www.krynntools.online/trending-news/nhs-apologises-and-admits-palantir-have-access-to-identifiable-patient-data</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/nhs-apologises-and-admits-palantir-have-access-to-identifiable-patient-data</guid>
+      <description>Article URL: https://www.publictechnology.net/2026/08/03/health-and-social-care/nhs-apologises-and-admits-palantir-engineers-have-access-to-identifiable-patient-data/ Comments URL: https://news.ycombinator.com/item?id=49165775 Points: 55 # Comments: 0</description>
+      <dc:creator>Hacker News</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 08:27:02 GMT</pubDate>
+        <category>open source</category>
+        <category>hacker-news</category>
+      <category>Open Source</category>
+      <source url="https://www.publictechnology.net/2026/08/03/health-and-social-care/nhs-apologises-and-admits-palantir-engineers-have-access-to-identifiable-patient-data/">Hacker News</source>
     </item>
     <item>
       <title>CollectWise (YC F24) Is Hiring</title>
@@ -602,18 +614,6 @@
         <category>ars-technica</category>
       <category>Technology</category>
       <source url="https://arstechnica.com/culture/2026/08/an-ai-supervised-remote-exam-went-so-badly-that-58000-students-must-retake-it/">Ars Technica</source>
-    </item>
-    <item>
-      <title>KisakCOD – Open-source reimplementation of Call of Duty 4 Multiplayer</title>
-      <link>https://www.krynntools.online/trending-news/kisakcod-open-source-reimplementation-of-call-of-duty-4-multiplayer</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/kisakcod-open-source-reimplementation-of-call-of-duty-4-multiplayer</guid>
-      <description>Article URL: https://github.com/SwagSoftware/KisakCOD Comments URL: https://news.ycombinator.com/item?id=49159970 Points: 49 # Comments: 4</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Mon, 03 Aug 2026 18:58:00 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://github.com/SwagSoftware/KisakCOD">Hacker News</source>
     </item>
   </channel>
 </rss>

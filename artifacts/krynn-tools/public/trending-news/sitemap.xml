@@ -14,6 +14,18 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.krynntools.online/trending-news/nhs-apologises-and-admits-palantir-have-access-to-identifiable-patient-data</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Krynn Tools</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:title>NHS apologises and admits Palantir have access to identifiable patient data</news:title>
+      <news:publication_date>2026-08-04T08:27:02.000Z</news:publication_date>
+      <news:keywords>open source, hacker-news, Open Source</news:keywords>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/trending-news/collectwise-yc-f24-is-hiring</loc>
     <news:news>
       <news:publication>

@@ -61,6 +61,19 @@ async function generateSitemap() {
     { slug: "toolkit/best-seo-tools" },
     { slug: "toolkit/designer-toolkit" },
     { slug: "toolkit/content-creator-toolkit" },
+    // Programmatic SEO Hubs
+    { slug: "convert/png-to-jpg" },
+    { slug: "convert/csv-to-json" },
+    { slug: "generators/uuid" },
+    { slug: "generators/password" },
+    { slug: "generators/slug" },
+    { slug: "calculators/reading-time" },
+    { slug: "calculators/profit-margin" },
+    { slug: "css/glassmorphism" },
+    { slug: "css/buttons" },
+    { slug: "css/shadows" },
+    { slug: "prompts/seo" },
+    { slug: "prompts/coding" },
   ];
   const comparisonSlugs = new Set(["ilovepdf-alternative", "smallpdf-alternative", "pdf24-alternative", "tinypng-alternative", "removebg-alternative", "heic-converter-alternative", "grammarly-alternative", "iloveimg-alternative", "ezgif-alternative", "pdf-candy-alternative"]);
   staticPages.forEach(({ slug }) => {

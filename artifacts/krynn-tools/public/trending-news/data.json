@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-08-04T08:38:41.097Z",
-  "totalArticles": 116,
+  "lastUpdated": "2026-08-04T08:52:41.196Z",
+  "totalArticles": 117,
   "articles": [
     {
       "id": "e0daafab940f",
@@ -14,6 +14,22 @@
       "tags": [
         "cybersecurity",
         "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "a2005d60231e",
+      "slug": "nhs-apologises-and-admits-palantir-have-access-to-identifiable-patient-data",
+      "title": "NHS apologises and admits Palantir have access to identifiable patient data",
+      "summary": "Article URL: https://www.publictechnology.net/2026/08/03/health-and-social-care/nhs-apologises-and-admits-palantir-engineers-have-access-to-identifiable-patient-data/ Comments URL: https://news.ycombinator.com/item?id=49165775 Points: 55 # Comments: 0",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.publictechnology.net/2026/08/03/health-and-social-care/nhs-apologises-and-admits-palantir-engineers-have-access-to-identifiable-patient-data/",
+      "publishedAt": "Tue, 04 Aug 2026 08:27:02 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
       ],
       "readTime": 1,
       "image": ""

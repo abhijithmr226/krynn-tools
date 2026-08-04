@@ -124,6 +124,434 @@ export const tools: Tool[] = [
       ]
     }
   },
+  // 🔥 AI Tools Expansion (High Growth)
+  {
+    slug: "ai-prompt-improver",
+    name: "AI Prompt Improver",
+    description: "Transform basic ChatGPT & Claude text prompts into structured system prompts with role, context, constraints, and output format rules.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "Sparkles",
+    keywords: ["ai prompt improver", "prompt enhancer", "chatgpt prompt optimizer", "ai prompt refiner free"],
+    popular: true,
+    seoTitle: "AI Prompt Improver Free — Enhance & Refine ChatGPT Prompts",
+    seoDescription: "Improve vague prompts into high-converting ChatGPT & Claude system prompts. Free online prompt refiner with zero signup.",
+    prerender: {
+      steps: ["Paste raw prompt text.", "Select desired output tone and format rules.", "Click Improve Prompt to format.", "Copy optimized prompt."],
+      benefits: ["Increases response accuracy by 3x.", "Adds system role constraints.", "100% free browser processing."],
+      faqs: [{ question: "How does this improve prompts?", answer: "It structures your prompt using role-based instructions, target audience constraints, and chain-of-thought rules." }]
+    }
+  },
+  {
+    slug: "prompt-to-json-converter",
+    name: "Prompt to JSON Converter",
+    description: "Convert freeform text instructions into valid JSON schema prompts for OpenAI Function Calling & Structured Outputs.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "Code",
+    keywords: ["prompt to json", "text to json prompt", "openai function calling schema generator"],
+    popular: true,
+    seoTitle: "Prompt to JSON Converter Free — Build Structured AI Schemas",
+    seoDescription: "Convert natural language prompts into valid JSON object schemas for OpenAI function calling. Free online tool.",
+    prerender: {
+      steps: ["Type plain text rules.", "Click Convert to JSON.", "Copy JSON schema output."],
+      benefits: ["Formats strict JSON schemas.", "Supports OpenAI response_format.", "Instant local generation."],
+      faqs: [{ question: "What is JSON prompt output?", answer: "It forces LLMs to return strict JSON arrays or objects without extra conversational text." }]
+    }
+  },
+  {
+    slug: "prompt-variable-generator",
+    name: "Prompt Variable Generator",
+    description: "Create dynamic prompt templates with reusable variables like {{input}}, {{target}}, and {{style}} for AI workflows.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "BracketsCurly",
+    keywords: ["prompt variable generator", "ai prompt template builder", "chatgpt variables"],
+    prerender: {
+      steps: ["Write template text with brackets.", "Define input variables.", "Generate reusable template."],
+      benefits: ["Standardize team prompts.", "Reusable parameters.", "100% private."],
+      faqs: [{ question: "Why use prompt variables?", answer: "Variables let you re-use standard prompts across different datasets seamlessly." }]
+    }
+  },
+  {
+    slug: "ai-prompt-optimizer",
+    name: "AI Prompt Optimizer",
+    description: "Optimize token usage and remove redundant fluff from prompts for GPT-4o, Claude 3.5 Sonnet, and Gemini 1.5 Pro.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "Lightning",
+    keywords: ["ai prompt optimizer", "token compressor", "prompt length optimizer"],
+    popular: true,
+    seoTitle: "AI Prompt Optimizer Free — Reduce Token Costs & Improve Speed",
+    seoDescription: "Compress prompt length and remove redundant tokens without losing context. Free prompt optimizer online.",
+    prerender: {
+      steps: ["Paste prompt text.", "Click Compress & Optimize.", "View token count savings."],
+      benefits: ["Reduces API token cost by 30%.", "Faster model execution.", "Preserves core instructions."],
+      faqs: [{ question: "Does this alter prompt intent?", answer: "No. It strips filler words while preserving key directives." }]
+    }
+  },
+  {
+    slug: "ai-negative-prompt-generator",
+    name: "AI Negative Prompt Generator",
+    description: "Generate negative prompts for Midjourney, Stable Diffusion, and DALL-E to remove artifacts, extra fingers, and blurry backgrounds.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "Prohibit",
+    keywords: ["negative prompt generator", "midjourney negative prompt", "stable diffusion negative prompts"],
+    prerender: {
+      steps: ["Select art style (portrait, anime, architecture).", "Toggle unwanted attributes.", "Copy negative prompt string."],
+      benefits: ["Removes anatomy glitches.", "Enhances image rendering clarity.", "Ready for --no parameters."],
+      faqs: [{ question: "What is a negative prompt?", answer: "A negative prompt specifies what elements the image model must NOT render." }]
+    }
+  },
+  {
+    slug: "prompt-token-counter",
+    name: "Prompt Token Counter",
+    description: "Calculate exact BPE token count and estimated API cost for OpenAI GPT-4o, Claude 3.5, and Llama 3.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "Calculator",
+    keywords: ["prompt token counter", "gpt token counter online", "claude token counter free"],
+    popular: true,
+    seoTitle: "Prompt Token Counter Free — Calculate OpenAI & Claude Tokens",
+    seoDescription: "Count exact tokens and estimate API prices for ChatGPT, Claude, and Gemini prompts. 100% free browser tool.",
+    prerender: {
+      steps: ["Paste text prompt.", "View real-time token count.", "See cost breakdown by model."],
+      benefits: ["Precise byte-pair encoding.", "Calculates input/output cost.", "No server tracking."],
+      faqs: [{ question: "How many words is 1,000 tokens?", answer: "Approximately 750 words of standard English text equal 1,000 tokens." }]
+    }
+  },
+
+  // 💻 Developer Tools Expansion
+  {
+    slug: "env-file-generator",
+    name: ".env File Generator",
+    description: "Generate secure, formatted .env environment variable files with random JWT secrets, database connection strings, and API keys.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "FileCode",
+    keywords: ["env file generator", "dotenv generator online", "generate env secrets free"],
+    popular: true,
+    seoTitle: ".env File Generator Free — Create Secure Environment Variables",
+    seoDescription: "Build formatted .env files with auto-generated secure secrets and DB connection URLs. 100% local browser tool.",
+    prerender: {
+      steps: ["Add key-value environment pairs.", "Generate random 64-char secret keys.", "Download .env file."],
+      benefits: ["Cryptographically random secrets.", "Standard key formatting.", "Zero server transmission."],
+      faqs: [{ question: "Is this safe for production .env files?", answer: "Yes. All keys are generated in your local browser JavaScript engine. No data leaves your machine." }]
+    }
+  },
+  {
+    slug: "docker-compose-generator",
+    name: "Docker Compose Generator",
+    description: "Visual generator for docker-compose.yml files. Configure PostgreSQL, Redis, Nginx, Node.js, and Python services with environment ports.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "Boxes",
+    keywords: ["docker compose generator", "docker compose builder online", "generate docker-compose.yml"],
+    popular: true,
+    seoTitle: "Docker Compose Generator Free — Visual YML Builder",
+    seoDescription: "Build docker-compose.yml files for Node, Postgres, Redis, and Nginx containers online free.",
+    prerender: {
+      steps: ["Select stack services (Web, DB, Cache).", "Configure ports and volume paths.", "Copy docker-compose.yml."],
+      benefits: ["Syntax validated YAML.", "Presets for popular databases.", "Instant download."],
+      faqs: [{ question: "Can I copy the output directly?", answer: "Yes, the generated YAML is ready to save as docker-compose.yml and run `docker compose up`." }]
+    }
+  },
+  {
+    slug: "gitignore-generator",
+    name: "Gitignore Generator",
+    description: "Generate customized .gitignore files for Node.js, Python, Go, Rust, React, Next.js, and macOS/Windows system files.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "GitBranch",
+    keywords: ["gitignore generator", "generate gitignore online", "node gitignore builder"],
+    popular: true,
+    seoTitle: "Gitignore Generator Free — Generate Custom .gitignore Files",
+    seoDescription: "Create clean .gitignore templates for over 50 programming languages and IDEs. 100% free online builder.",
+    prerender: {
+      steps: ["Select your stack (Node, Python, VSCode, macOS).", "Click Generate .gitignore.", "Download or copy file content."],
+      benefits: ["Prevents committing node_modules & .env.", "Combines multi-stack rules.", "Instant export."],
+      faqs: [{ question: "What is a .gitignore file?", answer: "It instructs Git to ignore untracked files like dependencies, build artifacts, and secret keys." }]
+    }
+  },
+  {
+    slug: "readme-generator",
+    name: "README Generator",
+    description: "Create professional GitHub & GitLab README.md files with tech stack badges, license notices, installation steps, and shields.io tags.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "FileText",
+    keywords: ["readme generator", "github readme builder online", "generate markdown readme"],
+    popular: true,
+    seoTitle: "GitHub README Generator Free — Create Markdown Project Documentation",
+    seoDescription: "Generate beautiful GitHub README.md files with shields badges, code blocks, and feature lists free online.",
+    prerender: {
+      steps: ["Fill in project name & description.", "Select shields.io badges.", "Copy formatted Markdown."],
+      benefits: ["Professional GitHub profile.", "Includes badges & installation blocks.", "100% free."],
+      faqs: [{ question: "Where do I save the README file?", answer: "Save it as README.md in the root directory of your Git repository." }]
+    }
+  },
+  {
+    slug: "sql-query-builder",
+    name: "SQL Query Builder",
+    description: "Visual query builder for SQL SELECT, INSERT, UPDATE, and DELETE statements with JOIN clauses and WHERE filters.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "Database",
+    keywords: ["sql query builder online", "visual sql generator", "generate sql query free"],
+    popular: true,
+    seoTitle: "SQL Query Builder Free — Visual SELECT & JOIN Generator",
+    seoDescription: "Build formatted SQL queries visually with JOINs, GROUP BY, and WHERE conditions. 100% free online tool.",
+    prerender: {
+      steps: ["Select database table name.", "Choose columns and JOIN types.", "Copy formatted SQL code."],
+      benefits: ["Prevents SQL syntax errors.", "Formatted multi-line output.", "Supports Postgres, MySQL, SQLite."],
+      faqs: [{ question: "Does this query real databases?", answer: "No. It generates formatted SQL code strings for you to copy into your database client." }]
+    }
+  },
+  {
+    slug: "jwt-inspector",
+    name: "JWT Inspector & Decoder",
+    description: "Decode and inspect JSON Web Token (JWT) header, payload claims, expiration timestamps, and signature algorithms safely in your browser.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "Key",
+    keywords: ["jwt inspector", "jwt decoder online", "decode jwt token free", "jwt expiration checker"],
+    popular: true,
+    seoTitle: "JWT Inspector & Decoder Free — Decode JSON Web Tokens Privately",
+    seoDescription: "Inspect JWT claims, headers, and expiry dates 100% in your browser. Zero server upload, completely private.",
+    prerender: {
+      steps: ["Paste JWT token string.", "View decoded Header and Payload JSON.", "Check token expiration countdown."],
+      benefits: ["100% Private (tokens never leave browser).", "Human-readable Unix timestamps.", "Formats JSON payload."],
+      faqs: [{ question: "Is it safe to paste JWT tokens here?", answer: "Yes. Token parsing is performed entirely inside your local browser memory using JavaScript base64 decoding." }]
+    }
+  },
+  {
+    slug: "cron-builder",
+    name: "CRON Expression Builder",
+    description: "Visual 5-field CRON expression builder with human-readable schedule explanations and next execution predictions.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "Clock",
+    keywords: ["cron builder", "cron generator online", "crontab generator free", "cron schedule explainer"],
+    popular: true,
+    seoTitle: "CRON Expression Builder Free — Create & Explain Crontab Schedules",
+    seoDescription: "Build and explain 5-field crontab expressions (e.g. `*/5 * * * *`) with human readable descriptions online free.",
+    prerender: {
+      steps: ["Select schedule frequency (minutes, hours, days).", "Review human-readable sentence.", "Copy 5-field CRON string."],
+      benefits: ["Prevents bad CRON schedules.", "Calculates upcoming trigger times.", "Simple visual sliders."],
+      faqs: [{ question: "What does `*/15 * * * *` mean?", answer: "It means the cron task will trigger every 15 minutes, every hour, every day." }]
+    }
+  },
+
+  // 🎨 CSS & UI Tools Expansion
+  {
+    slug: "glassmorphism-generator",
+    name: "Glassmorphism Generator",
+    description: "Design frosted glass UI cards with CSS `backdrop-filter: blur()`, background opacity, subtle borders, and box shadows.",
+    category: "CSS & UI Tools",
+    categorySlug: "css",
+    icon: "DiamondsFour",
+    keywords: ["glassmorphism generator", "css glass effect builder", "frosted glass css generator"],
+    popular: true,
+    seoTitle: "Glassmorphism Generator Free — Frosted Glass CSS Builder",
+    seoDescription: "Create modern frosted glass UI cards with CSS backdrop-filter blur and border styling online free.",
+    prerender: {
+      steps: ["Adjust Blur (px) and Transparency sliders.", "Customize border color and shadow.", "Copy CSS code snippet."],
+      benefits: ["Live preview box.", "Generates cross-browser CSS.", "1-click copy code."],
+      faqs: [{ question: "Which CSS property creates frosted glass?", answer: "The `backdrop-filter: blur(10px)` property creates the frosted glass effect." }]
+    }
+  },
+  {
+    slug: "neumorphism-generator",
+    name: "Neumorphism Generator",
+    description: "Generate soft UI neumorphic CSS shadows (flat, concave, convex, inset) with custom color palettes and light angles.",
+    category: "CSS & UI Tools",
+    categorySlug: "css",
+    icon: "Square",
+    keywords: ["neumorphism generator", "soft ui css generator", "neumorphic shadow builder"],
+    popular: true,
+    seoTitle: "Neumorphism Generator Free — Soft UI CSS Shadow Builder",
+    seoDescription: "Design soft neumorphic CSS buttons and card shadows free online. Includes inset and outset shadow controls.",
+    prerender: {
+      steps: ["Pick base color.", "Adjust shadow distance, blur, and intensity.", "Copy CSS box-shadow code."],
+      benefits: ["Calculates light/dark dual shadows.", "Interactive live card.", "Clean CSS code."],
+      faqs: [{ question: "What is neumorphism?", answer: "Neumorphism is a design style using soft dual shadows to make elements appear extruded from the background." }]
+    }
+  },
+  {
+    slug: "skeleton-loader-generator",
+    name: "Skeleton Loader Generator",
+    description: "Create animated CSS shimmer pulse skeleton placeholders for cards, avatars, and text loading states.",
+    category: "CSS & UI Tools",
+    categorySlug: "css",
+    icon: "WaveLines",
+    keywords: ["skeleton loader generator", "css shimmer animation builder", "loading placeholder css"],
+    popular: true,
+    seoTitle: "Skeleton Loader Generator Free — CSS Shimmer Loading Builder",
+    seoDescription: "Build CSS animated skeleton loaders with linear-gradient shimmer effects free online.",
+    prerender: {
+      steps: ["Select shape (text line, avatar circle, card rect).", "Adjust shimmer speed.", "Copy HTML & CSS code."],
+      benefits: ["Smooth keyframe animation.", "Pure CSS (zero JS dependency).", "Instant preview."],
+      faqs: [{ question: "Why use skeleton loaders?", answer: "Skeleton loaders improve perceived performance compared to traditional spinners." }]
+    }
+  },
+  {
+    slug: "svg-wave-generator",
+    name: "SVG Wave Generator",
+    description: "Generate customizable, organic SVG wave section dividers for website headers and page sections.",
+    category: "CSS & UI Tools",
+    categorySlug: "css",
+    icon: "Waves",
+    keywords: ["svg wave generator", "svg section divider builder", "page header wave generator"],
+    popular: true,
+    seoTitle: "SVG Wave Generator Free — Customizable Section Dividers",
+    seoDescription: "Generate organic SVG waves and section dividers for website designs free online. Copy inline SVG or download.",
+    prerender: {
+      steps: ["Adjust Wave Height, Complexity, and Slopes.", "Select color gradient.", "Copy SVG code."],
+      benefits: ["Scalable vector paths.", "Lightweight SVG output.", "Responsive layout ready."],
+      faqs: [{ question: "How do I add the SVG wave to my site?", answer: "Copy the generated `<svg>` markup and paste it at the bottom of your header or section container." }]
+    }
+  },
+  {
+    slug: "shadow-generator",
+    name: "CSS Box Shadow Generator",
+    description: "Design multi-layered smooth CSS `box-shadow` effects with blur, spread, color, and inset controls.",
+    category: "CSS & UI Tools",
+    categorySlug: "css",
+    icon: "Layers",
+    keywords: ["css shadow generator", "box shadow builder", "smooth shadow generator online"],
+    popular: true,
+    seoTitle: "CSS Box Shadow Generator Free — Build Layered CSS Shadows",
+    seoDescription: "Create natural, multi-layered CSS box-shadows free online. Live visual preview and 1-click CSS copy.",
+    prerender: {
+      steps: ["Adjust X/Y offsets, blur, and spread.", "Add multiple shadow layers for depth.", "Copy CSS code."],
+      benefits: ["Prevents harsh single shadows.", "Supports inset shadows.", "100% free."],
+      faqs: [{ question: "Why use multi-layered shadows?", answer: "Layered shadows mimic real-world lighting, making UI elements look realistic and polished." }]
+    }
+  },
+
+  // 🌐 SEO & Web Utilities Expansion
+  {
+    slug: "robots-txt-tester",
+    name: "Robots.txt Tester & Validator",
+    description: "Test and validate robots.txt rules against Googlebot, Bingbot, and AI crawlers to prevent indexing leaks.",
+    category: "SEO Tools",
+    categorySlug: "seo",
+    icon: "ShieldAlert",
+    keywords: ["robots txt tester", "robots txt validator online", "test googlebot disallow rules"],
+    popular: true,
+    seoTitle: "Robots.txt Tester & Validator Free — Check Crawler Access Rules",
+    seoDescription: "Test if specific URLs are allowed or blocked by your robots.txt file. Free online SEO validator.",
+    prerender: {
+      steps: ["Paste robots.txt content.", "Enter target URL to check.", "View ALLOW / BLOCKED result."],
+      benefits: ["Syntax check rules.", "Supports wildcard `*` matching.", "Tests AI bots (GPTBot, ClaudeBot)."],
+      faqs: [{ question: "Why test robots.txt files?", answer: "An incorrect disallow rule can accidentally block search engines from indexing key pages." }]
+    }
+  },
+  {
+    slug: "canonical-checker",
+    name: "Canonical URL Checker",
+    description: "Verify self-referencing canonical URL tags, trailing slashes, and protocol consistency to prevent duplicate content penalties.",
+    category: "SEO Tools",
+    categorySlug: "seo",
+    icon: "Link",
+    keywords: ["canonical checker", "canonical url tester online", "duplicate content canonical tool"],
+    popular: true,
+    seoTitle: "Canonical URL Checker Free — Validate Link Rel Canonical Tags",
+    seoDescription: "Inspect `<link rel=\"canonical\">` tags on any page to ensure proper indexing signals for search engines.",
+    prerender: {
+      steps: ["Enter page URL or HTML snippet.", "Extract canonical tag value.", "Verify canonical match."],
+      benefits: ["Detects canonical mismatches.", "Checks HTTPS protocol.", "Prevents duplicate URL indexing."],
+      faqs: [{ question: "What is a canonical tag?", answer: "A canonical tag tells search engines which URL is the main authoritative version of a page." }]
+    }
+  },
+  {
+    slug: "meta-tag-preview",
+    name: "Meta Tag & SERP Previewer",
+    description: "Live simulator for Google search snippets, Facebook Open Graph cards, and Twitter X share cards.",
+    category: "SEO Tools",
+    categorySlug: "seo",
+    icon: "Eye",
+    keywords: ["meta tag preview", "serp snippet previewer", "open graph checker online"],
+    popular: true,
+    seoTitle: "Meta Tag & SERP Previewer Free — Google & Social Card Simulator",
+    seoDescription: "Preview title tags, meta descriptions, and social images across Google, Facebook, and Twitter. Free online tool.",
+    prerender: {
+      steps: ["Enter Title, Description, and Image URL.", "View live Desktop & Mobile Google previews.", "Copy HTML meta tags."],
+      benefits: ["Truncation pixel warning (600px).", "Social card validation.", "Instant preview."],
+      faqs: [{ question: "What is the max character length for Google titles?", answer: "Google typically displays titles up to 60 characters or ~600 pixels in width." }]
+    }
+  },
+  {
+    slug: "slug-generator",
+    name: "SEO Slug Generator",
+    description: "Convert article titles and headlines into clean, lowercase, hyphenated URL slugs stripped of special characters.",
+    category: "SEO Tools",
+    categorySlug: "seo",
+    icon: "LinkSimple",
+    keywords: ["seo slug generator", "url slug builder", "convert title to slug free"],
+    popular: true,
+    seoTitle: "SEO Slug Generator Free — Create Clean URL Slugs",
+    seoDescription: "Convert text headlines into clean, keyword-rich URL slugs. Removes stop words and special characters.",
+    prerender: {
+      steps: ["Type or paste headline.", "Choose hyphen or underscore separator.", "Copy clean slug."],
+      benefits: ["Removes accents and special symbols.", "Lowercase formatting.", "1-click copy."],
+      faqs: [{ question: "Should URL slugs contain stop words?", answer: "Removing unnecessary stop words (like 'and', 'the') keeps slugs short and focused on target keywords." }]
+    }
+  },
+
+  // 🔒 Security & Privacy Tools Expansion
+  {
+    slug: "password-entropy-calculator",
+    name: "Password Entropy Calculator",
+    description: "Calculate exact mathematical entropy bits ($E = L \\times \\log_2(R)$) and estimated brute-force crack time for passwords.",
+    category: "Security Tools",
+    categorySlug: "security",
+    icon: "Lock",
+    keywords: ["password entropy calculator", "password strength bits", "calculate password security online"],
+    popular: true,
+    seoTitle: "Password Entropy Calculator Free — Measure Brute-Force Strength",
+    seoDescription: "Calculate password entropy bits and estimated cracking duration 100% in your local browser memory.",
+    prerender: {
+      steps: ["Enter password or passphrase.", "View Shannon entropy score (bits).", "Review character pool breakdown."],
+      benefits: ["100% Private (0 network calls).", "Calculates GPU brute-force speed.", "Entropy bit rating."],
+      faqs: [{ question: "What is a safe entropy score?", answer: "80+ bits of entropy is considered highly secure against modern multi-GPU cracking setups." }]
+    }
+  },
+  {
+    slug: "bcrypt-generator",
+    name: "Bcrypt Hash Generator",
+    description: "Generate secure bcrypt password hashes with customizable cost factors (work factor 10 to 12) 100% locally in browser memory.",
+    category: "Security Tools",
+    categorySlug: "security",
+    icon: "KeyReturn",
+    keywords: ["bcrypt generator", "bcrypt hash online", "generate bcrypt hash free"],
+    popular: true,
+    seoTitle: "Bcrypt Hash Generator Free — Secure Password Hashing",
+    seoDescription: "Generate salted bcrypt hashes with custom cost factors. 100% local browser execution.",
+    prerender: {
+      steps: ["Enter text string.", "Select cost factor (10, 11, 12).", "Copy bcrypt hash string."],
+      benefits: ["Salted bcrypt format (`$2a$`).", "Zero server transmission.", "Instant generation."],
+      faqs: [{ question: "Why use bcrypt over MD5 or SHA256?", answer: "Bcrypt includes salt and intentional computational slowness to prevent rainbow table and GPU cracking." }]
+    }
+  },
+  {
+    slug: "hash-generator",
+    name: "Multi-Hash Generator (MD5, SHA-256, SHA-512)",
+    description: "Compute cryptographic hashes (MD5, SHA-1, SHA-256, SHA-384, SHA-512) for text strings using Web Crypto API.",
+    category: "Security Tools",
+    categorySlug: "security",
+    icon: "Hash",
+    keywords: ["hash generator online", "sha256 generator free", "md5 hash generator online"],
+    popular: true,
+    seoTitle: "Hash Generator Free — SHA-256, SHA-512 & MD5 Online",
+    seoDescription: "Compute SHA-256, SHA-512, and MD5 hashes instantly using browser Web Crypto API. 100% private.",
+    prerender: {
+      steps: ["Paste input text.", "View instant SHA-256 and SHA-512 hex hashes.", "Copy hash to clipboard."],
+      benefits: ["Uses native browser Web Crypto API.", "Instant calculation.", "Zero server processing."],
+      faqs: [{ question: "Is SHA-256 reversible?", answer: "No. Cryptographic hash functions are one-way functions designed to be mathematically irreversible." }]
+    }
+  },
   {
     slug: "midjourney-prompt-generator",
     name: "Midjourney Prompt Generator",
