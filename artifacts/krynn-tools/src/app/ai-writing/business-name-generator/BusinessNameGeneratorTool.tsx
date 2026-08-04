@@ -1,6 +1,7 @@
 import { useState, useCallback } from "react";
 import { ToolLayout } from "@/components/ToolLayout";
 import { Shield, Lightning, CheckCircle, DeviceMobile } from "@/components/common/KrynnIcon";
+import { generateAIContent } from "@/lib/ai-client";
 
 interface Props {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;
@@ -25,7 +26,7 @@ export default function BusinessNameGeneratorTool({
   relatedTools,
   schema,
 }: Props) {
-  const [industry, setIndustry] = useState("Technology");
+  const [industry, setIndustry] = useState("Tech");
   const [keywords, setKeywords] = useState("");
   const [style, setStyle] = useState("Modern");
   const [output, setOutput] = useState<string[]>([]);
@@ -38,19 +39,13 @@ export default function BusinessNameGeneratorTool({
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Generate 10 creative ${style.toLowerCase()} business name ideas for a ${industry} company.\n\nKeywords to incorporate: ${keywords}\n\nReturn ONLY the business names, one per line. No explanations, no numbering, no bullets.`,
-          systemInstruction: "You are a creative brand naming expert. Generate memorable, unique, and meaningful business names that are catchy, easy to pronounce, and relevant to the industry and keywords provided.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text.split("\n").filter((line: string) => line.trim()));
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Generate 10 creative ${style.toLowerCase()} business name ideas for a ${industry} company.\n\nKeywords to incorporate: ${keywords}\n\nReturn ONLY the business names, one per line. No explanations, no numbering, no bullets.`,
+        "You are a creative brand naming expert. Generate memorable, unique, and meaningful business names that are catchy, easy to pronounce, and relevant to the industry and keywords provided."
+      );
+      setOutput(text.split("\n").filter((line: string) => line.trim()));
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

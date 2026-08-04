@@ -1,6 +1,7 @@
 import { useState, useCallback } from "react";
 import { ToolLayout } from "@/components/ToolLayout";
 import { Shield, Lightning, CheckCircle, DeviceMobile } from "@/components/common/KrynnIcon";
+import { generateAIContent } from "@/lib/ai-client";
 
 interface Props {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;
@@ -19,19 +20,13 @@ export default function GrammarFixerTool({ relatedTools, schema }: Props) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Fix all grammar, spelling, punctuation, and syntax errors in the following text. Return ONLY the corrected text, with no explanations or commentary:\n\n${input}`,
-          systemInstruction: "You are an expert grammar checker. Fix all errors in the text while preserving the original meaning, tone, and style. Return only the corrected text.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Fix all grammar, spelling, punctuation, and syntax errors in the following text. Return ONLY the corrected text, with no explanations or commentary:\n\n${input}`,
+        "You are an expert grammar checker. Fix all errors in the text while preserving the original meaning, tone, and style. Return only the corrected text."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

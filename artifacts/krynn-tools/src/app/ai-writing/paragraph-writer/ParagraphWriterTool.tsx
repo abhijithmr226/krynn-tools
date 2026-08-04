@@ -11,7 +11,7 @@ const tones = ["Formal", "Casual", "Professional", "Creative"];
 
 export default function ParagraphWriterTool({ relatedTools, schema }: Props) {
   const [topic, setTopic] = useState("");
-  const [tone, setTone] = useState("Formal");
+  const [tone, setTone] = useState("Informative");
   const [output, setOutput] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -22,19 +22,13 @@ export default function ParagraphWriterTool({ relatedTools, schema }: Props) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Write a ${tone.toLowerCase()} paragraph about the following topic:\n\n${topic}\n\nMake it well-structured, coherent, and approximately 150-200 words.`,
-          systemInstruction: "You are a skilled paragraph writer. Craft well-structured, focused paragraphs that clearly convey the requested topic in the specified tone.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Write a ${tone.toLowerCase()} paragraph about the following topic:\n\n${topic}\n\nMake it well-structured, coherent, and approximately 150-200 words.`,
+        "You are a skilled paragraph writer. Craft well-structured, focused paragraphs that clearly convey the requested topic in the specified tone."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

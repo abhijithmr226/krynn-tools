@@ -1,6 +1,7 @@
 import { useState, useCallback } from "react";
 import { ToolLayout } from "@/components/ToolLayout";
 import { Shield, Lightning, CheckCircle, DeviceMobile } from "@/components/common/KrynnIcon";
+import { generateAIContent } from "@/lib/ai-client";
 
 interface Props {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;
@@ -9,10 +10,7 @@ interface Props {
 
 const tones = ["Professional", "Thought Leadership", "Casual"];
 
-export default function LinkedinPostGeneratorTool({
-  relatedTools,
-  schema,
-}: Props) {
+export default function LinkedinPostGeneratorTool({ relatedTools, schema }: Props) {
   const [topic, setTopic] = useState("");
   const [tone, setTone] = useState("Professional");
   const [output, setOutput] = useState("");
@@ -25,19 +23,13 @@ export default function LinkedinPostGeneratorTool({
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Write a ${tone} LinkedIn post about:\n\n${topic}\n\nInclude:\n- A compelling hook in the first line\n- 3 key insights or lessons\n- A call-to-action or question for engagement\n- 5-8 relevant hashtags\n\nKeep it between 150-300 words with natural line breaks.`,
-          systemInstruction: "You are a LinkedIn content strategist. Write engaging, professional posts that drive meaningful engagement. Use a conversational yet authoritative tone with clear formatting for mobile readability.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Write a ${tone} LinkedIn post about:\n\n${topic}\n\nInclude:\n- A compelling hook in the first line\n- 3 key insights or lessons\n- A call-to-action or question for engagement\n- 5-8 relevant hashtags\n\nKeep it between 150-300 words with natural line breaks.`,
+        "You are a LinkedIn content strategist. Write engaging, professional posts that drive meaningful engagement. Use a conversational yet authoritative tone with clear formatting for mobile readability."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

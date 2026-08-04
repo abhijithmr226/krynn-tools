@@ -7,6 +7,8 @@ interface Props {
   schema: object;
 }
 
+import { generateAIContent } from "@/lib/ai-client";
+
 export default function ContentImproverTool({ relatedTools, schema }: Props) {
   const [input, setInput] = useState("");
   const [output, setOutput] = useState("");
@@ -19,19 +21,13 @@ export default function ContentImproverTool({ relatedTools, schema }: Props) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Improve the following content for better readability, engagement, clarity, and flow. Then provide 3-5 specific improvement suggestions. Format your response as:\n\nIMPROVED CONTENT:\n[the improved text]\n\nSUGGESTIONS:\n- [suggestion 1]\n- [suggestion 2]\n- [suggestion 3]\n\nOriginal content:\n${input}`,
-          systemInstruction: "You are an expert content editor. Enhance writing for readability, engagement, and clarity while preserving the author's voice. Provide specific, actionable improvement suggestions.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Improve the following content for better readability, engagement, clarity, and flow. Then provide 3-5 specific improvement suggestions. Format your response as:\n\nIMPROVED CONTENT:\n[the improved text]\n\nSUGGESTIONS:\n- [suggestion 1]\n- [suggestion 2]\n- [suggestion 3]\n\nOriginal content:\n${input}`,
+        "You are an expert content editor. Enhance writing for readability, engagement, and clarity while preserving the author's voice. Provide specific, actionable improvement suggestions."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

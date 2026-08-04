@@ -11,7 +11,7 @@ const styles = ["Simpler", "More Formal", "More Casual", "More Professional"];
 
 export default function SentenceRewriterTool({ relatedTools, schema }: Props) {
   const [input, setInput] = useState("");
-  const [style, setStyle] = useState("Simpler");
+  const [style, setStyle] = useState("Professional");
   const [output, setOutput] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -22,19 +22,13 @@ export default function SentenceRewriterTool({ relatedTools, schema }: Props) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Rewrite the following text in a ${style.toLowerCase()} style. Preserve the original meaning completely but improve the expression and clarity:\n\n${input}`,
-          systemInstruction: "You are a professional text rewriter. Rewrite content to match the requested style while perfectly preserving the original meaning and key information.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Rewrite the following text in a ${style.toLowerCase()} style. Preserve the original meaning completely but improve the expression and clarity:\n\n${input}`,
+        "You are a professional text rewriter. Rewrite content to match the requested style while perfectly preserving the original meaning and key information."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

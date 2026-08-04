@@ -7,6 +7,8 @@ interface Props {
   schema: object;
 }
 
+import { generateAIContent } from "@/lib/ai-client";
+
 export default function FaqGeneratorTool({ relatedTools, schema }: Props) {
   const [content, setContent] = useState("");
   const [output, setOutput] = useState("");
@@ -19,19 +21,13 @@ export default function FaqGeneratorTool({ relatedTools, schema }: Props) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Generate 6-8 relevant FAQ questions and detailed answers based on this content:\n\n${content}\n\nFormat each as:\n### Q: [question]\nA: [answer]`,
-          systemInstruction: "You are a FAQ specialist. Generate clear, comprehensive, and helpful FAQ questions and answers that address the most important user concerns about the given content.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Generate 6-8 relevant FAQ questions and detailed answers based on this content:\n\n${content}\n\nFormat each as:\n### Q: [question]\nA: [answer]`,
+        "You are a FAQ specialist. Generate clear, comprehensive, and helpful FAQ questions and answers that address the most important user concerns about the given content."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

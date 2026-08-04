@@ -1,6 +1,7 @@
 import { useState, useCallback } from "react";
 import { ToolLayout } from "@/components/ToolLayout";
 import { Shield, Lightning, CheckCircle, DeviceMobile } from "@/components/common/KrynnIcon";
+import { generateAIContent } from "@/lib/ai-client";
 
 interface Props {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;
@@ -9,7 +10,7 @@ interface Props {
 
 export default function EssayWriterTool({ relatedTools, schema }: Props) {
   const [topic, setTopic] = useState("");
-  const [wordCount, setWordCount] = useState("1000");
+  const [wordCount, setWordCount] = useState("500");
   const [output, setOutput] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -20,19 +21,13 @@ export default function EssayWriterTool({ relatedTools, schema }: Props) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Write a well-structured essay of approximately ${wordCount} words on the following topic:\n\n${topic}\n\nInclude an engaging introduction, detailed body paragraphs with supporting evidence, and a strong conclusion.`,
-          systemInstruction: "You are an expert essay writer. Write well-structured, insightful essays with clear thesis statements, supporting evidence, and compelling conclusions. Use academic but accessible language.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Write a well-structured essay of approximately ${wordCount} words on the following topic:\n\n${topic}\n\nInclude an engaging introduction, detailed body paragraphs with supporting evidence, and a strong conclusion.`,
+        "You are an expert essay writer. Write well-structured, insightful essays with clear thesis statements, supporting evidence, and compelling conclusions. Use academic but accessible language."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

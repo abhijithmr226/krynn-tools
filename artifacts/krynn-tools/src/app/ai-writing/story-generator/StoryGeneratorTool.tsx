@@ -10,8 +10,10 @@ interface Props {
 const genres = ["Fantasy", "Sci-Fi", "Mystery", "Romance", "Horror", "Adventure"];
 const lengths = ["Short (300 words)", "Medium (700 words)", "Long (1200 words)"];
 
+import { generateAIContent } from "@/lib/ai-client";
+
 export default function StoryGeneratorTool({ relatedTools, schema }: Props) {
-  const [genre, setGenre] = useState("Fantasy");
+  const [genre, setGenre] = useState("Sci-Fi");
   const [prompt, setPrompt] = useState("");
   const [length, setLength] = useState("Medium (700 words)");
   const [output, setOutput] = useState("");
@@ -24,19 +26,13 @@ export default function StoryGeneratorTool({ relatedTools, schema }: Props) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Write a ${length.toLowerCase()} ${genre} story based on this idea:\n\n${prompt}\n\nInclude vivid descriptions, compelling characters, and an engaging narrative arc.`,
-          systemInstruction: "You are a creative fiction writer. Craft engaging, original stories with vivid imagery, well-developed characters, and compelling narratives in the requested genre.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Write a ${length.toLowerCase()} ${genre} story based on this idea:\n\n${prompt}\n\nInclude vivid descriptions, compelling characters, and an engaging narrative arc.`,
+        "You are a creative fiction writer. Craft engaging, original stories with vivid imagery, well-developed characters, and compelling narratives in the requested genre."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

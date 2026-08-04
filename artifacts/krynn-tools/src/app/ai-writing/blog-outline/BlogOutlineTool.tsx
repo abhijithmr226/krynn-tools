@@ -9,6 +9,8 @@ interface Props {
 
 const audiences = ["General", "Technical", "Business", "Students"];
 
+import { generateAIContent } from "@/lib/ai-client";
+
 export default function BlogOutlineTool({ relatedTools, schema }: Props) {
   const [topic, setTopic] = useState("");
   const [audience, setAudience] = useState("General");
@@ -22,19 +24,13 @@ export default function BlogOutlineTool({ relatedTools, schema }: Props) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Create a detailed blog outline for the following topic:\n\n${topic}\n\nTarget audience: ${audience}\n\nInclude main headings, subheadings under each, and 3-5 key points under each subheading.`,
-          systemInstruction: "You are a content strategist. Create detailed, well-organized blog outlines with clear headings, subheadings, and actionable key points tailored to the specified audience.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Create a detailed blog outline for the following topic:\n\n${topic}\n\nTarget audience: ${audience}\n\nInclude main headings, subheadings under each, and 3-5 key points under each subheading.`,
+        "You are a content strategist. Create detailed, well-organized blog outlines with clear headings, subheadings, and actionable key points tailored to the specified audience."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }

@@ -1,6 +1,7 @@
 import { useState, useCallback } from "react";
 import { ToolLayout } from "@/components/ToolLayout";
 import { Shield, Lightning, CheckCircle, DeviceMobile } from "@/components/common/KrynnIcon";
+import { generateAIContent } from "@/lib/ai-client";
 
 interface Props {
   relatedTools: Array<{ name: string; slug: string; categorySlug: string }>;
@@ -9,10 +10,7 @@ interface Props {
 
 const styles = ["Engaging", "Inspirational", "Funny", "Professional"];
 
-export default function InstagramCaptionGeneratorTool({
-  relatedTools,
-  schema,
-}: Props) {
+export default function InstagramCaptionGeneratorTool({ relatedTools, schema }: Props) {
   const [description, setDescription] = useState("");
   const [style, setStyle] = useState("Engaging");
   const [output, setOutput] = useState("");
@@ -25,19 +23,13 @@ export default function InstagramCaptionGeneratorTool({
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: `Write an ${style.toLowerCase()} Instagram caption for:\n\n${description}\n\nInclude:\n- An engaging opening line\n- The main caption text\n- 10-15 relevant hashtags\n- Contextually relevant emojis\n\nKeep it concise but impactful.`,
-          systemInstruction: "You are a social media copywriter. Write engaging Instagram captions that drive engagement, with relevant emojis and trending hashtags. Match the requested style perfectly.",
-        }),
-      });
-      const data = await res.json();
-      if (data.error) throw new Error(data.error);
-      setOutput(data.text);
-    } catch {
-      setError("Generation failed. Please try again.");
+      const text = await generateAIContent(
+        `Write an ${style.toLowerCase()} Instagram caption for:\n\n${description}\n\nInclude:\n- An engaging opening line\n- The main caption text\n- 10-15 relevant hashtags\n- Contextually relevant emojis\n\nKeep it concise but impactful.`,
+        "You are a social media copywriter. Write engaging Instagram captions that drive engagement, with relevant emojis and trending hashtags. Match the requested style perfectly."
+      );
+      setOutput(text);
+    } catch (err: any) {
+      setError(err?.message || "Generation failed. Please try again.");
     } finally {
       setLoading(false);
     }
