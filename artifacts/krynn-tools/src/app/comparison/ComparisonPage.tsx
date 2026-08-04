@@ -119,10 +119,12 @@ const comparisons: Record<string, ComparisonData> = {
 };
 
 export default function ComparisonPage() {
-  const { slug } = useParams<{ slug: string }>();
+  const params = useParams<{ slug?: string }>();
+  const slug = params?.slug;
 
   const data = useMemo(() => {
-    return comparisons[slug] || comparisons["ilovepdf-alternative"];
+    const key = slug || "ilovepdf-alternative";
+    return comparisons[key] || comparisons["ilovepdf-alternative"];
   }, [slug]);
 
   const recommendedTools = useMemo(() => {

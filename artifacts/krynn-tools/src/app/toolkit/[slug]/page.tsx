@@ -1,20 +1,21 @@
 import { useMemo } from 'react';
-import { Link } from 'wouter';
+import { Link, useParams } from 'wouter';
 import { toolkits } from '@/lib/toolkits';
 import { tools, categories } from '@/lib/tools';
 import KrynnIcon from '@/components/common/KrynnIcon';
 import { CaretRight, Sparkle, ArrowLeft } from '@phosphor-icons/react';
 
-interface ToolkitPageProps {
-  params: { slug: string };
-}
-
 export function generateStaticParams() {
   return toolkits.map((t) => ({ slug: t.slug }));
 }
 
-export default function ToolkitPage({ params }: ToolkitPageProps) {
-  const toolkit = toolkits.find((t) => t.slug === params.slug) || toolkits[0];
+export default function ToolkitPage() {
+  const params = useParams<{ slug?: string }>();
+  const slug = params?.slug;
+
+  const toolkit = useMemo(() => {
+    return toolkits.find((t) => t.slug === slug) || toolkits[0];
+  }, [slug]);
 
   const toolkitTools = useMemo(() => {
     return toolkit.toolSlugs

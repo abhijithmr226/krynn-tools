@@ -6,7 +6,8 @@ import KrynnIcon from '@/components/common/KrynnIcon';
 import { ArrowLeft, Clock, Calendar, Sparkle, CaretRight } from '@phosphor-icons/react';
 
 export default function BlogPostTemplate() {
-  const { slug } = useParams<{ slug: string }>();
+  const params = useParams<{ slug?: string }>();
+  const slug = params?.slug;
 
   const post = useMemo(() => {
     return blogPosts.find((p) => p.slug === slug) || blogPosts[0];
