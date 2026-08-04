@@ -114,6 +114,11 @@ Compress, merge, split, convert, crop, watermark, and edit PDF files online for 
 ### Image Tools (image)
 Compress, resize, convert, and edit images without uploading to a server.
 
+#### [Sharpen Image](https://www.krynntools.online/image/sharpen-image)
+- **Description:** Sharpen blurry photos and enhance image detail online for free. Adjust unsharp mask intensity, radius, and strength with 100% private browser processing.
+- **Privacy Model:** 100% Client-side browser execution (zero server upload).
+- **Usage Steps:** Upload your image (JPG, PNG, WebP) by dragging it into the drop zone. → Adjust the Sharpen Intensity slider (1 to 5 passes for subtle or strong detail enhancement). → Click Sharpen Image to apply the canvas pixel convolution matrix locally. → Download your sharpened photo instantly in high resolution.
+
 #### [Compress Image](https://www.krynntools.online/image/compress-image)
 - **Description:** Shrink JPEG, PNG, and WebP file sizes while keeping visual quality high.
 - **Privacy Model:** 100% Client-side browser execution (zero server upload).

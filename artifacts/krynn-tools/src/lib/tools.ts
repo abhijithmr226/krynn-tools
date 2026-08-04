@@ -79,6 +79,52 @@ export const tools: Tool[] = [
     }
   },
   {
+    slug: "sharpen-image",
+    name: "Sharpen Image",
+    description: "Sharpen blurry photos and enhance image detail online for free. Adjust unsharp mask intensity, radius, and strength with 100% private browser processing.",
+    category: "Image Tools",
+    categorySlug: "image",
+    icon: "Sparkles",
+    keywords: [
+      "sharpen image online",
+      "free image sharpener",
+      "sharpen blurry photo online free",
+      "unsharp mask online",
+      "photo detail enhancer free online",
+      "sharpen image without signup",
+      "sharpen image in browser",
+      "make blurry image sharp online",
+      "sharpen photo free no watermark",
+      "online image sharpener no signup",
+      "enhance image clarity free",
+      "sharpen png online",
+      "sharpen jpg online",
+      "sharpen webp online",
+      "iloveimg alternative"
+    ],
+    popular: true,
+    seoTitle: "Sharpen Image Online Free — Unsharp Mask & Photo Enhancer | Krynn Tools",
+    seoDescription: "Sharpen blurry photos and enhance image details online for free with zero sign-up. 100% private browser processing with unsharp mask slider. No watermark, no file upload.",
+    prerender: {
+      steps: [
+        "Upload your image (JPG, PNG, WebP) by dragging it into the drop zone.",
+        "Adjust the Sharpen Intensity slider (1 to 5 passes for subtle or strong detail enhancement).",
+        "Click Sharpen Image to apply the canvas pixel convolution matrix locally.",
+        "Download your sharpened photo instantly in high resolution."
+      ],
+      benefits: [
+        "<strong>100% Client-Side Execution:</strong> Processing runs entirely in browser memory using HTML5 Canvas. Your photos are never uploaded to remote servers.",
+        "<strong>Unsharp Mask Convolution:</strong> Uses professional 3x3 pixel kernel matrix to boost edge contrast and bring out fine details.",
+        "<strong>No Watermark & No Sign-Up:</strong> Download full-resolution sharpened images free with zero registration."
+      ],
+      faqs: [
+        { question: "How does online image sharpening work?", answer: "The tool applies a pixel convolution matrix filter across your image canvas to increase contrast along high-frequency edges, bringing out fine lines and textures." },
+        { question: "Are my photos uploaded to any server?", answer: "No. All pixel manipulation happens locally inside your browser memory. Your images never leave your computer or phone." },
+        { question: "What sharpen level should I choose?", answer: "We recommend starting with 1 to 2 passes for subtle portrait or landscape enhancement. Use 3+ passes for text scans, diagrams, or soft-focus product photos." }
+      ]
+    }
+  },
+  {
     slug: "midjourney-prompt-generator",
     name: "Midjourney Prompt Generator",
     description: "Build detailed Midjourney v6 and Niji image prompts online free. Customize aspect ratios (--ar), lighting, style, and chaos parameters.",
