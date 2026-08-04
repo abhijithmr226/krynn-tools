@@ -149,7 +149,7 @@ export default function HomePage() {
 
           {/* Search bar */}
           <div className="relative max-w-2xl mx-auto mt-7 z-20" ref={searchRef}>
-            <MagnifyingGlass size={20} className="absolute left-4.5 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
+            <MagnifyingGlass size={20} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
             <input
               ref={searchInputRef}
               type="text"
@@ -158,7 +158,8 @@ export default function HomePage() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={handleKeyDown}
-              className="w-full pl-[52px] pr-14 sm:pr-16 py-3.5 sm:py-4 rounded-2xl bg-card border border-border text-sm sm:text-base text-foreground placeholder:text-muted-foreground focus:border-primary/60 focus:ring-4 focus:ring-primary/10 focus:outline-none transition-all shadow-xl"
+              className="w-full pr-14 sm:pr-16 py-3.5 sm:py-4 rounded-2xl bg-card border border-border text-sm sm:text-base text-foreground placeholder:text-muted-foreground focus:border-primary/60 focus:ring-4 focus:ring-primary/10 focus:outline-none transition-all shadow-xl"
+              style={{ paddingLeft: "3.5rem" }}
             />
             {query ? (
               <button
