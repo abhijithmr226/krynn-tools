@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-08-04T09:37:54.834Z",
-  "totalArticles": 113,
+  "lastUpdated": "2026-08-04T09:41:08.434Z",
+  "totalArticles": 114,
   "articles": [
     {
       "id": "e7340102b4f8",
@@ -10,6 +10,22 @@
       "source": "WIRED",
       "sourceUrl": "https://www.wired.com/story/2018-google-walkout-dont-be-evil-claire-stapleton/",
       "publishedAt": "Tue, 04 Aug 2026 09:30:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "fe3e3fe8d45f",
+      "slug": "mistral-is-in-the-right-place-at-the-right-time",
+      "title": "Mistral Is in the Right Place at the Right Time",
+      "summary": "Open-weight AI models are having a moment in the wake of recent turmoil at US tech giants. For French AI lab Mistral, that’s the the best thing that could have happened.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/mistral-is-in-the-right-place-at-the-right-time/",
+      "publishedAt": "Tue, 04 Aug 2026 09:21:11 +0000",
       "category": "Technology",
       "tags": [
         "technology",

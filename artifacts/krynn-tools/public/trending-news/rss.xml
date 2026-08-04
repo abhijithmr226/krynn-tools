@@ -7,7 +7,7 @@
     <link>https://www.krynntools.online/trending-news</link>
     <description>Latest trending news in technology, AI, and cybersecurity. Curated from trusted sources, updated automatically.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 04 Aug 2026 09:38:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 04 Aug 2026 09:41:23 GMT</lastBuildDate>
     <atom:link href="https://www.krynntools.online/trending-news/rss.xml" rel="self" type="application/rss+xml" />
     <generator>Krynn Tools News Aggregator</generator>
     <image>
@@ -26,6 +26,18 @@
         <category>wired</category>
       <category>Technology</category>
       <source url="https://www.wired.com/story/2018-google-walkout-dont-be-evil-claire-stapleton/">WIRED</source>
+    </item>
+    <item>
+      <title>Mistral Is in the Right Place at the Right Time</title>
+      <link>https://www.krynntools.online/trending-news/mistral-is-in-the-right-place-at-the-right-time</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/mistral-is-in-the-right-place-at-the-right-time</guid>
+      <description>Open-weight AI models are having a moment in the wake of recent turmoil at US tech giants. For French AI lab Mistral, that’s the the best thing that could have happened.</description>
+      <dc:creator>WIRED</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 09:21:11 GMT</pubDate>
+        <category>technology</category>
+        <category>wired</category>
+      <category>Technology</category>
+      <source url="https://www.wired.com/story/mistral-is-in-the-right-place-at-the-right-time/">WIRED</source>
     </item>
     <item>
       <title>150,000 Impacted by Madera Community Hospital Data Breach</title>
@@ -602,18 +614,6 @@
         <category>ars-technica</category>
       <category>Technology</category>
       <source url="https://arstechnica.com/space/2026/08/lego-deploys-hubble-space-telescope-as-detailed-desktop-model/">Ars Technica</source>
-    </item>
-    <item>
-      <title>Influencers draw backlash for attending OpenAI’s first luxury trip</title>
-      <link>https://www.krynntools.online/trending-news/influencers-draw-backlash-for-attending-openais-first-luxury-trip</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/influencers-draw-backlash-for-attending-openais-first-luxury-trip</guid>
-      <description>OpenAI’s first-ever influencer brand trip is sparking online backlash as tensions over the use of AI continue.</description>
-      <dc:creator>TechCrunch</dc:creator>
-      <pubDate>Mon, 03 Aug 2026 19:09:56 GMT</pubDate>
-        <category>technology</category>
-        <category>techcrunch</category>
-      <category>Technology</category>
-      <source url="https://techcrunch.com/2026/08/03/influencers-draw-backlash-for-attending-openais-first-luxury-trip/">TechCrunch</source>
     </item>
   </channel>
 </rss>

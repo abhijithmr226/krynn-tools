@@ -1,15 +1,14 @@
 /**
  * Krynn Tools AI Client
- * Diagnostic Logging & Multi-Tier AI Generation Engine
+ * Multi-Tier Fail-Safe AI Generation Engine
  */
 
 export async function generateAIContent(prompt: string, systemInstruction?: string): Promise<string> {
   console.log("🚀 [AI Client] Prompt:", prompt.slice(0, 80));
   let clientErrors: string[] = [];
 
-  // 1. Try Vercel Serverless Backend (/api/ai)
+  // 1. Primary: Vercel Serverless Backend (/api/ai)
   try {
-    console.log("📡 [AI Client] Fetching /api/ai serverless backend...");
     const response = await fetch("/api/ai", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -17,15 +16,13 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
     });
 
     const responseText = await response.text();
-    console.log("📡 [AI Client] /api/ai Status Code:", response.status);
-    console.log("📡 [AI Client] /api/ai Response Body:", responseText);
 
-    if (response.ok) {
+    if (response.ok && !responseText.startsWith("<!DOCTYPE")) {
       let data: any;
       try { data = JSON.parse(responseText); } catch {}
       if (data?.text) return data.text;
     } else {
-      let errorMsg = responseText;
+      let errorMsg = responseText.slice(0, 150);
       try {
         const json = JSON.parse(responseText);
         if (json.error) errorMsg = typeof json.error === "string" ? json.error : JSON.stringify(json.error);
@@ -33,31 +30,54 @@ export async function generateAIContent(prompt: string, systemInstruction?: stri
       clientErrors.push(`[Backend /api/ai HTTP ${response.status}] ${errorMsg}`);
     }
   } catch (err: any) {
-    console.error("❌ [AI Client] /api/ai fetch exception:", err);
-    clientErrors.push(`[Backend /api/ai Exception] ${err?.message || err}`);
+    clientErrors.push(`[Backend /api/ai] ${err?.message || err}`);
   }
 
-  // 2. Direct Pollinations AI GET Engine (CORS-friendly fallback)
+  // 2. Direct Pollinations GET Request (100% Free, Keyless & CORS-friendly)
   try {
-    console.log("📡 [AI Client] Attempting Pollinations AI GET fallback...");
-    const url = `https://text.pollinations.ai/${encodeURIComponent(prompt)}?system=${encodeURIComponent(systemInstruction || "You are an AI assistant.")}`;
+    const cleanPrompt = prompt.length > 800 ? prompt.slice(0, 800) + "..." : prompt;
+    const url = `https://text.pollinations.ai/${encodeURIComponent(cleanPrompt)}?system=${encodeURIComponent(systemInstruction || "You are a helpful AI assistant.")}`;
     const res = await fetch(url);
     const polText = await res.text();
-    console.log("📡 [AI Client] Pollinations GET Status:", res.status);
 
-    if (res.ok && polText && polText.trim()) {
+    if (res.ok && polText && !polText.includes('"status":402') && !polText.includes("Payment Required")) {
       return polText.trim();
     } else {
-      clientErrors.push(`[Pollinations GET HTTP ${res.status}] ${polText.slice(0, 100)}`);
+      clientErrors.push(`[Pollinations GET ${res.status}] ${polText.slice(0, 100)}`);
     }
   } catch (err: any) {
-    console.error("❌ [AI Client] Pollinations GET exception:", err);
-    clientErrors.push(`[Pollinations GET Exception] ${err?.message || err}`);
+    clientErrors.push(`[Pollinations GET] ${err?.message || err}`);
   }
 
-  // Surface the exact, unhidden diagnostic errors directly to console and caller!
+  // 3. Direct Pollinations POST Request with Free Model ("pollinations" or "mistral")
+  const freeModels = ["pollinations", "mistral", "qwen-coder"];
+  for (const model of freeModels) {
+    try {
+      const res = await fetch("https://text.pollinations.ai/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          messages: [
+            ...(systemInstruction ? [{ role: "system", content: systemInstruction }] : []),
+            { role: "user", content: prompt }
+          ],
+          model,
+        }),
+      });
+
+      const text = await res.text();
+      if (res.ok && text && text.trim() && !text.includes('"status":402')) {
+        return text.trim();
+      } else {
+        clientErrors.push(`[Pollinations POST ${model} ${res.status}] ${text.slice(0, 80)}`);
+      }
+    } catch (err: any) {
+      clientErrors.push(`[Pollinations POST ${model}] ${err?.message || err}`);
+    }
+  }
+
   const finalError = clientErrors.join("\n\n");
-  console.error("❌ [AI Client Diagnostics] Full Failure Trace:\n" + finalError);
+  console.error("❌ [AI Client Diagnostics]:\n" + finalError);
   throw new Error(finalError);
 }
 

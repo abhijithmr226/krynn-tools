@@ -35,8 +35,43 @@ async function callNVIDIA(model: string, messages: Array<{ role: string; content
   });
 }
 
+async function callPollinationsFree(prompt: string, systemInstruction?: string) {
+  // 1. GET fallback
+  try {
+    const cleanPrompt = prompt.length > 800 ? prompt.slice(0, 800) + "..." : prompt;
+    const url = `https://text.pollinations.ai/${encodeURIComponent(cleanPrompt)}?system=${encodeURIComponent(systemInstruction || "")}`;
+    const res = await fetch(url);
+    const text = await res.text();
+    if (res.ok && text && text.trim() && !text.includes('"status":402')) {
+      return text.trim();
+    }
+  } catch {}
+
+  // 2. Free POST Models
+  const freeModels = ["pollinations", "mistral", "qwen-coder"];
+  for (const model of freeModels) {
+    try {
+      const res = await fetch("https://text.pollinations.ai/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          messages: [
+            ...(systemInstruction ? [{ role: "system", content: systemInstruction }] : []),
+            { role: "user", content: prompt }
+          ],
+          model,
+        }),
+      });
+      const text = await res.text();
+      if (res.ok && text && text.trim() && !text.includes('"status":402')) {
+        return text.trim();
+      }
+    } catch {}
+  }
+  return null;
+}
+
 export default async function handler(req: VercelRequest, res: VercelResponse) {
-  // Enable CORS headers
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type");
@@ -58,11 +93,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   let parsedBody = req.body;
   if (typeof parsedBody === "string") {
-    try {
-      parsedBody = JSON.parse(parsedBody);
-    } catch {
-      parsedBody = {};
-    }
+    try { parsedBody = JSON.parse(parsedBody); } catch { parsedBody = {}; }
   }
 
   const { prompt, systemInstruction } = (parsedBody ?? {}) as {
@@ -81,46 +112,42 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
   messages.push({ role: "user", content: prompt });
 
+  // 1. Try NVIDIA NIM Models
   const nvidiaKey = process.env["NVIDIA_API_KEY"] || DEFAULT_NVIDIA_KEY;
-  let errorLogs: string[] = [];
+  let nvidiaErrors: string[] = [];
 
   for (const model of NVIDIA_MODELS) {
     try {
-      console.log(`[NVIDIA Request] Model: ${model}, Key Snippet: ${nvidiaKey.slice(0, 10)}...`);
       const nvidiaRes = await callNVIDIA(model, messages, nvidiaKey);
       const resText = await nvidiaRes.text();
-      console.log(`[NVIDIA Response] Model: ${model}, Status: ${nvidiaRes.status}, Body: ${resText}`);
 
       if (nvidiaRes.ok) {
         let data: any;
         try { data = JSON.parse(resText); } catch {}
         const text = data?.choices?.[0]?.message?.content;
         if (text) {
-          res.status(200).json({ text, engine: `nvidia/${model}`, status: nvidiaRes.status });
+          res.status(200).json({ text, engine: `nvidia/${model}` });
           return;
         }
       }
-      errorLogs.push(`Model '${model}' -> HTTP ${nvidiaRes.status}: ${resText.slice(0, 200)}`);
+      nvidiaErrors.push(`[NVIDIA ${model} HTTP ${nvidiaRes.status}]: ${resText.slice(0, 100)}`);
     } catch (err: any) {
-      console.error(`[NVIDIA Exception] Model: ${model}, Exception:`, err);
-      errorLogs.push(`Model '${model}' Exception: ${err?.message || err}`);
+      nvidiaErrors.push(`[NVIDIA ${model} Exception]: ${err?.message || err}`);
     }
   }
 
-  // Guaranteed fallback keyless engine (Pollinations AI) if NVIDIA key is invalid/revoked
+  // 2. Guaranteed Keyless Free Engine Fallback
   try {
-    const url = `https://text.pollinations.ai/${encodeURIComponent(prompt)}?system=${encodeURIComponent(systemInstruction || "")}`;
-    const polRes = await fetch(url);
-    const polText = await polRes.text();
-    if (polRes.ok && polText && polText.trim()) {
-      res.status(200).json({ text: polText.trim(), engine: "pollinations/openai" });
+    const text = await callPollinationsFree(prompt, systemInstruction);
+    if (text) {
+      res.status(200).json({ text, engine: "pollinations/free" });
       return;
     }
   } catch (e: any) {
-    errorLogs.push(`Fallback Pollinations Engine Error: ${e?.message}`);
+    nvidiaErrors.push(`[Pollinations Exception]: ${e?.message}`);
   }
 
   res.status(500).json({
-    error: `NVIDIA API Request Failed. Diagnostics: ${errorLogs.join(" | ")}`,
+    error: `NVIDIA & Free AI Engines Exhausted. Details: ${nvidiaErrors.join(" | ")}`,
   });
 }
