@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-08-04T03:33:17.906Z",
-  "totalArticles": 98,
+  "lastUpdated": "2026-08-04T03:52:32.294Z",
+  "totalArticles": 99,
   "articles": [
     {
       "id": "76680fe3743f",
@@ -1569,6 +1569,22 @@
       ],
       "readTime": 1,
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWQmUt2QHxTfiXiolir9akmVh8dT5di3UBDtD7H2IJlkWQ4x4VmeTUEZo8CUvz2q2FXCvxTJDHenWPzqPeSbnlCYSRTNGULKdWRJnsmVg7SVJT_BBPABxqRuvr22Z9V2C6P51fRjSGzgAlHMzEn-MjA4yTMfCaM91ujVajF8GJqYg9ZaZELXsCc-GMnYq8/s1600/hugging.jpg"
+    },
+    {
+      "id": "95533399c252",
+      "slug": "more-german-than-many-germans",
+      "title": "More German than many Germans",
+      "summary": "Article URL: https://mertbulan.com/more-german-than-many-germans/ Comments URL: https://news.ycombinator.com/item?id=49151734 Points: 422 # Comments: 312",
+      "source": "Hacker News",
+      "sourceUrl": "https://mertbulan.com/more-german-than-many-germans/",
+      "publishedAt": "Mon, 03 Aug 2026 06:00:14 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
     }
   ]
 }

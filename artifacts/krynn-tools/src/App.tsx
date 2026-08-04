@@ -110,6 +110,10 @@ function SeoUpdater() {
       '/disclaimer': { title: 'Disclaimer — Krynn Tools', desc: 'Disclaimer terms regarding calculations, conversions, and output files from Krynn Tools.' },
       '/ilovepdf-alternative': { title: 'Best Free iLovePDF Alternative 2026 — Krynn Tools', desc: 'Krynn Tools is the best free iLovePDF alternative. 20+ PDF tools, no file uploads, no sign-up, no rate limits. 100% private browser processing.' },
       '/smallpdf-alternative': { title: 'Best Free Smallpdf Alternative 2026 — Krynn Tools', desc: 'Tired of Smallpdf\'s 2-task/day limit? Krynn Tools offers unlimited free PDF tools with no uploads, no sign-up, and 100% privacy.' },
+      '/grammarly-alternative': { title: 'Best Free Grammarly Alternative 2026 — Krynn Tools', desc: 'Looking for a free Grammarly alternative? Krynn Tools offers free AI grammar checking, paragraph writing, and rephrasing with zero sign-up.' },
+      '/iloveimg-alternative': { title: 'Best Free iLoveIMG Alternative 2026 — Krynn Tools', desc: 'Krynn Tools is the best free iLoveIMG alternative. Compress PNG/JPG, remove backgrounds, and resize images 100% inside your browser.' },
+      '/ezgif-alternative': { title: 'Best Free Ezgif Alternative 2026 — Krynn Tools', desc: 'The modern, ad-free Ezgif alternative. Convert image formats, crop graphics, and optimize WebP/PNG files locally without popups.' },
+      '/pdf-candy-alternative': { title: 'Best Free PDF Candy Alternative 2026 — Krynn Tools', desc: 'Free PDF Candy alternative with 20+ PDF tools. Convert PDF to Word, compress, merge, and OCR PDF documents with zero task limits.' },
     };
 
     const staticPage = staticPageMap[cleanPath];

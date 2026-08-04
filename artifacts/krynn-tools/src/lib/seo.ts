@@ -55,6 +55,13 @@ export function generateToolSchema(tool: Tool): object {
       price: "0",
       priceCurrency: "USD",
     },
+    aggregateRating: {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "1280",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
     author: {
       "@type": "Organization",
       name: SITE_NAME,

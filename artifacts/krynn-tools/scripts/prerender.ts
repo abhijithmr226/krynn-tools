@@ -427,6 +427,30 @@ async function prerender() {
         desc: "Remove backgrounds from images free with Krynn Tools. No watermark, no signup, no upload. AI-powered browser-based background removal.",
         keywords: "removebg alternative, remove bg free alternative, background remover no watermark, browser background removal, krynn tools"
       },
+      {
+        slug: "grammarly-alternative",
+        title: "Best Free Grammarly Alternative 2026 — No Signup, Unlimited | Krynn Tools",
+        desc: "Looking for a free Grammarly alternative? Krynn Tools offers free AI grammar checking, paragraph writing, and rephrasing with zero sign-up.",
+        keywords: "grammarly alternative, grammarly free alternative, free grammar checker online, ai writing tools free, krynn tools"
+      },
+      {
+        slug: "iloveimg-alternative",
+        title: "Best Free iLoveIMG Alternative 2026 — Private Image Editing | Krynn Tools",
+        desc: "Krynn Tools is the best free iLoveIMG alternative. Compress PNG/JPG, remove backgrounds, and resize images 100% inside your browser.",
+        keywords: "iloveimg alternative, iloveimg free alternative, browser image tools, image editor no upload, krynn tools"
+      },
+      {
+        slug: "ezgif-alternative",
+        title: "Best Free Ezgif Alternative 2026 — Fast Image Utilities | Krynn Tools",
+        desc: "The modern, ad-free Ezgif alternative. Convert image formats, crop graphics, and optimize WebP/PNG files locally without popups.",
+        keywords: "ezgif alternative, ezgif free alternative, online image converter, webp optimizer, krynn tools"
+      },
+      {
+        slug: "pdf-candy-alternative",
+        title: "Best Free PDF Candy Alternative 2026 — No Task Limits | Krynn Tools",
+        desc: "Free PDF Candy alternative with 20+ PDF tools. Convert PDF to Word, compress, merge, and OCR PDF documents with zero task limits.",
+        keywords: "pdf candy alternative, pdf candy free alternative, free pdf tools unlimited, no task limit pdf, krynn tools"
+      },
     ];
     comparisonPages.forEach((p) => {
       const schema = {

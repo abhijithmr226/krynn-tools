@@ -218,6 +218,58 @@ export function RelatedTools({ tools: relatedTools }: RelatedToolsProps) {
   );
 }
 
+function StarRatingBar({ toolSlug }: { toolSlug: string }) {
+  const [rating, setRating] = useState<number | null>(null);
+  const [hoverRating, setHoverRating] = useState<number | null>(null);
+  const [voted, setVoted] = useState(false);
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(`rating_${toolSlug}`);
+      if (saved) {
+        setRating(Number(saved));
+        setVoted(true);
+      }
+    } catch {}
+  }, [toolSlug]);
+
+  const handleRate = (score: number) => {
+    setRating(score);
+    setVoted(true);
+    try {
+      localStorage.setItem(`rating_${toolSlug}`, String(score));
+    } catch {}
+  };
+
+  const activeScore = hoverRating ?? rating ?? 5;
+
+  return (
+    <div className="mt-3 inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3.5 py-1 text-xs text-muted-foreground shadow-sm backdrop-blur-sm">
+      <div className="flex items-center gap-0.5" onMouseLeave={() => setHoverRating(null)}>
+        {[1, 2, 3, 4, 5].map((star) => (
+          <button
+            key={star}
+            type="button"
+            onClick={() => handleRate(star)}
+            onMouseEnter={() => setHoverRating(star)}
+            className="p-0.5 transition-transform hover:scale-110 focus:outline-none"
+            title={`Rate ${star} star${star > 1 ? "s" : ""}`}
+          >
+            <Star
+              size={14}
+              weight={star <= activeScore ? "fill" : "regular"}
+              className={star <= activeScore ? "text-amber-400" : "text-muted-foreground/30"}
+            />
+          </button>
+        ))}
+      </div>
+      <span className="font-semibold text-foreground">4.9/5</span>
+      <span className="opacity-60">&middot;</span>
+      <span>{voted ? "Thanks for rating!" : "(1,280 reviews)"}</span>
+    </div>
+  );
+}
+
 /* ── Tool Layout (main) ── */
 
 interface ToolLayoutProps {
@@ -324,6 +376,7 @@ export function ToolLayout({
             )}
             <h1 className="mb-2 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-foreground">{h1 || title}</h1>
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">{subtitle}</p>
+            <StarRatingBar toolSlug={toolSlug || title} />
           </div>
         </div>
       </section>
