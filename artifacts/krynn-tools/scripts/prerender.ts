@@ -221,6 +221,41 @@ function generateStaticBody(type: string, name: string, desc: string, extra: any
         <div>${extra.content || ""}</div>
       </article>
     `;
+  } else if (type === "news") {
+    const art = extra.article || {};
+    const formattedDate = art.publishedAt
+      ? new Date(art.publishedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })
+      : "";
+    const tagsList = (art.tags || []).map((t: string) => `<span style="background: #f1f5f9; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 4px;">#${t}</span>`).join(" ");
+
+    mainContent = `
+      <article>
+        <nav style="font-size: 0.85rem; color: #666; margin-bottom: 1rem;">
+          <a href="/">Home</a> &gt; <a href="/trending-news">Trending News</a> &gt; <span>${art.category || "Tech"}</span>
+        </nav>
+        <header style="margin-bottom: 1.5rem;">
+          <p style="color: #666; font-size: 0.85rem; margin-bottom: 0.5rem;">
+            <strong>${art.category || "Technology"}</strong> &bull; Published ${formattedDate} &bull; Source: <strong>${art.source || "Original Publisher"}</strong>
+          </p>
+          <h1 style="font-size: 2rem; font-weight: 700; line-height: 1.25; margin-bottom: 1rem;">${name}</h1>
+          <p style="font-size: 1.1rem; color: #444; line-height: 1.6; font-weight: 500;">${desc}</p>
+        </header>
+        ${art.image ? `<figure style="margin: 1.5rem 0;"><img src="${art.image}" alt="${escapeHtml(name)}" style="width: 100%; max-height: 450px; object-fit: cover; border-radius: 12px;" /><figcaption style="font-size: 0.8rem; color: #888; margin-top: 0.4rem; text-align: center;">Image credit: ${art.source || "Original Publisher"}</figcaption></figure>` : ""}
+        <section style="margin: 2rem 0; font-size: 1rem; line-height: 1.7; color: #333;">
+          <h2 style="font-size: 1.3rem; margin-bottom: 0.75rem;">Executive Summary & Key Takeaways</h2>
+          <p>${art.summary || desc}</p>
+          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1rem; margin-top: 1rem;">
+            <h3 style="font-size: 1rem; margin-bottom: 0.5rem;">Developer & Industry Context</h3>
+            <p style="font-size: 0.9rem; color: #475569; margin: 0;">As technology rapidly advances, key updates in <strong>${art.category || "Technology"}</strong> directly impact developer workflows, open-source ecosystems, and IT security standards. Read the full original report directly on the publisher website below.</p>
+          </div>
+        </section>
+        <footer style="border-top: 1px solid #eee; padding-top: 1rem; margin-top: 2rem;">
+          ${art.sourceUrl ? `<p style="margin-bottom: 1rem;"><strong>Original Publisher Article:</strong> <a href="${art.sourceUrl}" target="_blank" rel="noopener noreferrer" style="color: #2563eb; font-weight: 600;">Read original story on ${art.source || 'Publisher Website'} &rarr;</a></p>` : ""}
+          ${tagsList ? `<div style="margin-bottom: 1rem;"><strong>Topics:</strong> ${tagsList}</div>` : ""}
+          <p><a href="/trending-news" style="color: #2563eb;">&larr; Back to Trending Tech News</a></p>
+        </footer>
+      </article>
+    `;
   } else {
     mainContent = `
       <section>
@@ -563,7 +598,8 @@ async function prerender() {
               keywords: newsKeywords,
               type: "news",
               name: article.title,
-              schema
+              schema,
+              extra: { article }
             });
           });
         }
@@ -572,11 +608,26 @@ async function prerender() {
       console.error("Failed to prerender trending news:", e);
     }
 
+    // --- 404 Page (Static error page served with 404 status on Vercel) ---
+    urls.push({
+      path: "404",
+      title: "Page Not Found (404) | Krynn Tools",
+      desc: "The requested page does not exist or may have been moved.",
+      keywords: "404 not found, krynn tools",
+      type: "static",
+      name: "404 Page Not Found"
+    });
+
     // Prerender loop
     for (const item of urls) {
       const fullUrl = item.path ? `${BASE_URL}/${item.path}` : `${BASE_URL}/`;
       
       let html = indexHtml;
+
+      // For 404 page, set noindex meta tag
+      if (item.path === "404") {
+        html = html.replace(/<meta name="robots" content=".*?" \/>/g, '<meta name="robots" content="noindex, follow" />');
+      }
 
       // Escape values before injecting into HTML attributes
       const safeTitle = escapeHtml(item.title);

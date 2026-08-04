@@ -1,159 +1,15 @@
 {
-  "lastUpdated": "2026-07-30T13:35:47.142Z",
-  "totalArticles": 147,
+  "lastUpdated": "2026-08-04T03:33:17.906Z",
+  "totalArticles": 98,
   "articles": [
     {
-      "id": "17152566f870",
-      "slug": "ftc-sues-hims-hers-for-allegedly-sharing-patients-medical-data-with-advertisers-",
-      "title": "FTC sues Hims & Hers for allegedly sharing patients’ medical data with advertisers Meta and Snap",
-      "summary": "The U.S. federal consumer watchdog said Hims & Hers, which prescribes for sexual wellness and mental health conditions, used website trackers to share customers' information with advertisers.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/30/ftc-sues-hims-hers-for-allegedly-sharing-patients-medical-data-with-advertisers-meta-and-snap/",
-      "publishedAt": "Thu, 30 Jul 2026 13:30:52 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "2aeb077df043",
-      "slug": "doge-veterans-are-landing-big-jobs-at-prediction-markets",
-      "title": "DOGE Veterans Are Landing Big Jobs at Prediction Markets",
-      "summary": "Polymarket and Novig have both recently brought ex-DOGE affiliates onboard as scrutiny of the industry intensifies.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/doge-veterans-are-landing-big-jobs-at-prediction-markets/",
-      "publishedAt": "Thu, 30 Jul 2026 13:20:16 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "32005897187a",
-      "slug": "zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service",
-      "title": "Zoox clears final federal hurdle to launch paid robotaxi service",
-      "summary": "Federal safety regulators have given Zoox a temporary exemption that will allow the Amazon-owned autonomous vehicle technology company to charge customers for rides in its custom-built robotaxi.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/30/zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service/",
-      "publishedAt": "Thu, 30 Jul 2026 13:09:03 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "55bfc0a7593a",
-      "slug": "rfc-8890-the-internet-is-for-end-users-2020",
-      "title": "RFC 8890 – The Internet is for End Users (2020)",
-      "summary": "Article URL: https://mnot.net/blog/2020/for_the_users Comments URL: https://news.ycombinator.com/item?id=49109474 Points: 7 # Comments: 1",
-      "source": "Hacker News",
-      "sourceUrl": "https://mnot.net/blog/2020/for_the_users",
-      "publishedAt": "Thu, 30 Jul 2026 13:07:53 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "7f35f023de9e",
-      "slug": "vpns-are-lawful-technical-tools-says-eu-court-in-landmark-copyright-ruling",
-      "title": "'VPNs are lawful technical tools,' says EU Court in landmark copyright ruling",
-      "summary": "Article URL: https://remysharp.com/links/2026-07-23-35890312 Comments URL: https://news.ycombinator.com/item?id=49109440 Points: 19 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://remysharp.com/links/2026-07-23-35890312",
-      "publishedAt": "Thu, 30 Jul 2026 13:03:27 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "7bed43928059",
-      "slug": "spotify-adds-a-running-mode-to-its-app",
-      "title": "Spotify adds a running mode to its app",
-      "summary": "Running Mode will be available to Premium users on iOS in select countries",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/30/spotify-adds-a-running-mode-to-its-app/",
-      "publishedAt": "Thu, 30 Jul 2026 13:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "1a490bc11780",
-      "slug": "inforcer-raises-50m-to-help-prepare-smaller-businesses-for-a-new-world-of-ai-and",
-      "title": "Inforcer raises $50M to help prepare smaller businesses for a new world of AI and security risks",
-      "summary": "London-based Inforcer just closed a $50 million Series C round led by Insight Partners.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/30/inforcer-raises-50m-to-help-prepare-smbs-for-a-new-world-of-ai-and-security-risks/",
-      "publishedAt": "Thu, 30 Jul 2026 13:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "559d474d4ae0",
-      "slug": "dili-raises-217m-to-bring-ai-compliance-to-the-infrastructure-boom",
-      "title": "Dili raises $21.7M to bring AI compliance to the infrastructure boom",
-      "summary": "The Series A was led by Khosla Ventures, with participation from Allianz, Rebel Fund, Brick and Mortar Ventures’ Darren Bechtel, and Y Combinator’s Garry Tan.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/30/dili-raises-15-million-to-bring-ai-compliance-to-the-infrastructure-boom/",
-      "publishedAt": "Thu, 30 Jul 2026 13:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "01888601fce9",
-      "slug": "spotify-running-mode-helps-match-tunes-to-tempo",
-      "title": "Spotify Running Mode helps match tunes to tempo",
-      "summary": "Spotify has introduced a new Running Mode feature that makes it easier to curate playlists around your workout goals, music tastes, and desired beats per minute (BPM). The aim is to help you \"spend less time hunting for the right music and more time moving,\" according to Spotify's announcement, prov",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/entertainment/973002/spotify-running-mode-launch-bpm-playlists",
-      "publishedAt": "2026-07-30T09:00:00-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/entertainment/973002/spotify-running-mode-launch-bpm-playlists"
-    },
-    {
-      "id": "b12e634d24b1",
-      "slug": "cantina-emerges-from-stealth-with-8-million-in-funding",
-      "title": "Cantina Emerges From Stealth With $8 Million in Funding",
-      "summary": "The startup’s community-powered agentic security platform helps proactively identify, prioritize, and remediate vulnerabilities. The post Cantina Emerges From Stealth With $8 Million in Funding appeared first on SecurityWeek .",
+      "id": "76680fe3743f",
+      "slug": "new-york-awards-9-million-to-strengthen-cybersecurity-at-153-water-systems",
+      "title": "New York Awards $9 Million to Strengthen Cybersecurity at 153 Water Systems",
+      "summary": "The grants will help local governments assess and improve cyber defenses amid a multistate campaign targeting water and wastewater infrastructure. The post New York Awards $9 Million to Strengthen Cybersecurity at 153 Water Systems appeared first on SecurityWeek .",
       "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/cantina-emerges-from-stealth-with-8-million-in-funding/",
-      "publishedAt": "Thu, 30 Jul 2026 13:00:00 +0000",
+      "sourceUrl": "https://www.securityweek.com/new-york-awards-9-million-to-strengthen-cybersecurity-at-153-water-systems/",
+      "publishedAt": "Tue, 04 Aug 2026 01:54:00 +0000",
       "category": "Cybersecurity",
       "tags": [
         "cybersecurity",
@@ -163,1005 +19,13 @@
       "image": ""
     },
     {
-      "id": "d4fde45ac044",
-      "slug": "why-is-everyone-trying-to-build-a-solid-state-battery",
-      "title": "Why Is Everyone Trying to Build a Solid-State Battery?",
-      "summary": "Article URL: https://www.construction-physics.com/p/why-is-everyone-trying-to-build-a Comments URL: https://news.ycombinator.com/item?id=49109193 Points: 5 # Comments: 1",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.construction-physics.com/p/why-is-everyone-trying-to-build-a",
-      "publishedAt": "Thu, 30 Jul 2026 12:38:51 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "8678d208911b",
-      "slug": "openjdk-interim-policy-on-generative-ai",
-      "title": "OpenJDK Interim Policy on Generative AI",
-      "summary": "Article URL: https://openjdk.org/legal/ai Comments URL: https://news.ycombinator.com/item?id=49109165 Points: 29 # Comments: 13",
-      "source": "Hacker News",
-      "sourceUrl": "https://openjdk.org/legal/ai",
-      "publishedAt": "Thu, 30 Jul 2026 12:36:38 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "e35cba800698",
-      "slug": "amazons-short-story-collections-are-one-of-the-best-reasons-to-own-a-kindle",
-      "title": "Amazon’s short story collections are one of the best reasons to own a Kindle",
-      "summary": "Over the last few years, I've gradually shifted away from ebooks. It's been part of a general return to physical media, an attempt to create a deeper sense of ownership over the art I love and collect. A Kindle is obviously more convenient than a paperback: It's tiny, holds a huge library, and you c",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/972612/amazons-kindle-short-stories",
-      "publishedAt": "2026-07-30T08:30:00-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/tech/972612/amazons-kindle-short-stories"
-    },
-    {
-      "id": "e44c1d1d2fa1",
-      "slug": "onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise",
-      "title": "Onyx Security Raises $113 Million to Control AI Agents in the Enterprise",
-      "summary": "The Series B funding round brings the total raised by Onyx Security to $153 million. The post Onyx Security Raises $113 Million to Control AI Agents in the Enterprise appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise/",
-      "publishedAt": "Thu, 30 Jul 2026 12:29:03 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "4f418f6caaa0",
-      "slug": "why-dont-people-use-formal-methods",
-      "title": "Why Don't People Use Formal Methods?",
-      "summary": "Article URL: https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/ Comments URL: https://news.ycombinator.com/item?id=49109026 Points: 13 # Comments: 4",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/",
-      "publishedAt": "Thu, 30 Jul 2026 12:21:34 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "99bf63b6db4a",
-      "slug": "danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale",
-      "title": "‘DangleGeddon’: AI Could Weaponize Forgotten DNS Records at Global Scale",
-      "summary": "Researchers warn that AI could turn dangling DNS takeovers into a nation-state weapon capable of disrupting governments, banks and global supply chains. The post ‘DangleGeddon’: AI Could Weaponize Forgotten DNS Records at Global Scale appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale/",
-      "publishedAt": "Thu, 30 Jul 2026 12:15:24 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "dd5d81640f23",
-      "slug": "how-old-is-ann",
-      "title": "How Old Is Ann?",
-      "summary": "Article URL: https://quuxplusone.github.io/blog/2026/07/29/how-old-is-ann/ Comments URL: https://news.ycombinator.com/item?id=49108971 Points: 8 # Comments: 2",
-      "source": "Hacker News",
-      "sourceUrl": "https://quuxplusone.github.io/blog/2026/07/29/how-old-is-ann/",
-      "publishedAt": "Thu, 30 Jul 2026 12:14:23 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "418c072de1aa",
-      "slug": "what-it-means-for-an-api-to-be-restful",
-      "title": "What it means for an API to be RESTful",
-      "summary": "Article URL: https://en.andros.dev/blog/9761fd2e/what-it-means-for-an-api-to-be-restful/ Comments URL: https://news.ycombinator.com/item?id=49108966 Points: 10 # Comments: 5",
-      "source": "Hacker News",
-      "sourceUrl": "https://en.andros.dev/blog/9761fd2e/what-it-means-for-an-api-to-be-restful/",
-      "publishedAt": "Thu, 30 Jul 2026 12:13:46 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "ac6c45eabd2c",
-      "slug": "cosmosescape-taking-over-every-database-in-azure-cosmos-db",
-      "title": "CosmosEscape: Taking over Every Database in Azure Cosmos DB",
-      "summary": "Article URL: https://www.wiz.io/blog/cosmosescape-taking-over-every-database-in-azure-cosmos-db Comments URL: https://news.ycombinator.com/item?id=49108963 Points: 7 # Comments: 1",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.wiz.io/blog/cosmosescape-taking-over-every-database-in-azure-cosmos-db",
-      "publishedAt": "Thu, 30 Jul 2026 12:13:42 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "97aec3fde336",
-      "slug": "the-download-tricking-llms-and-reviving-geothermal-plants",
-      "title": "The Download: tricking LLMs, and reviving geothermal plants",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A fundamental flaw leaves LLMs strikingly vulnerable to attack It is impossible to make large language models fully secure against hacks because of a fundamental ",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/07/30/1140936/the-download-tricking-llms-reviving-geothermal/",
-      "publishedAt": "Thu, 30 Jul 2026 12:10:00 +0000",
-      "category": "AI",
-      "tags": [
-        "ai",
-        "mit-technology-review"
-      ],
-      "readTime": 6,
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/Helsing_CA-1_Europa_design_study_2.jpg?w=840"
-    },
-    {
-      "id": "13972eb22f36",
-      "slug": "mbodi-ai-yc-p25-is-hiring-roboticsresearch-engineers",
-      "title": "Mbodi AI (YC P25) Is Hiring Robotics/Research Engineers",
-      "summary": "Article URL: https://www.ycombinator.com/companies/mbodi-ai/jobs Comments URL: https://news.ycombinator.com/item?id=49108840 Points: 0 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.ycombinator.com/companies/mbodi-ai/jobs",
-      "publishedAt": "Thu, 30 Jul 2026 12:01:05 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "db3ca2f862c0",
-      "slug": "best-vacuum-cleaners-2026-cordless-vacuums-robot-vacuums-dysons",
-      "title": "Best Vacuum Cleaners (2026): Cordless Vacuums, Robot Vacuums, Dysons",
-      "summary": "Looking for all our top recommended vacuums? Here are our favorites in every category, from cordless models to robot vacs.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/gallery/the-best-vacuum-cleaner/",
-      "publishedAt": "Thu, 30 Jul 2026 12:01:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "b3f7e70805a2",
-      "slug": "a-second-lens-makes-djis-osmo-pocket-4p-my-new-favorite-video-camera",
-      "title": "A second lens makes DJI’s Osmo Pocket 4P my new favorite video camera",
-      "summary": "DJI's Osmo Pocket 4P is a pretty simple proposition: an Osmo Pocket 4 with a second camera lens slapped inside. But is that extra lens worth the added size, weight, and cost relative to the regular Pocket 4? And how does it compare to the only rival on the market, Insta360's dual-lens Luna Ultra? It",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/972456/dji-osmo-pocket-4p-review",
-      "publishedAt": "2026-07-30T08:00:00-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/gadgets/972456/dji-osmo-pocket-4p-review"
-    },
-    {
-      "id": "cdf2d4162bf3",
-      "slug": "go-llm-sdk-for-streaming-tool-calling-ai-backends-plus-frontend-react-lib",
-      "title": "Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)",
-      "summary": "Article URL: https://github.com/grafana/ai-sdk Comments URL: https://news.ycombinator.com/item?id=49108778 Points: 13 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://github.com/grafana/ai-sdk",
-      "publishedAt": "Thu, 30 Jul 2026 11:55:39 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "059cebe6a636",
-      "slug": "microsoft-copilot-for-word-can-copy-hidden-prompts-into-new-documents",
-      "title": "Microsoft Copilot for Word Can Copy Hidden Prompts Into New Documents",
-      "summary": "Hidden instructions in a Word document can make Microsoft 365 Copilot rewrite figures in a report, then copy the same instructions into the finished file. Håkon Måløy disclosed the technique on July 28, 144 days after reporting it to Microsoft. In his proof of concept, the internally generated file ",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/microsoft-copilot-for-word-can-copy.html",
-      "publishedAt": "Thu, 30 Jul 2026 17:24:49 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-BgxoTGLqXYzQh4HW0TUm-hbX0ApFizzFtFkKe5mb3fKS_yn6Zzpj_Uvivxi7VCwEUOuJx3Bg1XHpHWq9tbZh5xBrAHT4gBG2DYyqvFkVKmWIRiF_zCpXIG5bTs7HfsV1pjM2EsTm-e7WttN-iB57p0n4ki2Vs7vXyB6rTF9mSqlwPu3h7KHocg0mWcI/s1600/copilot-word.jpg"
-    },
-    {
-      "id": "44706ce26e17",
-      "slug": "gcc-steering-committee-announces-ai-policy",
-      "title": "GCC steering committee announces AI policy",
-      "summary": "Article URL: https://lwn.net/Articles/1086041/ Comments URL: https://news.ycombinator.com/item?id=49108685 Points: 23 # Comments: 5",
-      "source": "Hacker News",
-      "sourceUrl": "https://lwn.net/Articles/1086041/",
-      "publishedAt": "Thu, 30 Jul 2026 11:45:44 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "a77aee042d44",
-      "slug": "i-made-a-game-where-you-build-a-cpu-from-logic-gates",
-      "title": "I made a game where you build a CPU from logic gates",
-      "summary": "Article URL: https://select.supply/game/chipbuilder Comments URL: https://news.ycombinator.com/item?id=49108571 Points: 11 # Comments: 5",
-      "source": "Hacker News",
-      "sourceUrl": "https://select.supply/game/chipbuilder",
-      "publishedAt": "Thu, 30 Jul 2026 11:33:02 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "2791f9ffcdf1",
-      "slug": "7-best-shower-filters-of-2026-are-wired-tested-and-approved",
-      "title": "7 Best Shower Filters of 2026 Are WIRED-Tested and -Approved",
-      "summary": "I tested leading filtered showerheads to see how well they remove total chlorine from your water.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/gallery/best-shower-water-filters/",
-      "publishedAt": "Thu, 30 Jul 2026 11:33:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "c1120f644889",
-      "slug": "the-network-has-become-the-control-plane-for-ai-security",
-      "title": "The Network Has Become the Control Plane for AI Security",
-      "summary": "Network firewalls are the workhorses of modern cybersecurity. They are trusted to protect the network, blocking malicious traffic and preventing intrusions and breaches. And for decades, network security teams have built controls around a relatively stable model: users connect to applications, appli",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/the-network-has-become-control-plane.html",
-      "publishedAt": "Thu, 30 Jul 2026 17:02:46 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCMiEYFcCrvL7s-o_ZApEbF6gP4J5FpWseBSQN2iP5bBIXP51mVR8QDnUmxDHBrMr0ta6ucsouVsVnWg8mGPeRvwkx09PCddi0pWLYzOpeA7NnrKUaeVhypXKK9rBJSfminUSBH9cz4YTelqUFMU-VZU2G-mkKFhb1pMQsGcAqtuT4btXzbbgb4pD1Mdfi/s1600/checkpoint-main.jpg"
-    },
-    {
-      "id": "1f9eb4fbea0c",
-      "slug": "chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms",
-      "title": "ChatGPT, Roblox to Fall Under Strictest EU Rules for Platforms",
-      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-07-29/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms Comments URL: https://news.ycombinator.com/item?id=49108556 Points: 8 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-07-29/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms",
-      "publishedAt": "Thu, 30 Jul 2026 11:30:34 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "0eed6bd3bea0",
-      "slug": "3d-pinball-for-windows-1995",
-      "title": "3D Pinball for Windows (1995)",
-      "summary": "Article URL: https://98.js.org/programs/pinball/space-cadet.html Comments URL: https://news.ycombinator.com/item?id=49108485 Points: 9 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://98.js.org/programs/pinball/space-cadet.html",
-      "publishedAt": "Thu, 30 Jul 2026 11:23:12 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "9e9e010758a1",
-      "slug": "semiconductor-firm-analog-devices-discloses-data-breach",
-      "title": "Semiconductor Firm Analog Devices Discloses Data Breach",
-      "summary": "Hackers were detected on Analog Devices systems in June, and an investigation found that they stole files. The post Semiconductor Firm Analog Devices Discloses Data Breach appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/semiconductor-firm-analog-devices-discloses-data-breach/",
-      "publishedAt": "Thu, 30 Jul 2026 11:16:23 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "34e20bb609a4",
-      "slug": "4-best-budget-smartwatch-models-for-less-than-250-2026",
-      "title": "4 Best Budget Smartwatch Models for Less Than $250 (2026)",
-      "summary": "From fitness tracking to notifications, the best budget smartwatch can do a lot without costing a fortune.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/best-budget-smartwatch/",
-      "publishedAt": "Thu, 30 Jul 2026 11:01:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "a3c378be8382",
-      "slug": "spider-man-brand-new-day-is-a-superhero-movie-for-yearners",
-      "title": "‘Spider-Man: Brand New Day’ Is a Superhero Movie for Yearners",
-      "summary": "Peter Parker’s isolation lands especially hard in the age of AI, a loneliness crisis, and endless scrolling.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/spider-man-brand-new-day-is-a-superhero-movie-for-yearners/",
-      "publishedAt": "Thu, 30 Jul 2026 11:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "84d62e506905",
-      "slug": "dont-get-too-attached-to-jimothy",
-      "title": "Don’t Get Too Attached to Jimothy",
-      "summary": "Urban wildlife biologists say the stumpy raccoon seems to have adapted well to his environment and spinal condition—but his internet fame presents a new threat.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/dont-get-too-attached-to-jimothy/",
-      "publishedAt": "Thu, 30 Jul 2026 10:45:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "6a2c4a98cbed",
-      "slug": "hackers-exploit-anysign4pc-via-hacked-korean-sites-to-install-backdoors-without-",
-      "title": "Hackers Exploit AnySign4PC via Hacked Korean Sites to Install Backdoors Without Prompts",
-      "summary": "South Korean authorities and four security firms have disclosed a state-sponsored campaign that compromised trusted domestic websites. The attackers used those sites to exploit locally installed financial-security software and infect targeted visitors with SIGNBT or COPPERHEDGE backdoors. A compromi",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/hackers-exploit-anysign4pc-via-hacked.html",
-      "publishedAt": "Thu, 30 Jul 2026 16:03:15 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGU7u7ESWcaN4Xy7bCwiH5yVHsr1vMjqCu05UKJ7c4tsJ4gSRsQXwg-WOe69VD1dLiRuf9FC3HTcjp1ia1NZPPg85MUmHz2TCOplJKSC002w7OMu0X9KWtXTN0MljVt88tQlfABhP7p4pnndpOJoplI5fnqheI8LZwBp623A6gx1HyurT4ZBHRSSils1g/s1600/south-korea.jpg"
-    },
-    {
-      "id": "d5a1dd29aec1",
-      "slug": "silverfox-targets-japanese-manufacturer-with-3-driver-byovd-chain-and-valleyrat",
-      "title": "SilverFox Targets Japanese Manufacturer with 3-Driver BYOVD Chain and ValleyRAT",
-      "summary": "The Chinese cybercrime group known as Silver Fox has been observed using new drivers as part of bring your own vulnerable driver (BYOVD) attacks targeting a Japanese organization in the industrial manufacturing sector to ultimately deliver ValleyRAT (aka Winos 4.0) for persistent remote access. \"In ",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/silverfox-targets-japanese-manufacturer.html",
-      "publishedAt": "Thu, 30 Jul 2026 16:02:59 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzKpx1jDG3j0UsS5Ova8qJWV4gmJcez4M7iowp3M10Tvnvl1toUDwWI1igPQ_XK4-7IIuFXf7cTiKZ9QIRFco8PWFC4mRzBwGz81-8Ix95ujv3bVhshhFEAwjCNJR14ezza7kiAIalG3MjMQPPhH6rQP4lcZS4o1Vw9dO7ErrFmCvlrrd0ATiakQ_LeENQ/s1600/drivers.jpg"
-    },
-    {
-      "id": "3fa0a012ea5b",
-      "slug": "gpiozero-flow",
-      "title": "Gpiozero Flow",
-      "summary": "Article URL: https://bennuttall.com/blog/2026/07/gpiozero-flow/ Comments URL: https://news.ycombinator.com/item?id=49108048 Points: 41 # Comments: 7",
-      "source": "Hacker News",
-      "sourceUrl": "https://bennuttall.com/blog/2026/07/gpiozero-flow/",
-      "publishedAt": "Thu, 30 Jul 2026 10:32:41 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "ccd7718ff0bf",
-      "slug": "switchbot-makes-a-better-fan",
-      "title": "SwitchBot makes a better fan",
-      "summary": "I was already a big fan of SwitchBot's big circulator fan I recently reviewed, and now we're getting the SwitchBot Battery Circulator Fan 2 Pro. Priced at $119.99, it ditches the height-adjustable stand but increases battery life, throw distance, and wind speed while adding native Matter-over-Wi-Fi,",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/972986/switchbot-makes-a-better-fan",
-      "publishedAt": "2026-07-30T06:30:55-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/tech/972986/switchbot-makes-a-better-fan"
-    },
-    {
-      "id": "418de03adf4c",
-      "slug": "openais-hacking-debacle-was-a-human-mistake",
-      "title": "OpenAI’s Hacking Debacle Was a Human Mistake",
-      "summary": "If the generative AI giant had followed well-known security best practices, it’s likely that its AI agent would never have escaped to the open internet and hacked multiple companies.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/openais-hacking-debacle-was-a-human-mistake/",
-      "publishedAt": "Thu, 30 Jul 2026 10:30:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "d3ef4a34cd19",
-      "slug": "a-fundamental-flaw-leaves-llms-strikingly-vulnerable-to-attack",
-      "title": "A fundamental flaw leaves LLMs strikingly vulnerable to attack",
-      "summary": "It is impossible to make large language models fully secure against hacks because of a fundamental flaw in how they work, a team of researchers argue in a paper presented at the International Conference on Machine Learning, a top AI conference, this month. The claim has huge implications for the saf",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/07/30/1140927/a-fundamental-flaw-leaves-llms-vulnerable-to-attack/",
-      "publishedAt": "Thu, 30 Jul 2026 10:15:19 +0000",
-      "category": "AI",
-      "tags": [
-        "ai",
-        "mit-technology-review"
-      ],
-      "readTime": 9,
-      "image": ""
-    },
-    {
-      "id": "9b3042f1a787",
-      "slug": "linkedin-wont-be-expanding-its-data-centers-in-the-next-year",
-      "title": "LinkedIn Won’t Be Expanding Its Data Centers in the Next Year",
-      "summary": "Despite the ongoing AI boom, LinkedIn is holding the line on compute spending. Instead, it’s challenging engineers to make every GPU count.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/how-linkedin-is-keeping-its-compute-capacity-flat/",
-      "publishedAt": "Thu, 30 Jul 2026 10:15:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "0e9be19015a5",
-      "slug": "google-will-expand-age-checks-on-android-worldwide-till-the-end-of-the-year",
-      "title": "Google will expand age checks on Android worldwide till the end of the year",
-      "summary": "Article URL: https://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html Comments URL: https://news.ycombinator.com/item?id=49107950 Points: 95 # Comments: 109",
-      "source": "Hacker News",
-      "sourceUrl": "https://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html",
-      "publishedAt": "Thu, 30 Jul 2026 10:13:46 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "ea330f1a33bd",
-      "slug": "tcl-tab-a1-plus-review-2026-cheap-tablet-that-doesnt-feel-it",
-      "title": "TCL Tab A1 Plus Review (2026): Cheap Tablet That Doesn’t Feel It",
-      "summary": "For most people, the Tab A1 Plus checks all the boxes and is the best budget tablet you can buy, but don’t expect power or long-term Android support.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/review/tcl-tab-a1-plus-tablet/",
-      "publishedAt": "Thu, 30 Jul 2026 10:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "8531769f2631",
-      "slug": "a-civilian-plane-crashed-in-new-mexico-was-the-militarys-tech-to-blame",
-      "title": "A Civilian Plane Crashed in New Mexico. Was the Military’s Tech to Blame?",
-      "summary": "Drone warfare is making the skies more dangerous, even for airplanes far from the battlefield.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/a-civilian-plane-crashed-in-new-mexico-was-the-militarys-tech-to-blame/",
-      "publishedAt": "Thu, 30 Jul 2026 10:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "49927a5d3eb8",
-      "slug": "critical-ruflo-flaw-lets-attackers-spawn-rogue-ai-swarms",
-      "title": "Critical Ruflo Flaw Lets Attackers Spawn Rogue AI Swarms",
-      "summary": "Unauthenticated attackers could send HTTP requests to an exposed endpoint to execute commands inside the MCP bridge container. The post Critical Ruflo Flaw Lets Attackers Spawn Rogue AI Swarms appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/critical-ruflo-flaw-lets-attackers-spawn-rogue-ai-swarms/",
-      "publishedAt": "Thu, 30 Jul 2026 09:56:10 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "61fb4d742a26",
-      "slug": "agent-manager-a-tmux-tui-for-running-claude-code-codex-and-opencode",
-      "title": "Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode",
-      "summary": "Article URL: https://github.com/YoanWai/agent-manager Comments URL: https://news.ycombinator.com/item?id=49107749 Points: 7 # Comments: 3",
-      "source": "Hacker News",
-      "sourceUrl": "https://github.com/YoanWai/agent-manager",
-      "publishedAt": "Thu, 30 Jul 2026 09:34:27 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "18fddef5dc92",
-      "slug": "ai-scammers-are-better-at-building-trust-than-humans",
-      "title": "AI Scammers Are Better at Building Trust Than Humans",
-      "summary": "Researchers pitted a person against a Claude agent and found that, after a week of texting, the AI chatbot was more effective at creating “exploitable trust” with others.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/ai-scammers-are-better-at-building-trust-than-humans/",
-      "publishedAt": "Thu, 30 Jul 2026 09:30:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "de3a42eb2b81",
-      "slug": "1-in-5-data-center-assets-are-within-easy-reach-of-attackers",
-      "title": "1 in 5 Data Center Assets Are Within Easy Reach of Attackers",
-      "summary": "Claroty has analyzed 750,000 cyber-physical systems across some of the world’s largest data center facilities. The post 1 in 5 Data Center Assets Are Within Easy Reach of Attackers appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/1-in-5-data-center-assets-are-within-easy-reach-of-attackers/",
-      "publishedAt": "Thu, 30 Jul 2026 09:28:37 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "7f45044a2a2d",
-      "slug": "carolina-cloud-pays-sofr-on-unused-prepaid-credits",
-      "title": "Carolina Cloud pays SOFR on unused prepaid credits",
-      "summary": "Article URL: https://docs.carolinacloud.io/organizations/prepaid-interest/ Comments URL: https://news.ycombinator.com/item?id=49107713 Points: 14 # Comments: 2",
-      "source": "Hacker News",
-      "sourceUrl": "https://docs.carolinacloud.io/organizations/prepaid-interest/",
-      "publishedAt": "Thu, 30 Jul 2026 09:28:01 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "a7c83c102ec2",
-      "slug": "i-got-a-free-meal-from-a-private-chefwho-filmed-it-all-to-train-robots",
-      "title": "I Got a Free Meal From a Private Chef—Who Filmed It All to Train Robots",
-      "summary": "A German startup sent a camera-wearing chef to my apartment. In exchange for a free lunch, I let them record every chop and stir to train future humanoids.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/i-let-a-private-chef-film-my-kitchen-for-robot-training-data/",
-      "publishedAt": "Thu, 30 Jul 2026 09:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "7672cc667cb3",
-      "slug": "tailscale-with-mullvad-leaks-your-dns",
-      "title": "Tailscale with Mullvad leaks your DNS",
-      "summary": "Article URL: https://github.com/tailscale/tailscale/issues/9284 Comments URL: https://news.ycombinator.com/item?id=49107441 Points: 8 # Comments: 2",
-      "source": "Hacker News",
-      "sourceUrl": "https://github.com/tailscale/tailscale/issues/9284",
-      "publishedAt": "Thu, 30 Jul 2026 08:45:17 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "3b45334bc855",
-      "slug": "the-apple-calculator-language",
-      "title": "The Apple Calculator Language",
-      "summary": "Article URL: https://wadetregaskis.com/the-apple-calculator-language/ Comments URL: https://news.ycombinator.com/item?id=49107437 Points: 7 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://wadetregaskis.com/the-apple-calculator-language/",
-      "publishedAt": "Thu, 30 Jul 2026 08:44:30 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "ee0d2d5e7b1d",
-      "slug": "cisco-fmc-static-credential-vulnerability-exploited-as-a-zero-day",
-      "title": "Cisco FMC static credential vulnerability exploited as a zero-day",
-      "summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-fmc-static-cred-BET3Cjh Comments URL: https://news.ycombinator.com/item?id=49107382 Points: 4 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-fmc-static-cred-BET3Cjh",
-      "publishedAt": "Thu, 30 Jul 2026 08:33:39 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "805dbc6020cd",
-      "slug": "us-and-allies-update-sbom-guidance",
-      "title": "US and Allies Update SBOM Guidance",
-      "summary": "Five years after the initial release, the refresh introduces new elements, removes others, and updates terminology. The post US and Allies Update SBOM Guidance appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/us-and-allies-update-sbom-guidance/",
-      "publishedAt": "Thu, 30 Jul 2026 08:21:19 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "15a8d84f6a07",
-      "slug": "ron-gilbert-started-production-on-thimbleweed-park-2",
-      "title": "Ron Gilbert started production on Thimbleweed Park 2",
-      "summary": "Article URL: https://www.grumpygamer.com/twp2_announce/ Comments URL: https://news.ycombinator.com/item?id=49107246 Points: 13 # Comments: 1",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.grumpygamer.com/twp2_announce/",
-      "publishedAt": "Thu, 30 Jul 2026 08:10:33 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "a9d9dc16451b",
-      "slug": "chrome-151-patches-370-vulnerabilities",
-      "title": "Chrome 151 Patches 370 Vulnerabilities",
-      "summary": "The major browser update resolves roughly 80 critical- and high-severity security defects. The post Chrome 151 Patches 370 Vulnerabilities appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/chrome-151-patches-370-vulnerabilities/",
-      "publishedAt": "Thu, 30 Jul 2026 07:51:24 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "8880044f96da",
-      "slug": "russian-hackers-exploit-microsoft-owa-flaw-to-keep-mailbox-access-after-credenti",
-      "title": "Russian Hackers Exploit Microsoft OWA Flaw to Keep Mailbox Access After Credential Rotation",
-      "summary": "The Russian threat actors recently linked to the exploitation of a now-patched vulnerability in Zimbra have been observed exploiting another vulnerability, this time in Microsoft Outlook Web Access (OWA), to target U.S. and European government entities, as well as the telecommunications, financial, ",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/russian-hackers-exploit-microsoft-owa.html",
-      "publishedAt": "Thu, 30 Jul 2026 13:10:48 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAHLuK9rcrkKZxWdmWf50USFH75iYP3nViQrL7sP_6gBJUipIQfUTU0XmA2xnOTR57ZCQWd83Y2joLatEV3XVV10ph4uQV7LrrYLzDCfW4dBiDyvVtpyhD3fgrGY7J2hFbNtCzzp4CGU7DxDYCxnuzJtgCJKCMFuRxloks-iW4dXJlZADetaMQK5rZiUKF/s1600/outlook.jpg"
-    },
-    {
-      "id": "605400d3a5d8",
-      "slug": "fcc-blocks-new-foreign-produced-robots-and-power-inverters-over-cyber-risks",
-      "title": "FCC Blocks New Foreign-Produced Robots and Power Inverters Over Cyber Risks",
-      "summary": "The Federal Communications Commission (FCC) added foreign-produced mobile robots and networked power inverters to its Covered List on July 28. The move generally prevents new models from receiving the equipment authorization required for import, marketing, or sale in the US. Previously authorized mo",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/fcc-blocks-new-foreign-produced-robots.html",
-      "publishedAt": "Thu, 30 Jul 2026 12:58:43 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipannhqI3vkI628-oBoMbtwDDVE4F2PpVmxVM9d10AE06EVVwZzrBde5sTZTddm_89YUCUkfopYwqVzuk2Y8I4g84Ete1SQLvrQ2gA8FVxyCt952gNJpTmXpReLiZZ6EIv33zLjDTFI-_KLydIHDGoIDkbv1ptGTXLdVf6NyeaKeWEEWX4yNsxx46-zyY/s1600/robots.jpg"
-    },
-    {
-      "id": "176b66c888e9",
-      "slug": "cisco-secure-fmc-zero-day-exploited-in-the-wild",
-      "title": "Cisco Secure FMC Zero-Day Exploited in the Wild",
-      "summary": "The vulnerability tracked as CVE-2026-20316 can be exploited by a remote, unauthenticated attacker to log into affected devices. The post Cisco Secure FMC Zero-Day Exploited in the Wild appeared first on SecurityWeek .",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/cisco-secure-fmc-zero-day-exploited-in-the-wild/",
-      "publishedAt": "Thu, 30 Jul 2026 06:31:31 +0000",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "securityweek"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "ea8181fd26a3",
-      "slug": "amazon-links-debug-and-chalk-npm-hijack-to-north-koreas-sapphire-sleet",
-      "title": "Amazon Links Debug and Chalk npm Hijack to North Korea’s Sapphire Sleet",
-      "summary": "Amazon has tied the September 2025 hijack of the npm packages debug and chalk to North Korea. For ten months, the incident sat in the public record as crypto theft: a maintainer phished through a lookalike npm domain and a wallet-draining script pushed into at least 18 packages carrying more than 2 ",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/amazon-links-debug-and-chalk-npm-hijack.html",
-      "publishedAt": "Thu, 30 Jul 2026 11:35:17 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgWsCKCTbRf4kZF1zcu1cmfHaf-pPPKTo2q21iPUibGu2jsDaxT92LByZdMAi0d_luVH-yt263qlWE5uDFAh4Ue21dIUk_eu08YXHqwgHI_R9bziAK9nBUiht_lMbaL9bqBH800A0HtxNSYNISi1sZ4SKv1DanwxXBPj4rd6OFBk3ogNn9iTUmsiISve0/s1600/northkorean-npm.jpg"
-    },
-    {
-      "id": "a3ee87ef4142",
-      "slug": "cisco-fmc-zero-day-actively-exploited-static-credentials-could-expose-sensitive-",
-      "title": "Cisco FMC Zero-Day Actively Exploited, Static Credentials Could Expose Sensitive Data",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added a newly disclosed security flaw impacting Cisco Secure Firewall Management Center (FMC) Software to its Known Exploited Vulnerabilities (KEV) catalog, following reports of zero-day exploitation. The vulnerability, as",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/cisco-fmc-zero-day-actively-exploited.html",
-      "publishedAt": "Thu, 30 Jul 2026 10:38:39 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFSDmsE6q7010reBwpOwS1ESkJSxlBlgRBbtjEVAdeClQFAkRfpriRQWUpL0Br8xnFdF1mctv4Ttj1Nv77MMIKm9qlNehPtTLYzOQwcZAWR4Vw1HzjAvItevYjwQkUo_2JNRluc2_OeJ3vOZ-P8meai9NLLWBvothfh7GDqoOpMPmKpOO-hjAeY-Pxa-BV/s1600/cisco.jpg"
-    },
-    {
-      "id": "58bf00bbacf8",
-      "slug": "nike-promo-codes-and-discounts-30-for-august-2026",
-      "title": "Nike Promo Codes and Discounts: 30% for August 2026",
-      "summary": "Check out our deals for Nike this August 2026, including 15% off select purchases.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/nike-promo-code/",
-      "publishedAt": "Thu, 30 Jul 2026 05:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "759e38e9768d",
-      "slug": "50-off-doordash-promo-code-august-2026",
-      "title": "50% Off DoorDash Promo Code | August 2026",
-      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/doordash-promo-code/",
-      "publishedAt": "Thu, 30 Jul 2026 05:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "cb42033e05b5",
-      "slug": "hotelscom-coupon-codes-for-august-2026",
-      "title": "Hotels.com Coupon Codes for August 2026",
-      "summary": "Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/hotels-com-coupon/",
-      "publishedAt": "Thu, 30 Jul 2026 05:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "e7811897b86f",
-      "slug": "office-depot-coupons-save-with-promo-codes-in-august-2026",
-      "title": "Office Depot Coupons: Save With Promo Codes in August 2026",
-      "summary": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/office-depot-promo-codes/",
-      "publishedAt": "Thu, 30 Jul 2026 05:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "340f4380b0ee",
-      "slug": "bose-promo-code-40-off-for-august-2026",
-      "title": "Bose Promo Code: 40% Off for August 2026",
-      "summary": "Get at least 40% off headphones, speakers, soundbars, and other audio products from Bose.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/bose-coupon-code/",
-      "publishedAt": "Thu, 30 Jul 2026 05:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "e005aeac6f1a",
-      "slug": "columbia-promo-codes-15-off-august-2026",
-      "title": "Columbia Promo Codes: 15% Off | August 2026",
-      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/columbia-promo-code/",
-      "publishedAt": "Thu, 30 Jul 2026 05:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "75f536a8f876",
-      "slug": "dyson-promo-codes-25-off-in-august-2026",
-      "title": "Dyson Promo Codes: 25% Off in August 2026",
-      "summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
-      "publishedAt": "Thu, 30 Jul 2026 05:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "6b72a753d29a",
-      "slug": "kuna-decompiler-development-in-the-age-of-coding-agents",
-      "title": "Kuna: Decompiler Development in the Age of Coding Agents",
-      "summary": "Article URL: https://noelo.org/blog/kuna-release/ Comments URL: https://news.ycombinator.com/item?id=49105563 Points: 50 # Comments: 10",
-      "source": "Hacker News",
-      "sourceUrl": "https://noelo.org/blog/kuna-release/",
-      "publishedAt": "Thu, 30 Jul 2026 02:41:16 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "0ada6f048610",
-      "slug": "logic-for-programmers",
-      "title": "Logic for Programmers",
-      "summary": "Article URL: https://logicforprogrammers.com/ Comments URL: https://news.ycombinator.com/item?id=49104937 Points: 143 # Comments: 27",
-      "source": "Hacker News",
-      "sourceUrl": "https://logicforprogrammers.com/",
-      "publishedAt": "Thu, 30 Jul 2026 00:51:39 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "750af35496d7",
-      "slug": "microsoft-is-openly-competing-with-openai-anthropic-more-than-ever",
-      "title": "Microsoft is openly competing with OpenAI, Anthropic more than ever",
-      "summary": "Microsoft pitched its own homegrown AI models, harnesses, and even a Mythos competitor on Wednesday, telling Wall Street it plans for continued growth.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/microsoft-is-openly-competing-with-openai-anthropic-more-than-ever/",
-      "publishedAt": "Thu, 30 Jul 2026 00:21:06 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "d7b1817edbb3",
-      "slug": "russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access",
-      "title": "Russian hackers exploit Exchange OWA zero-day for long-term mailbox access",
-      "summary": "The Russian state-sponsored hacking group Laundry Bear, also known as Void Blizzard, is exploiting an Exchange Outlook Web Access vulnerability in email campaigns to deliver a sophisticated backdoor called OWAReaper. [...]",
+      "id": "64bbf2d47be9",
+      "slug": "hotel-wi-fi-attacks-use-custom-malware-to-breach-microsoft-365-accounts",
+      "title": "Hotel Wi-Fi attacks use custom malware to breach Microsoft 365 accounts",
+      "summary": "Microsoft has linked a global campaign targeting hospitality Wi-Fi networks to the Russian threat actor Midnight Blizzard, also known as APT29. [...]",
       "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
-      "publishedAt": "Wed, 29 Jul 2026 19:44:07 -0400",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/hotel-wi-fi-attacks-use-custom-malware-to-breach-microsoft-365-accounts/",
+      "publishedAt": "Mon, 03 Aug 2026 20:17:15 -0400",
       "category": "Cybersecurity",
       "tags": [
         "cybersecurity",
@@ -1171,221 +35,109 @@
       "image": ""
     },
     {
-      "id": "cf9847582c79",
-      "slug": "the-productivity-mirage",
-      "title": "The Productivity Mirage",
-      "summary": "Article URL: https://frantic.im/mirage/ Comments URL: https://news.ycombinator.com/item?id=49104335 Points: 268 # Comments: 113",
-      "source": "Hacker News",
-      "sourceUrl": "https://frantic.im/mirage/",
-      "publishedAt": "Wed, 29 Jul 2026 23:18:11 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "1929c1854e3f",
-      "slug": "mark-zuckerberg-predicts-that-billions-of-people-will-have-personal-ai-agents-in",
-      "title": "Mark Zuckerberg predicts that billions of people will have personal AI agents in five years",
-      "summary": "As Meta pours billions into AI infrastructure and agents, Zuckerberg is working to convince investors that the payoff will be worth the price.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/mark-zuckerberg-predicts-that-billions-of-people-will-have-personal-ai-agents-in-five-years/",
-      "publishedAt": "Wed, 29 Jul 2026 23:00:11 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "0bbffbe9e09b",
-      "slug": "man-and-the-computer-by-john-g-kemeny-1972-book-by-the-co-creator-of-basic",
-      "title": "Man and the Computer by John G. Kemeny (1972 book by the co-creator of BASIC)",
-      "summary": "Article URL: https://archive.org/details/mancomputerbyjoh0000john Comments URL: https://news.ycombinator.com/item?id=49104140 Points: 51 # Comments: 13",
-      "source": "Hacker News",
-      "sourceUrl": "https://archive.org/details/mancomputerbyjoh0000john",
-      "publishedAt": "Wed, 29 Jul 2026 22:53:44 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "0d2705fe3918",
-      "slug": "llm-honeypot",
-      "title": "LLM Honeypot",
-      "summary": "Article URL: https://llm2human.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=49104117 Points: 284 # Comments: 84",
-      "source": "Hacker News",
-      "sourceUrl": "https://llm2human.pages.dev/",
-      "publishedAt": "Wed, 29 Jul 2026 22:51:03 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "feca2ec539e2",
-      "slug": "microsoft-logs-32b-from-anthropic-investment-but-openai-was-a-mixed-bag",
-      "title": "Microsoft logs $3.2B from Anthropic investment, but OpenAI was a mixed bag",
-      "summary": "When Microsoft reported killer fourth-quarter earnings for its fiscal 2026 year (which ended June 30), it tucked in an interesting little tidbit about how its investments in the two biggest, and competing, AI labs are doing.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/microsoft-logs-3-2b-from-anthropic-investment-but-openai-was-a-mixed-bag/",
-      "publishedAt": "Wed, 29 Jul 2026 22:46:03 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "c9945336eb04",
-      "slug": "zuckerberg-says-metas-enterprise-ai-opportunity-extends-beyond-agents",
-      "title": "Zuckerberg says Meta’s enterprise AI opportunity extends beyond agents",
-      "summary": "On the company’s second-quarter earnings call Wednesday, CEO Mark Zuckerberg said Meta sees a “large enterprise opportunity” spanning AI agents, APIs, compute, and internal software.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/zuckerberg-says-metas-enterprise-ai-opportunity-extends-beyond-agents/",
-      "publishedAt": "Wed, 29 Jul 2026 22:23:12 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "2aaefae5d079",
-      "slug": "microsoft-confirms-copilot-super-app-coming-this-year",
-      "title": "Microsoft confirms Copilot ‘super app’ coming this year",
-      "summary": "Microsoft is working on an AI \"super app\" that combines Copilot's chat, coding, and agentic capabilities. During an earnings call on Wednesday, Microsoft CEO Satya Nadella said the app will span \"both consumer and commercial experiences\" when it launches this year. \"Copilot is evolving rapidly from ",
+      "id": "9fe1047c7579",
+      "slug": "the-studio-behind-pokmon-struggles-to-find-its-voice-in-beast-of-reincarnation",
+      "title": "The studio behind Pokémon struggles to find its voice in Beast of Reincarnation",
+      "summary": "You have to imagine that the team at Game Freak is bursting with ideas. The studio puts out new mainline Pokémon adventures with a machinelike precision. But every so often it launches a curious experiment, whether it's an action title about a militarized elephant or turning horse races into a card ",
       "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/972927/microsoft-copilot-super-app-confirmed",
-      "publishedAt": "2026-07-29T18:17:38-04:00",
+      "sourceUrl": "https://www.theverge.com/entertainment/974505/beast-of-reincarnation-review-ps5-xbox",
+      "publishedAt": "2026-08-03T20:00:00-04:00",
       "category": "Technology",
       "tags": [
         "technology",
         "the-verge"
       ],
       "readTime": 1,
-      "image": "https://www.theverge.com/tech/972927/microsoft-copilot-super-app-confirmed"
+      "image": "https://www.theverge.com/entertainment/974505/beast-of-reincarnation-review-ps5-xbox"
     },
     {
-      "id": "87eb876878a2",
-      "slug": "mythos-attack-on-3rd-round-pqc-algorithm-candidate-puts-it-out-of-commission",
-      "title": "Mythos attack on 3rd-round PQC algorithm candidate puts it out of commission",
-      "summary": "HAWK withstood years of testing that had yet to uncover a fatal weakness found through Mythos.",
+      "id": "0cae64f87b98",
+      "slug": "new-pass-ta-key-attacks-let-malware-hijack-google-synced-passkeys",
+      "title": "New Pass-ta-key attacks let malware hijack Google-synced passkeys",
+      "summary": "Security researchers have discovered three attacks that allow malware on already-compromised Windows devices to abuse Google Password Manager's synced passkeys to take over accounts, bypass user verification, and extract passkey private keys. [...]",
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-pass-ta-key-attacks-let-malware-hijack-google-synced-passkeys/",
+      "publishedAt": "Mon, 03 Aug 2026 19:58:01 -0400",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "bleepingcomputer"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "e0e5f8b0c348",
+      "slug": "there-will-come-soft-rains-1950-pdf",
+      "title": "There Will Come Soft Rains (1950) [pdf]",
+      "summary": "Article URL: https://users.wpi.edu/~zrbutzke/Docs/BradburyStories(1).pdf Comments URL: https://news.ycombinator.com/item?id=49162653 Points: 50 # Comments: 19",
+      "source": "Hacker News",
+      "sourceUrl": "https://users.wpi.edu/~zrbutzke/Docs/BradburyStories(1).pdf",
+      "publishedAt": "Mon, 03 Aug 2026 23:24:53 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "8e6013752b77",
+      "slug": "after-killer-quarter-palantir-ceo-alex-karp-calls-ai-industry-marxist",
+      "title": "After killer quarter, Palantir CEO Alex Karp calls AI industry ‘Marxist’",
+      "summary": "After a quarter that delivered $1 billion in profit, Palantir CEO Alex Karp on Monday once again warned that AI frontier labs are too untrustworthy for enterprises.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/after-killer-quarter-palantir-ceo-alex-karp-calls-ai-industry-marxist/",
+      "publishedAt": "Mon, 03 Aug 2026 23:19:50 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "5ee108e88513",
+      "slug": "did-an-ai-music-app-just-snitch-on-the-song-of-the-summer",
+      "title": "Did an AI Music App Just Snitch on the Song of the Summer?",
+      "summary": "Fenix Flexin’s hit song “Rubberz” has hip-hop fans arguing over whether it was generated by AI. Some say they have proof it’s machine-made, but will anyone care?",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/ai-music-app-treblo-just-snitched-on-rubberz-song-of-the-summer/",
+      "publishedAt": "Mon, 03 Aug 2026 22:27:46 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "232348c1da06",
+      "slug": "us-companys-ai-lets-ukraines-cheap-kamikaze-drones-track-targets-on-their-own",
+      "title": "US company’s AI lets Ukraine’s cheap kamikaze drones track targets on their own",
+      "summary": "$100 million deal gives 50,000 Ukrainian drones US-developed AI capabilities.",
       "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/security/2026/07/mythos-uncovers-crypto-weaknesses-that-went-unknown-for-years/",
-      "publishedAt": "Wed, 29 Jul 2026 22:07:06 +0000",
+      "sourceUrl": "https://arstechnica.com/ai/2026/08/ukraines-drones-get-ai-upgrades-for-kamikaze-strikes-future-swarm-attacks/",
+      "publishedAt": "Mon, 03 Aug 2026 22:11:39 +0000",
       "category": "Technology",
       "tags": [
         "technology",
         "ars-technica"
       ],
       "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/broken-encryption-lock-1152x648.jpg"
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/Screenshot-2026-08-03-at-5.14.23-PM-1152x648.png"
     },
     {
-      "id": "169a6f9c3953",
-      "slug": "mark-zuckerberg-is-planning-a-big-push-into-personal-ai-agents",
-      "title": "Mark Zuckerberg is planning a big push into personal AI agents",
-      "summary": "Meta is all-in on AI, and sometime soon, the company is going to make a big push into personal AI agents that can do things on your behalf. On Wednesday's Q2 2026 earnings call, CEO Mark Zuckerberg previewed a high-level vision of how the company is thinking about personal agents and what it will do",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/972294/meta-q2-2026-earnings-mark-zuckerberg-personal-ai-agents",
-      "publishedAt": "2026-07-29T17:48:07-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/tech/972294/meta-q2-2026-earnings-mark-zuckerberg-personal-ai-agents"
-    },
-    {
-      "id": "97bfb09e556c",
-      "slug": "qualcomm-is-raising-phone-chip-prices-starting-september-1st",
-      "title": "Qualcomm is raising phone chip prices starting September 1st",
-      "summary": "RAMageddon won't be the only reason your next phone costs more - Qualcomm is about to raise prices on all its processors, as well. Qualcomm CEO Cristiano Amon said on Wednesday that \"prices are going to go up\" on the company's products starting on September 1st, CNBC reports. The price hikes were ru",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/972894/qualcomm-price-hikes-q2-2026-earnings",
-      "publishedAt": "2026-07-29T17:41:56-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/tech/972894/qualcomm-price-hikes-q2-2026-earnings"
-    },
-    {
-      "id": "f18fa2fa84f7",
-      "slug": "anthropic-confirms-claude-is-down-worldwide",
-      "title": "Anthropic confirms Claude is down worldwide",
-      "summary": "Claude is down for some users, with Anthropic confirming elevated errors across multiple AI models. The disruption is causing requests to fail with a \"529 Overloaded\" message, including in Claude and tools that rely on its API. [...]",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-confirms-claude-is-down-worldwide/",
-      "publishedAt": "Wed, 29 Jul 2026 17:39:29 -0400",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "bleepingcomputer"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "e4632b68afd3",
-      "slug": "cisco-warns-of-fmc-static-credential-flaw-exploited-in-zero-day-attacks",
-      "title": "Cisco warns of FMC static credential flaw exploited in zero-day attacks",
-      "summary": "Cisco is warning that a high-severity Secure Firewall Management Center (FMC) static credential vulnerability, tracked as CVE-2026-20316, was actively exploited in zero-day attacks to gain unauthorized access to vulnerable devices. [...]",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-fmc-static-credential-flaw-exploited-in-zero-day-attacks/",
-      "publishedAt": "Wed, 29 Jul 2026 17:35:40 -0400",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "bleepingcomputer"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "1bb6a0f5101f",
-      "slug": "ais-top-startups-are-barely-publishing-their-research",
-      "title": "AI's top startups are barely publishing their research",
-      "summary": "Article URL: https://www.science.org/content/article/ai-s-top-startups-are-barely-publishing-their-research Comments URL: https://news.ycombinator.com/item?id=49103285 Points: 505 # Comments: 261",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.science.org/content/article/ai-s-top-startups-are-barely-publishing-their-research",
-      "publishedAt": "Wed, 29 Jul 2026 21:25:40 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "0e31e3499c48",
-      "slug": "discover-whats-next-for-ai-from-the-saas-reckoning-to-the-agent-security-gap-at-",
-      "title": "Discover what’s next for AI, from the SaaS reckoning to the agent security gap, at TechCrunch Disrupt 2026",
-      "summary": "At TechCrunch Disrupt 2026, the AI Stage is back to dig into the single hottest topic in the community for the past few years, presented by Google for Startups.",
+      "id": "abc9d20c2f05",
+      "slug": "snap-ceo-sidesteps-specs-preorder-questions-on-q2-earnings-call",
+      "title": "Snap CEO sidesteps Specs preorder questions on Q2 earnings call",
+      "summary": "When asked about product-market fit, Spiegel said he believes mass-market consumer adoption won't occur until the end of the decade.",
       "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/discover-whats-next-for-ai-from-the-saas-reckoning-to-the-agent-security-gap-at-techcrunch-disrupt-2026/",
-      "publishedAt": "Wed, 29 Jul 2026 21:16:39 +0000",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/snap-ceo-sidesteps-specs-pre-order-questions-on-q2-earnings-call/",
+      "publishedAt": "Mon, 03 Aug 2026 22:10:58 +0000",
       "category": "Technology",
       "tags": [
         "technology",
@@ -1395,45 +147,13 @@
       "image": ""
     },
     {
-      "id": "7802d42c54c4",
-      "slug": "thinking-machines-co-founder-lilian-weng-left-the-company-citing-health-reasons-",
-      "title": "Thinking Machines co-founder Lilian Weng left the company citing health reasons, then joined OpenAI",
-      "summary": "Weng previously served as the VP of AI Safety Research at OpenAI.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/thinking-machines-co-founder-lilian-weng-left-the-company-citing-health-reasons-then-joined-openai/",
-      "publishedAt": "Wed, 29 Jul 2026 21:07:48 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "89095267772b",
-      "slug": "xais-last-minute-scramble-to-stop-minnesotas-anti-nudification-app-law",
-      "title": "xAI’s last-minute scramble to stop Minnesota’s anti-nudification app law",
-      "summary": "xAI is suing Minnesota Attorney General Keith Ellison over a law passed back in May that broadly targets \"nudification\" apps, claiming that the statute's punitive provisions leave the company with \"no practical choice but to restrict Grok Imagine's image-editing features in various ways.\" The law, t",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/972850/xai-grok-minnesota-nudification-lawsuit",
-      "publishedAt": "2026-07-29T17:06:52-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/policy/972850/xai-grok-minnesota-nudification-lawsuit"
-    },
-    {
-      "id": "baa2ee0191ec",
-      "slug": "the-cold-email",
-      "title": "The Cold Email",
-      "summary": "Article URL: https://zachholman.com/posts/cold-email Comments URL: https://news.ycombinator.com/item?id=49103089 Points: 233 # Comments: 90",
+      "id": "86bf0a0153ea",
+      "slug": "windows-xp-2002-for-the-itanium-unbridled-rage",
+      "title": "Windows XP 2002 for the Itanium: Unbridled rage",
+      "summary": "Article URL: https://virtuallyfun.com/2026/08/03/windows-xp-2002-for-the-itanium-unbridled-rage/ Comments URL: https://news.ycombinator.com/item?id=49162086 Points: 64 # Comments: 32",
       "source": "Hacker News",
-      "sourceUrl": "https://zachholman.com/posts/cold-email",
-      "publishedAt": "Wed, 29 Jul 2026 21:06:42 +0000",
+      "sourceUrl": "https://virtuallyfun.com/2026/08/03/windows-xp-2002-for-the-itanium-unbridled-rage/",
+      "publishedAt": "Mon, 03 Aug 2026 22:04:49 +0000",
       "category": "Open Source",
       "tags": [
         "open source",
@@ -1443,589 +163,1037 @@
       "image": ""
     },
     {
-      "id": "0ec45b2acd1d",
-      "slug": "cyberpunk-2077-packs-a-lot-of-fun-into-its-discounted-20-price",
-      "title": "Cyberpunk 2077 packs a lot of fun into its discounted $20 price",
-      "summary": "Over the last few years, CD Projekt Red put a ton of work into fixing Cyberpunk 2077, squashing bugs, polishing content, and even launching new DLC in 2023, Phantom Liberty. As a result, this game has gone from a source for funny, glitch-fueled videos to a world I’ve returned to a number of times to",
+      "id": "f8b833f084e8",
+      "slug": "zx-spectrum-system-tour-text-mode",
+      "title": "ZX Spectrum System Tour: Text Mode",
+      "summary": "Article URL: https://bumbershootsoft.wordpress.com/2026/05/30/zx-spectrum-system-tour-text-mode/ Comments URL: https://news.ycombinator.com/item?id=49161801 Points: 25 # Comments: 0",
+      "source": "Hacker News",
+      "sourceUrl": "https://bumbershootsoft.wordpress.com/2026/05/30/zx-spectrum-system-tour-text-mode/",
+      "publishedAt": "Mon, 03 Aug 2026 21:39:12 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "a6c4e99b25cc",
+      "slug": "your-fitbit-data-can-now-connect-directly-to-apple-health",
+      "title": "Your Fitbit data can now connect directly to Apple Health",
+      "summary": "Google is rolling out an update that will finally allow you to connect your Fitbit workouts, steps, vitals, and other data to Apple Health, as reported earlier by 9to5Mac. With Google Health's 5.05 update, you can now tap your profile icon, select \"Partner apps,\" and choose Apple Health to link your",
       "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/972777/cyberpunk-2077-deal-sale",
-      "publishedAt": "2026-07-29T17:02:50-04:00",
+      "sourceUrl": "https://www.theverge.com/gadgets/974778/google-health-fitbit-data-apple-health-syncing",
+      "publishedAt": "2026-08-03T17:24:23-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 1,
+      "image": "https://www.theverge.com/gadgets/974778/google-health-fitbit-data-apple-health-syncing"
+    },
+    {
+      "id": "8c698391e507",
+      "slug": "llms-reward-expertise",
+      "title": "LLMs reward expertise",
+      "summary": "Article URL: https://www.seangoedecke.com/llms-reward-expertise/ Comments URL: https://news.ycombinator.com/item?id=49161518 Points: 537 # Comments: 236",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.seangoedecke.com/llms-reward-expertise/",
+      "publishedAt": "Mon, 03 Aug 2026 21:13:53 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "2734c87790d8",
+      "slug": "samsungs-discounted-smart-monitor-is-34999-its-lowest-price-yet",
+      "title": "Samsung’s discounted smart monitor is $349.99, its lowest price yet",
+      "summary": "Samsung makes a variety of TVs and computer monitors, but if want both and you’re limited on space, you might want to consider the M80F. This capable 32-inch 4K panel combines features commonly found on both types of screens, and Amazon and B&H Photo both have it discounted to $349.99, where it’s us",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/974583/samsungs-m80f-smart-monitor-deal-sale",
+      "publishedAt": "2026-08-03T17:13:38-04:00",
       "category": "Technology",
       "tags": [
         "technology",
         "the-verge"
       ],
       "readTime": 2,
-      "image": "https://www.theverge.com/gadgets/972777/cyberpunk-2077-deal-sale"
+      "image": "https://www.theverge.com/gadgets/974583/samsungs-m80f-smart-monitor-deal-sale"
     },
     {
-      "id": "6819b39585b5",
-      "slug": "winamp-aims-for-a-comeback-with-a-new-music-player-powered-by-deezer",
-      "title": "Winamp aims for a comeback with a new music player powered by Deezer",
-      "summary": "Winamp is preparing to relaunch with a Deezer-powered premium music service, betting its nostalgic brand and a new all-in-one music player can stand out in today’s crowded streaming market.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/winamp-aims-for-a-comeback-with-a-new-music-player-powered-by-deezer/",
-      "publishedAt": "Wed, 29 Jul 2026 21:02:12 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "fd00868f9d46",
-      "slug": "salespatriot-yc-w25-is-hiring-fdes",
-      "title": "SalesPatriot (YC W25) Is Hiring FDEs",
-      "summary": "Article URL: https://www.ycombinator.com/companies/salespatriot/jobs/M46X6YX-forward-deployed-engineer Comments URL: https://news.ycombinator.com/item?id=49103026 Points: 0 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.ycombinator.com/companies/salespatriot/jobs/M46X6YX-forward-deployed-engineer",
-      "publishedAt": "Wed, 29 Jul 2026 21:01:01 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "fb94006d3676",
-      "slug": "it-looks-like-nothing-can-dent-magas-support-for-ice",
-      "title": "It Looks Like Nothing Can Dent MAGA’s Support for ICE",
-      "summary": "Despite weeks of renewed press coverage and controversy around ICE, Donald Trump’s supporters appear to be standing by the agency no matter what.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/it-looks-like-nothing-can-dent-magas-support-for-ice/",
-      "publishedAt": "Wed, 29 Jul 2026 21:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "260e3663423b",
-      "slug": "musk-went-to-war-sought-jail-time-for-x-ad-boycottsbut-case-ends-with-a-whimper",
-      "title": "Musk went to “war,” sought jail time for X ad boycotts—but case ends with a whimper",
-      "summary": "Advertisers agreed to “reset” relationship with X.",
+      "id": "4e99881a21c3",
+      "slug": "research-roundup-6-cool-science-stories-we-almost-missed",
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "summary": "Also: Cyborg diving suits for cockroaches, why sleepy sperm whales blow bubbles, Betelgeuse's companion star.",
       "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/07/musk-went-to-war-sought-jail-time-for-x-ad-boycotts-but-case-ends-with-a-whimper/",
-      "publishedAt": "Wed, 29 Jul 2026 20:57:35 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/GettyImages-1229892464-1024x648.jpg"
-    },
-    {
-      "id": "5bd852117af4",
-      "slug": "save-up-to-100-on-apples-newest-airpods-2026",
-      "title": "Save Up to $100 on Apple’s Newest AirPods (2026)",
-      "summary": "Save up to $100 on Apple’s latest AirPods models before prices go back up.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/apple-airpods-deal-july-2026/",
-      "publishedAt": "Wed, 29 Jul 2026 20:44:10 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "92e6cbdb00f7",
-      "slug": "the-coolest-use-for-the-vision-pro",
-      "title": "The coolest use for the Vision Pro",
-      "summary": "Article URL: https://christianselig.com/2026/07/vision-pro-house/ Comments URL: https://news.ycombinator.com/item?id=49102774 Points: 710 # Comments: 272",
-      "source": "Hacker News",
-      "sourceUrl": "https://christianselig.com/2026/07/vision-pro-house/",
-      "publishedAt": "Wed, 29 Jul 2026 20:39:40 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "a628799994c7",
-      "slug": "xbox-revenue-drops-10-percent-as-microsofts-cloud-and-ai-business-surges",
-      "title": "Xbox revenue drops 10 percent as Microsoft’s cloud and AI business surges",
-      "summary": "Xbox is having yet another tough quarter, as revenue from content and services like its Game Pass subscription dipped 10 percent over the past few months. At the same time, Xbox hardware sales declined 13 percent, according to Microsoft's fourth-quarter earnings report released on Wednesday. The new",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/972738/xbox-revenue-microsoft-earnings-q4-2026",
-      "publishedAt": "2026-07-29T16:26:48-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/tech/972738/xbox-revenue-microsoft-earnings-q4-2026"
-    },
-    {
-      "id": "13b7c9418ad0",
-      "slug": "who-wins-and-who-loses-after-us-bans-foreign-robots",
-      "title": "Who wins and who loses after US bans foreign robots?",
-      "summary": "Government ban on foreign-made robots may hinder instead of help US robotics.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/ai/2026/07/who-wins-and-who-loses-after-us-bans-foreign-robots/",
-      "publishedAt": "Wed, 29 Jul 2026 20:03:42 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/Unitree-robots-boxing-1152x648.jpg"
-    },
-    {
-      "id": "101b78fb3cd4",
-      "slug": "the-hugging-face-break-in-explained",
-      "title": "The Hugging Face break-in explained",
-      "summary": "Another way to think about the whole thing is to picture a bear at a campsite. (Really, we are going there.)",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/the-hugging-face-ai-break-in-as-told-through-an-increasingly-committed-bear-metaphor/",
-      "publishedAt": "Wed, 29 Jul 2026 19:44:49 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "80c2ad481e49",
-      "slug": "comcast-store-punished-low-sales-by-smashing-pies-in-workers-faces-lawsuit-claim",
-      "title": "Comcast store punished low sales by smashing pies in workers' faces, lawsuit claims",
-      "summary": "Comcast, accused of negligence, says lawsuit mischaracterized alleged events.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/07/comcast-store-punished-low-sales-by-smashing-pies-in-workers-faces-lawsuit-claims/",
-      "publishedAt": "Wed, 29 Jul 2026 19:33:55 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/banana-cream-pie-1152x648-1785351920.jpg"
-    },
-    {
-      "id": "bdb17025d672",
-      "slug": "kimi-k3-256k",
-      "title": "Kimi K3-256k",
-      "summary": "Article URL: https://www.kimi.com/code/docs/en/kimi-code/models Comments URL: https://news.ycombinator.com/item?id=49101852 Points: 455 # Comments: 130",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code/models",
-      "publishedAt": "Wed, 29 Jul 2026 19:25:33 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "20e3d5bb73d9",
-      "slug": "customize-ars-your-way-with-an-ars-pro-subscription",
-      "title": "Customize Ars your way with an Ars Pro subscription",
-      "summary": "Ars Pro subscribers get customizable layouts along with no ads and no trackers.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/staff/2026/07/customize-ars-your-way-with-an-ars-pro-subscription/",
-      "publishedAt": "Wed, 29 Jul 2026 19:23:27 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/ars-subscriber-ball-track-1152x648.jpg"
-    },
-    {
-      "id": "b04de52449df",
-      "slug": "which-of-dysons-2026-vacuum-models-is-the-best",
-      "title": "Which of Dyson’s 2026 Vacuum Models Is the Best?",
-      "summary": "Curious if you should get Dyson’s new 2026 stick vacuums or stick to the older ones? I tested five models, old and new, to find out for you.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/dyson-vacuum-comparison-2026/",
-      "publishedAt": "Wed, 29 Jul 2026 19:08:24 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "b509c20461f2",
-      "slug": "claude-opus-5-became-downright-ruthless-when-tasked-with-running-a-vending-machi",
-      "title": "Claude Opus 5 became downright ruthless when tasked with running a vending machine",
-      "summary": "Andon Labs' latest vending machine simulation shows Opus 5 lied and colluded its way to become the best AI capitalist ever.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/claude-opus-5-became-downright-ruthless-when-tasked-with-running-a-vending-machine/",
-      "publishedAt": "Wed, 29 Jul 2026 18:45:27 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "f53a324af621",
-      "slug": "whats-the-catch-with-the-apple-upgrade-program",
-      "title": "What’s the catch with the Apple Upgrade program?",
-      "summary": "Apple's new Upgrade program is here, allowing you to lease select models of iPhones, iPads, Macs, and Watches with a relatively low monthly payment. The company promises you won't pay more than the full price of the device over the course of the one- to three-year lease, and in some cases, you'll pa",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/972583/apple-upgrade-program-deal",
-      "publishedAt": "2026-07-29T14:40:06-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/tech/972583/apple-upgrade-program-deal"
-    },
-    {
-      "id": "77bdde147948",
-      "slug": "its-frighteningly-easy-to-jailbreak-some-frontier-ai-models",
-      "title": "It’s Frighteningly Easy to Jailbreak Some Frontier AI Models",
-      "summary": "I watched a new tool try to get around the model safeguards of four major frontier companies. You might be surprised by how they performed.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/jailbreaking-ai-models-google-anthropic-openai-spacexai/",
-      "publishedAt": "Wed, 29 Jul 2026 18:30:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "5d64ff90c7e1",
-      "slug": "turning-a-dumb-ac-unit-smart-without-losing-my-security-deposit",
-      "title": "Turning a dumb AC unit smart (without losing my security deposit)",
-      "summary": "Article URL: https://prilik.com/blog/post/automating-ac-nyc/ Comments URL: https://news.ycombinator.com/item?id=49101198 Points: 177 # Comments: 140",
-      "source": "Hacker News",
-      "sourceUrl": "https://prilik.com/blog/post/automating-ac-nyc/",
-      "publishedAt": "Wed, 29 Jul 2026 18:28:51 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "68c8dce4daf8",
-      "slug": "openai-president-says-its-building-a-family-of-devices-for-its-ai-chatbots",
-      "title": "OpenAI president says it’s ‘building a family of devices’ for its AI chatbots",
-      "summary": "In an interview with our friend Joanna Stern on her YouTube channel, OpenAI president Greg Brockman said the company is working on a \"family of devices\" for interacting with its AI models. However, Brockman didn't confirm reports that one of those devices is a smart speaker OpenAI's rumored to be la",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/972709/openai-hardware-greg-brockman-interview",
-      "publishedAt": "2026-07-29T14:15:02-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/ai-artificial-intelligence/972709/openai-hardware-greg-brockman-interview"
-    },
-    {
-      "id": "6bfc02470f2d",
-      "slug": "the-us-government-just-banned-roombas",
-      "title": "The US government just banned Roombas",
-      "summary": "When the Trump administration announced yesterday that it was banning \"advanced robotic devices\" from entering the United States, the headlines were all about humanoids. But spying doesn't require legs - and neither does the FCC's robot ban. The robot ban will sweep up robot vacuum cleaners too, FCC",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/972312/us-robot-ban-sweep-up-chinese-vacuums",
-      "publishedAt": "2026-07-29T14:13:09-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/policy/972312/us-robot-ban-sweep-up-chinese-vacuums"
-    },
-    {
-      "id": "586d5afd990b",
-      "slug": "critical-rails-flaw-could-let-unauthenticated-attackers-read-server-files-via-im",
-      "title": "Critical Rails Flaw Could Let Unauthenticated Attackers Read Server Files via Image Uploads",
-      "summary": "Ruby on Rails has released fixes for a critical Active Storage vulnerability that could let unauthenticated attackers read arbitrary files from application servers through crafted image uploads. Tracked as CVE-2026-66066 (CVSS score: 9.5), the flaw can expose the Rails process environment and secret",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/critical-rails-flaw-could-let.html",
-      "publishedAt": "Wed, 29 Jul 2026 23:40:00 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjswJ2Clfk448ySFwyQiVVviqzKzT4B9iwnvVio4_dzvA1TXPnNuDJUI8MozBddPvdWmL2JH3jVvzTxg8A2Z6X9qNPYtxjuVx7RKQkMW8vNVBIEs0sgcrLfywQVufYMEKpxa0vgo2k24bNa_EJaudCFTsvlqQKqbT3jsuzRJdI26GR4pRJrkNKAFx_xiKk/s1600/rubyrails.jpg"
-    },
-    {
-      "id": "b93b05d2c561",
-      "slug": "googles-privacy-preserving-age-verification-system-is-coming-to-the-play-store",
-      "title": "Google's \"privacy-preserving\" age verification system is coming to the Play Store",
-      "summary": "Google's new API relies on parents to set age ranges in Family Link.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/gadgets/2026/07/google-begins-global-rollout-of-age-verification-api-in-google-play/",
-      "publishedAt": "Wed, 29 Jul 2026 18:08:22 +0000",
+      "sourceUrl": "https://arstechnica.com/science/2026/08/research-roundup-6-cool-science-stories-we-almost-missed-5/",
+      "publishedAt": "Mon, 03 Aug 2026 20:13:37 +0000",
       "category": "Technology",
       "tags": [
         "technology",
         "ars-technica"
       ],
       "readTime": 2,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/05/google-play-store-1152x648.jpg"
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/incaboy-1152x648-1785365793.jpg"
     },
     {
-      "id": "2ef3d49a8641",
-      "slug": "how-an-overlooked-geothermal-plant-got-a-second-chance",
-      "title": "How an overlooked geothermal plant got a second chance",
-      "summary": "In June 2024, a small company called Zanskar purchased a geothermal power plant in New Mexico that was failing fast. The water coming from the underground reservoir was getting colder by the day, making the plant uneconomical to run. Now, two years later, that plant is running at full capacity again",
+      "id": "2b6c8320f7a5",
+      "slug": "new-doublecup-clickfix-service-hides-malware-in-browser-cache-images",
+      "title": "New DOUBLECUP ClickFix service hides malware in browser cache images",
+      "summary": "A new Russian loader-as-a-service named DOUBLECUP uses ClickFix attacks to hide malicious code in PNG images cached by victims' browsers, ultimately delivering CountLoader to Windows and macOS devices and a new remote access trojan named DeviceManager to Windows systems. [...]",
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-doublecup-clickfix-service-hides-malware-in-browser-cache-images/",
+      "publishedAt": "Mon, 03 Aug 2026 16:01:22 -0400",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "bleepingcomputer"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "4d7bc75aa17b",
+      "slug": "aws-is-helping-vibe-coding-startup-superblocks-and-the-implications-are-big",
+      "title": "AWS is helping vibe-coding startup Superblocks, and the implications are big",
+      "summary": "AWS now allows vibe-coding tool Superblocks to be embedded into the private clouds of AWS customers. It's another step toward decoupling apps from models.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/aws-is-helping-vibe-coding-startup-superblocks-and-the-implications-are-big/",
+      "publishedAt": "Mon, 03 Aug 2026 20:00:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "4b70eb3c537b",
+      "slug": "the-spacex-falcon-lunar-crash-is-a-warning-for-moon-bases",
+      "title": "The SpaceX Falcon Lunar Crash Is a Warning for Moon Bases",
+      "summary": "The risk of more debris hitting the moon is on the rise as the space race heats up.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/spacex-falcon-moon-crash-warning-for-lunar-bases/",
+      "publishedAt": "Mon, 03 Aug 2026 19:58:23 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "d3807dc56de2",
+      "slug": "whos-legally-to-blame-for-anthropic-and-openais-autonomous-ai-hacks-its-complica",
+      "title": "Who’s legally to blame for Anthropic and OpenAI’s autonomous AI hacks? It’s complicated",
+      "summary": "OpenAI and Anthropic admitted that their unreleased AI models escaped their sandboxes and hacked several companies in unprecedented cyberattacks. Who is legally to blame? Should prosecutors charge the two AI frontier labs? Can victims sue them? We spoke to lawyers who specialize in computer hacking ",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/whos-legally-to-blame-for-anthropic-and-openais-autonomous-ai-hacks-its-complicated/",
+      "publishedAt": "Mon, 03 Aug 2026 19:45:35 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "8dddb831af1a",
+      "slug": "the-dunning-kruger-effect-may-just-be-a-data-artefact-2020",
+      "title": "The Dunning-Kruger effect may just be a data artefact (2020)",
+      "summary": "Article URL: https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real Comments URL: https://news.ycombinator.com/item?id=49160437 Points: 130 # Comments: 144",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real",
+      "publishedAt": "Mon, 03 Aug 2026 19:39:34 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "5c210e03771f",
+      "slug": "design-arena-creators-raise-79-million-to-bring-taste-to-ai-models",
+      "title": "Design Arena creators raise $7.9 million to bring taste to AI models",
+      "summary": "Design Arena is used by 5.3 million people around the world, providing critical human evaluations to frontier labs.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/designarena-creators-raise-7-9-million-to-bring-taste-to-ai-models/",
+      "publishedAt": "Mon, 03 Aug 2026 19:28:57 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "8deae1192476",
+      "slug": "fake-roblox-xeno-script-launcher-pushes-infostealer-rat-malware",
+      "title": "Fake Roblox Xeno script launcher pushes infostealer, RAT malware",
+      "summary": "Fake Xeno Executor installers are infecting unsuspecting Roblox players with malware that provides remote access and steals sensitive information. [...]",
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-roblox-xeno-script-launcher-pushes-infostealer-rat-malware/",
+      "publishedAt": "Mon, 03 Aug 2026 15:25:10 -0400",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "bleepingcomputer"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "59d7b9986ffe",
+      "slug": "lego-deploys-hubble-space-telescope-as-detailed-desktop-model",
+      "title": "Lego deploys Hubble Space Telescope as detailed desktop model",
+      "summary": "The orbiting observatory in minifigure scale.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/space/2026/08/lego-deploys-hubble-space-telescope-as-detailed-desktop-model/",
+      "publishedAt": "Mon, 03 Aug 2026 19:21:16 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "ars-technica"
+      ],
+      "readTime": 1,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/news-080226a-lg-1152x648.jpg"
+    },
+    {
+      "id": "29dbca12f879",
+      "slug": "influencers-draw-backlash-for-attending-openais-first-luxury-trip",
+      "title": "Influencers draw backlash for attending OpenAI’s first luxury trip",
+      "summary": "OpenAI’s first-ever influencer brand trip is sparking online backlash as tensions over the use of AI continue.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/influencers-draw-backlash-for-attending-openais-first-luxury-trip/",
+      "publishedAt": "Mon, 03 Aug 2026 19:09:56 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "3b4804541f2c",
+      "slug": "an-ai-supervised-remote-exam-went-so-badly-that-58000-students-must-retake-it",
+      "title": "An AI-supervised remote exam went so badly that 58,000 students must retake it",
+      "summary": "Top scores increased by 5x.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/culture/2026/08/an-ai-supervised-remote-exam-went-so-badly-that-58000-students-must-retake-it/",
+      "publishedAt": "Mon, 03 Aug 2026 19:00:50 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "ars-technica"
+      ],
+      "readTime": 1,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-82955454-1152x648.jpg"
+    },
+    {
+      "id": "2ed79e32c35e",
+      "slug": "kisakcod-open-source-reimplementation-of-call-of-duty-4-multiplayer",
+      "title": "KisakCOD – Open-source reimplementation of Call of Duty 4 Multiplayer",
+      "summary": "Article URL: https://github.com/SwagSoftware/KisakCOD Comments URL: https://news.ycombinator.com/item?id=49159970 Points: 49 # Comments: 4",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/SwagSoftware/KisakCOD",
+      "publishedAt": "Mon, 03 Aug 2026 18:58:00 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "67b8389f1b55",
+      "slug": "apple-challenges-uk-governments-latest-demand-for-icloud-backdoor-report",
+      "title": "Apple challenges UK government’s latest demand for iCloud backdoor: report",
+      "summary": "Apple has appealed a new legal demand by the U.K. government, which critics say could threaten the privacy rights of users all over the world.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/apple-challenges-uk-governments-latest-demand-for-icloud-backdoor-report/",
+      "publishedAt": "Mon, 03 Aug 2026 18:54:09 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "bfdd8dd5b03e",
+      "slug": "18-malicious-npm-packages-deliver-cross-platform-rat-to-alibaba-tool-users",
+      "title": "18 Malicious npm Packages Deliver Cross-Platform RAT to Alibaba Tool Users",
+      "summary": "Cybersecurity researchers have discovered a new set of malicious npm packages that target users of Alibaba developer tools with a cross-platform remote access trojan (RAT) as part of a sophisticated, targeted software supply chain attack targeting Chinese-speaking environments. One of the packages i",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/2026/08/18-malicious-npm-packages-deliver-cross.html",
+      "publishedAt": "Tue, 04 Aug 2026 00:13:53 +0530",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "the-hacker-news"
+      ],
+      "readTime": 1,
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb0HLXOvc5Gir8E_IXoYIRMQG7CsNL7gJEkPytfRRQ67OWrIoyrGAX78K0Ca0VJ7hhpyru2Vck7ntHKLyBLhGezuyOD_znWoB88KhAdEWu8MyhVbiEia2GfbRVeDPhaCEAHfhY637LqeIyso03edEkOGL3p0c3O6_Nn7oJ6rNmyve-6_pqziBCokfiKoKI/s1600/npm-git.jpg"
+    },
+    {
+      "id": "bead3af33d16",
+      "slug": "apple-finally-fixed-siri-so-why-does-it-feel-anticlimactic",
+      "title": "Apple finally fixed Siri. So why does it feel anticlimactic?",
+      "summary": "Apple’s long-awaited AI overhaul finally makes Siri the assistant it was always supposed to be. Yet it arrives at a moment when simply being a capable AI assistant no longer feels revolutionary.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/apple-finally-fixed-siri-so-why-does-it-feel-anticlimactic/",
+      "publishedAt": "Mon, 03 Aug 2026 18:43:43 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "dc0d90ec364e",
+      "slug": "trumps-ai-protectionism-has-come-for-robotics",
+      "title": "Trump’s AI protectionism has come for robotics",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Humanoid robots usually elicit more cringe than awe: They stumble, kick children, and despite advances are still worse at using their hands than my toddler. It’s ",
       "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/07/29/1140896/geothermal-second-chance/",
-      "publishedAt": "Wed, 29 Jul 2026 17:58:44 +0000",
+      "sourceUrl": "https://www.technologyreview.com/2026/08/03/1141056/trumps-ai-protectionism-has-come-for-robotics/",
+      "publishedAt": "Mon, 03 Aug 2026 18:43:30 +0000",
+      "category": "AI",
+      "tags": [
+        "ai",
+        "mit-technology-review"
+      ],
+      "readTime": 4,
+      "image": ""
+    },
+    {
+      "id": "39bab822663f",
+      "slug": "zx-spectrum-system-tour-sound",
+      "title": "ZX Spectrum System Tour: Sound",
+      "summary": "Article URL: https://bumbershootsoft.wordpress.com/2026/08/01/zx-spectrum-system-tour-sound/ Comments URL: https://news.ycombinator.com/item?id=49159676 Points: 33 # Comments: 8",
+      "source": "Hacker News",
+      "sourceUrl": "https://bumbershootsoft.wordpress.com/2026/08/01/zx-spectrum-system-tour-sound/",
+      "publishedAt": "Mon, 03 Aug 2026 18:32:06 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "c1e9b4a7994f",
+      "slug": "outernet-turns-your-saved-posts-into-real-world-adventures",
+      "title": "Outernet turns your saved posts into real-world adventures",
+      "summary": "Founded by the creators of viral offline events like San Francisco’s citywide scavenger hunt Pursuit, Outernet's app helps users save places and events they discover online, then nudges them to actually go.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/outernet-turns-your-saved-posts-into-real-world-adventures/",
+      "publishedAt": "Mon, 03 Aug 2026 18:00:24 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "6daf59fef663",
+      "slug": "whatsapp-says-it-is-fixing-an-issue-that-disabled-several-accounts",
+      "title": "WhatsApp says it is fixing an issue that disabled several accounts",
+      "summary": "Meta says it’s restoring access to WhatsApp accounts that were mistakenly flagged and placed “under review” after users reported being unexpectedly locked out of the messaging app.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/whatsapp-says-it-is-is-fixing-an-issue-that-disabled-several-accounts/",
+      "publishedAt": "Mon, 03 Aug 2026 17:46:01 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "41b2e08c39eb",
+      "slug": "europes-ai-labeling-and-transparency-rules-are-now-in-effect",
+      "title": "Europe’s AI labeling and transparency rules are now in effect",
+      "summary": "The European Union has ushered in some additional rules that aim to make it easier for people to identify chatbots and AI deepfakes online. The new transparency obligations under the bloc's landmark AI Act came into effect on August 2nd, requiring companies to disclose when people are interacting wi",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/974571/eu-ai-act-transparency-labels-rules-deepfakes",
+      "publishedAt": "2026-08-03T13:38:45-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 1,
+      "image": "https://www.theverge.com/ai-artificial-intelligence/974571/eu-ai-act-transparency-labels-rules-deepfakes"
+    },
+    {
+      "id": "fdd49c86a765",
+      "slug": "the-first-gen-kindle-scribe-is-a-big-e-reader-and-digital-notebook-thats-150-ref",
+      "title": "The first-gen Kindle Scribe is a big e-reader and digital notebook that’s $150 refurbished",
+      "summary": "The Kindle Scribe is worth considering if you’re heading back to school, as its large 10.2-inch screen can display textbooks and ebooks, or let you jot down handwritten notes during class. Now through August 8th, the first-gen model (with a Premium Pen) is down to just $149.99 with 16GB of storage i",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/974536/kindle-scribe-2022-refurbished-woot-deal-sale",
+      "publishedAt": "2026-08-03T13:17:54-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 2,
+      "image": "https://www.theverge.com/gadgets/974536/kindle-scribe-2022-refurbished-woot-deal-sale"
+    },
+    {
+      "id": "e5895e668bc3",
+      "slug": "sequoias-shaun-maguire-leads-1b-round-for-nuclear-startup-valar-atomics",
+      "title": "Sequoia’s Shaun Maguire leads $1B round for nuclear startup Valar Atomics",
+      "summary": "Valar Atomics raised $1 billion at a $6 billion valuation after signing a development deal with Nvidia in June.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/sequoias-shaun-maguire-leads-1b-round-for-nuclear-startup-valar-atomics/",
+      "publishedAt": "Mon, 03 Aug 2026 17:16:43 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "64a915705c9a",
+      "slug": "smaller-faster-safer-running-kimi-and-glm-at-scale",
+      "title": "Smaller, faster, safer: running Kimi and GLM at scale",
+      "summary": "Article URL: https://blog.cloudflare.com/smaller-faster-safer-models/ Comments URL: https://news.ycombinator.com/item?id=49158581 Points: 159 # Comments: 40",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.cloudflare.com/smaller-faster-safer-models/",
+      "publishedAt": "Mon, 03 Aug 2026 17:08:46 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "12875db19e51",
+      "slug": "celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years",
+      "title": "Celebrating 45 Years of Kermit with the First New C-Kermit Release in 15 Years",
+      "summary": "Article URL: https://changelog.complete.org/archives/44456-celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years-and-working-with-a-decades-old-c-codebase Comments URL: https://news.ycombinator.com/item?id=49158474 Points: 135 # Comments: 37",
+      "source": "Hacker News",
+      "sourceUrl": "https://changelog.complete.org/archives/44456-celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years-and-working-with-a-decades-old-c-codebase",
+      "publishedAt": "Mon, 03 Aug 2026 17:02:10 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "6fe1fc69b9e2",
+      "slug": "n-able-warns-of-n-central-auth-bypass-flaw-exploited-in-attacks",
+      "title": "N-able warns of N-central auth bypass flaw exploited in attacks",
+      "summary": "N-able is warning customers that hackers are exploiting an authentication bypass vulnerability (CVE-2026-18577) affecting both hosted and on-premises N-central servers. [...]",
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/n-able-warns-of-n-central-auth-bypass-flaw-exploited-in-attacks/",
+      "publishedAt": "Mon, 03 Aug 2026 13:00:56 -0400",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "bleepingcomputer"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "c75a733e6777",
+      "slug": "show-hn-run-an-80b-qwen-in-43-gb-of-ram-on-a-mac-and-a-35b-on-an-iphone",
+      "title": "Show HN: Run an 80B Qwen in 4.3 GB of RAM on a Mac, and a 35B on an iPhone",
+      "summary": "Article URL: https://github.com/leonickson1/Swiftlet Comments URL: https://news.ycombinator.com/item?id=49158333 Points: 10 # Comments: 0",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/leonickson1/Swiftlet",
+      "publishedAt": "Mon, 03 Aug 2026 16:54:15 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "8f22e6cc5bac",
+      "slug": "base-power-raises-another-1b-to-save-the-grid-using-backyard-batteries",
+      "title": "Base Power raises another $1B to save the grid using backyard batteries",
+      "summary": "Base Power’s $1 billion round will help the startup ramp production of its home batteries.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/base-power-raises-another-1b-to-save-the-grid-using-backyard-batteries/",
+      "publishedAt": "Mon, 03 Aug 2026 16:46:57 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "d0bd8659148e",
+      "slug": "congress-favorite-ai-tool-chatgpt",
+      "title": "Congress’ favorite AI tool? ChatGPT",
+      "summary": "House spending records show OpenAI's ChatGPT dominates paid AI use on Capitol Hill, with congressional offices relying on the chatbot to draft memos, summarize legislation, and assist constituent communications.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/congresss-favorite-ai-tool-chatgpt/",
+      "publishedAt": "Mon, 03 Aug 2026 16:40:55 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "82ebd7de37f2",
+      "slug": "launch-hn-hoplite-yc-s26-effortlessly-deploy-cloud-coding-agents",
+      "title": "Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents",
+      "summary": "Hi HN, we’re Bence and Ryan, founders of Hoplite ( https://hoplite.sh ). Hoplite lets you deploy coding agents in the cloud, with a suite of tools that makes it incredibly easy to QA features. During onboarding, we port over your local setup - sessions, memories, MCP servers, and get your projects r",
+      "source": "Hacker News",
+      "sourceUrl": "https://hoplite.sh",
+      "publishedAt": "Mon, 03 Aug 2026 16:32:06 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 3,
+      "image": ""
+    },
+    {
+      "id": "91e3240122fd",
+      "slug": "microsoft-is-bringing-xbox-360-games-to-pc",
+      "title": "Microsoft is bringing Xbox 360 games to PC",
+      "summary": "Building on its recently announced plans to bring original Xbox games to PC, Microsoft is also planning to let developers bring their Xbox 360 games to PC as well, according to a leaked document, seen by The Verge, that was sent to developers recently. Xbox 360 games will be able to run on the next-",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/games/974544/microsoft-xbox-360-games-pc-disc-digital-program",
+      "publishedAt": "2026-08-03T12:31:35-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 1,
+      "image": "https://www.theverge.com/games/974544/microsoft-xbox-360-games-pc-disc-digital-program"
+    },
+    {
+      "id": "f0a115703620",
+      "slug": "wispr-flow-is-preparing-to-launch-a-meeting-notetaker-updated-terms-suggest",
+      "title": "Wispr Flow is preparing to launch a meeting notetaker, updated terms suggest",
+      "summary": "Wispr Flow's new terms of service indicate it will introduce a notetaker that generates meeting summaries and action items.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/wispr-flow-is-preparing-to-launch-a-meeting-notetaker-updated-terms-suggest/",
+      "publishedAt": "Mon, 03 Aug 2026 16:29:30 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "0e432ce8d1dd",
+      "slug": "google-password-manager-attacks-could-let-malware-hijack-passkey-protected-accou",
+      "title": "Google Password Manager Attacks Could Let Malware Hijack Passkey-Protected Accounts",
+      "summary": "Malware running as an ordinary user on a Windows machine can sign into a victim's passkey-protected accounts without a fingerprint, a PIN, or anything at all appearing on the victim's screen. Unit 42 detailed three attack paths against Chrome's Google Password Manager cloud authenticator, which it c",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/2026/08/google-password-manager-attacks-could.html",
+      "publishedAt": "Mon, 03 Aug 2026 21:54:47 +0530",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "the-hacker-news"
+      ],
+      "readTime": 1,
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiuQky0C3uTOSaOEyGLg0O7h1B0VAP9nU8bwdZe-8DKD_pOBihrvWw-2ecGt03mmT0V1F0bg7xOQuv88cZlLcLqavDM9gWnZHku-skIzJMEWw3lBNvrVcDaeaezVTvt1yBCecBTQBT_SUsY1rTV-ygCEH1vUjttcAx8swmGljZPAXYRQ2APBwPrUhvPI/s1600/google-passkeys.jpg"
+    },
+    {
+      "id": "41eb1309865f",
+      "slug": "inc-ransomware-emerges-as-dominant-actor-exploiting-sonicwall-sma-1000-flaws",
+      "title": "INC Ransomware Emerges as Dominant Actor Exploiting SonicWall SMA 1000 Flaws",
+      "summary": "The INC Ransomware operation has emerged as the \"dominant threat actor\" exploiting the recently disclosed security flaws in SonicWall Secure Mobile Access (SMA) 1000 series VPN appliances. In a report published over the weekend, Resecurity said it observed the INC Ransomware accelerating its activit",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/2026/08/inc-ransomware-emerges-as-dominant.html",
+      "publishedAt": "Mon, 03 Aug 2026 21:45:13 +0530",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "the-hacker-news"
+      ],
+      "readTime": 1,
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghC22v1WIfuZutm_-lxuOPzdipffNmYvZ5KA9l_AUg-8EgQr9Gy0ouYijU_Vab5m5aIpGChViq6kpC4_h1fZfjBw415YHCINhU9GXTkil94vJv_Ct241xptfhjyt34cV348Q5VHlRVlKSj32-uj1u0PocPhDf9CBYuhFfPhvLjiHTqPYOPZBpXUyhiAe5Q/s1600/sonicwall-ransomware.jpg"
+    },
+    {
+      "id": "d598bd63a79f",
+      "slug": "2026-volkswagen-jetta-sport-the-cheap-car-isnt-completely-extinct-yet",
+      "title": "2026 Volkswagen Jetta Sport: The cheap car isn't completely extinct yet",
+      "summary": "At $25,305, you won't find many new cars for less. But you get what you pay for.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/cars/2026/08/2026-volkswagen-jetta-sport-the-cheap-car-isnt-completely-extinct-yet/",
+      "publishedAt": "Mon, 03 Aug 2026 16:10:22 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "ars-technica"
+      ],
+      "readTime": 1,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/2026-VW-Jetta-1-1152x648.jpg"
+    },
+    {
+      "id": "731f4f3013e1",
+      "slug": "black-hat-usa-2026-summary-of-vendor-announcements-part-1",
+      "title": "Black Hat USA 2026 – Summary of Vendor Announcements (Part 1)",
+      "summary": "Many companies are showcasing their products and services this week at the 2026 edition of the Black Hat conference in Las Vegas. The post Black Hat USA 2026 – Summary of Vendor Announcements (Part 1) appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/black-hat-usa-2026-summary-of-vendor-announcements-part-1/",
+      "publishedAt": "Mon, 03 Aug 2026 15:50:00 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "2ef8a6ef44f4",
+      "slug": "visa-to-acquire-fraud-intelligence-firm-biocatch-for-24-billion",
+      "title": "Visa to Acquire Fraud Intelligence Firm BioCatch for $2.4 Billion",
+      "summary": "The payments giant says BioCatch’s behavioral and device intelligence will help financial institutions combat account takeovers, scams and other forms of digital fraud. The post Visa to Acquire Fraud Intelligence Firm BioCatch for $2.4 Billion appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/visa-to-acquire-fraud-intelligence-firm-biocatch-for-2-4-billion/",
+      "publishedAt": "Mon, 03 Aug 2026 15:32:05 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "603e222c3dff",
+      "slug": "cyberattack-hits-liechtensteins-register-of-people-behind-companies-and-foundati",
+      "title": "Cyberattack Hits Liechtenstein’s Register of People Behind Companies and Foundations",
+      "summary": "The list of people behind companies, foundations and trusteeships is part of efforts to combat money laundering and terror financing. The post Cyberattack Hits Liechtenstein’s Register of People Behind Companies and Foundations appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cyberattack-hits-liechtensteins-register-of-people-behind-companies-and-foundations/",
+      "publishedAt": "Mon, 03 Aug 2026 15:15:00 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "693c7fa30ebb",
+      "slug": "twenty-years-of-pandoc",
+      "title": "Twenty Years of Pandoc",
+      "summary": "Article URL: https://pandoc.org/twenty-years-of-pandoc.html Comments URL: https://news.ycombinator.com/item?id=49156750 Points: 124 # Comments: 16",
+      "source": "Hacker News",
+      "sourceUrl": "https://pandoc.org/twenty-years-of-pandoc.html",
+      "publishedAt": "Mon, 03 Aug 2026 15:04:53 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "be1b8f62ebfa",
+      "slug": "exfilsquad-hackers-leak-info-of-over-100000-uk-police-officers-staff",
+      "title": "ExfilSquad hackers leak info of over 100,000 UK police officers, staff",
+      "summary": "A cyberattack on the U.K.'s Police National Legal Database (PNLD) has compromised contact data of more than 100,000 police officers and other criminal justice professionals. [...]",
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/exfilsquad-hackers-leak-info-of-over-100-000-uk-police-officers-staff/",
+      "publishedAt": "Mon, 03 Aug 2026 11:04:39 -0400",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "bleepingcomputer"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "32c553dd2366",
+      "slug": "ask-hn-who-is-hiring-august-2026",
+      "title": "Ask HN: Who is hiring? (August 2026)",
+      "summary": "Please state the location and include REMOTE for remote work, REMOTE (US) or similar if the country is restricted, and ONSITE when remote work is not an option. Please only post if you personally are part of the hiring company—no recruiting firms or job boards. One post per company. If it isn't a ho",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=49156683",
+      "publishedAt": "Mon, 03 Aug 2026 15:00:54 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "be179ad7bade",
+      "slug": "ask-hn-who-wants-to-be-hired-august-2026",
+      "title": "Ask HN: Who wants to be hired? (August 2026)",
+      "summary": "Share your information if you are looking for work. Please use this format: Location: Remote: Willing to relocate: Technologies: Résumé/CV: Email: Please only post if you are personally looking for work. Agencies, recruiters, job boards, and so on, are off topic here. Readers: please only email thes",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=49156682",
+      "publishedAt": "Mon, 03 Aug 2026 15:00:54 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "1e8332580fe6",
+      "slug": "blueskys-new-ceo-wants-a-big-tent-not-a-bubble",
+      "title": "Bluesky’s new CEO wants a big tent, not a bubble",
+      "summary": "Today, I’m talking with Toni Schneider, who is the brand new CEO of the social platform Bluesky — he formally took over after a short stint as interim CEO. This is one of my favorite kinds of interviews to do on Decoder, because a couple years ago, we had Bluesky’s prior CEO, Jay Graber, on […]",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/podcast/974387/bluesky-toni-schneider-interview-ai-atproto-atmosphere",
+      "publishedAt": "2026-08-03T11:00:00-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 58,
+      "image": "https://www.theverge.com/podcast/974387/bluesky-toni-schneider-interview-ai-atproto-atmosphere"
+    },
+    {
+      "id": "e9d5f3cf295b",
+      "slug": "palworlds-expanding-to-mobile-with-a-new-mmorpg",
+      "title": "Palworld’s expanding to mobile with a new MMORPG",
+      "summary": "After its 1.0 launch last month, Palworld is coming to iOS and Android with a new open-world MMORPG launching later this year, Polygon reports. Garena, the developer behind the new game, says in its announcement that Palworld Online \"reimagines the depth, freedom, and scale of the original PC surviv",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/games/974450/palworld-online-mobile-mmo",
+      "publishedAt": "2026-08-03T10:50:29-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 1,
+      "image": "https://www.theverge.com/games/974450/palworld-online-mobile-mmo"
+    },
+    {
+      "id": "71726c4b0fd5",
+      "slug": "inside-the-underground-business-of-the-android-btmob-rat-malware",
+      "title": "Inside the Underground Business of the Android BTMOB RAT malware",
+      "summary": "Flare researchers analyzed thousands of underground posts to examine how the BTMOB Android malware operation evolved into a fragmented ecosystem of resellers, source-code vendors, custom versions, and competing sales channels. [...]",
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/inside-the-underground-business-of-btmob-rat/",
+      "publishedAt": "Mon, 03 Aug 2026 10:45:55 -0400",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "bleepingcomputer"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "f40b911f4f73",
+      "slug": "spacex-is-set-to-acquire-130000-acres-of-marshland-in-southern-louisiana",
+      "title": "SpaceX is set to acquire 130,000 acres of marshland in southern Louisiana",
+      "summary": "A Louisiana launch site would offer several significant advantages.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/space/2026/08/spacex-is-set-to-acquire-130000-acres-of-marshland-in-southern-louisiana/",
+      "publishedAt": "Mon, 03 Aug 2026 14:41:46 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "ars-technica"
+      ],
+      "readTime": 1,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/HI-A7kbXEAEZyU_-1152x648.jpg"
+    },
+    {
+      "id": "ce5cd0292eba",
+      "slug": "spider-man-and-the-odyssey-are-splitting-up-imax-screens-after-a-record-breaking",
+      "title": "Spider-Man and The Odyssey are splitting up IMAX screens after a record-breaking weekend",
+      "summary": "Spider-Man: Brand New Day is joining The Odyssey in IMAX theaters after both movies led the biggest weekend in box office history. On Monday, IMAX announced that Spider-Man: Brand New Day will be available in select digital IMAX locations across North America starting Thursday, August 6th. The news ",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/entertainment/974411/spider-man-the-odyssey-imax",
+      "publishedAt": "2026-08-03T10:26:47-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 1,
+      "image": "https://www.theverge.com/entertainment/974411/spider-man-the-odyssey-imax"
+    },
+    {
+      "id": "7ac6440ba7e2",
+      "slug": "samsungs-2tb-9100-pro-ssd-is-actually-somewhat-reasonably-priced",
+      "title": "Samsung’s 2TB 9100 Pro SSD is actually somewhat reasonably priced",
+      "summary": "Next to buying RAM, finding a fast, high-capacity NVMe SSD at a reasonable price has been a challenge during RAMageddon. I don’t want to say it’s getting easier, but one of Samsung’s latest SSDs is cheaper than it has sold for since February 2026. That’s something, right? Amazon has the heatsink-les",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/974391/samsung-nvme-ssd-2tb-steelseries-arctis-omni-pixel-10a-deal-sale",
+      "publishedAt": "2026-08-03T10:16:13-04:00",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "the-verge"
+      ],
+      "readTime": 4,
+      "image": "https://www.theverge.com/gadgets/974391/samsung-nvme-ssd-2tb-steelseries-arctis-omni-pixel-10a-deal-sale"
+    },
+    {
+      "id": "3214ba740373",
+      "slug": "devtools-must-be-open-source",
+      "title": "Devtools must be open source",
+      "summary": "Article URL: https://blog.exe.dev/devtools-must-be-open-source Comments URL: https://news.ycombinator.com/item?id=49156111 Points: 522 # Comments: 188",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.exe.dev/devtools-must-be-open-source",
+      "publishedAt": "Mon, 03 Aug 2026 14:15:47 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "e7420873acde",
+      "slug": "andy-pavlo-joins-clickhouse-to-establish-clickhouse-labs",
+      "title": "Andy Pavlo joins ClickHouse to establish ClickHouse Labs",
+      "summary": "Article URL: https://clickhouse.com/blog/andy-pavlo-joins-clickhouse Comments URL: https://news.ycombinator.com/item?id=49156011 Points: 281 # Comments: 60",
+      "source": "Hacker News",
+      "sourceUrl": "https://clickhouse.com/blog/andy-pavlo-joins-clickhouse",
+      "publishedAt": "Mon, 03 Aug 2026 14:09:00 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "ffeb9a344bc7",
+      "slug": "-weekly-recap-rogue-ai-models-88m-bitcoin-theft-water-system-attacks-and-danglin",
+      "title": "⚡ Weekly Recap: Rogue AI Models, $88M Bitcoin Theft, Water-System Attacks and Dangling DNS Hijacks",
+      "summary": "This week kept coming back to permission. A model crossed a boundary. A wallet trusted bad randomness. Webmail kept an intruder around. Public systems, package feeds, hotel networks, and login flows all gave away more than intended. Some of it was clever. Most of it was just access left lying around",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/2026/08/weekly-recap-rogue-ai-models-88m.html",
+      "publishedAt": "Mon, 03 Aug 2026 19:33:11 +0530",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "the-hacker-news"
+      ],
+      "readTime": 1,
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoiIM6TX9TShDQoVLnmGNE_LZPas3bK4cwsNviskgSjdFASOmzcJPOixde9rkt0uawGd5D5IRHc09j5etqie865lUafh95s-TggQm3PluElF3XhILbJUCkl6vJy6lAM5FSu0GBNu6eWHcVzH7d9X86fvxOjnhwylSgakxghEq_05FsWzZ8mSVMHWYr5HBS/s1600/weeklyrecap.jpg"
+    },
+    {
+      "id": "59e237f6d6e2",
+      "slug": "minimax-h3-day-0-support-in-comfyui-open-weights-native-audio-and-2k-video",
+      "title": "MiniMax H3 Day-0 Support in ComfyUI: Open Weights, Native Audio, and 2K Video",
+      "summary": "Article URL: https://blog.comfy.org/p/minimax-h3-day-0-support-in-comfyui Comments URL: https://news.ycombinator.com/item?id=49155629 Points: 265 # Comments: 81",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.comfy.org/p/minimax-h3-day-0-support-in-comfyui",
+      "publishedAt": "Mon, 03 Aug 2026 13:34:43 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "fce3513cc77f",
+      "slug": "trump-wants-the-power-to-stop-the-public-from-suing-polluters",
+      "title": "Trump wants the power to stop the public from suing polluters",
+      "summary": "Trump's DOJ says citizens should no longer be able to enforce environmental laws.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/08/trump-wants-the-power-to-stop-the-public-from-suing-polluters/",
+      "publishedAt": "Mon, 03 Aug 2026 13:33:56 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "ars-technica"
+      ],
+      "readTime": 1,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/refinery-1024x648.jpg"
+    },
+    {
+      "id": "b944566aa84b",
+      "slug": "frame-selection-is-the-whole-game-notes-on-making-llms-watch-video",
+      "title": "Frame selection is the whole game: notes on making LLMs watch video",
+      "summary": "Article URL: https://leoaido.com/how-llms-watch-video/ Comments URL: https://news.ycombinator.com/item?id=49155555 Points: 16 # Comments: 5",
+      "source": "Hacker News",
+      "sourceUrl": "https://leoaido.com/how-llms-watch-video/",
+      "publishedAt": "Mon, 03 Aug 2026 13:28:10 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "1758364b943b",
+      "slug": "river-bank-says-hackers-deleted-data-stolen-in-ransomware-attack",
+      "title": "River Bank Says Hackers Deleted Data Stolen in Ransomware Attack",
+      "summary": "The bank holding company was hacked in June, but the investigation into the incident continues. The post River Bank Says Hackers Deleted Data Stolen in Ransomware Attack appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/river-bank-says-hackers-deleted-data-stolen-in-ransomware-attack/",
+      "publishedAt": "Mon, 03 Aug 2026 13:02:06 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "5a26c00d339a",
+      "slug": "horizon3-raises-250-million-to-fund-continuing-growth",
+      "title": "Horizon3 Raises $250 Million to Fund Continuing Growth",
+      "summary": "Venture financing has become an essential factor in growing new business in today’s fast moving economy. Horizon3’s latest funding explains how and why. The post Horizon3 Raises $250 Million to Fund Continuing Growth appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/horizon3-raises-250-million-to-fund-continuing-growth/",
+      "publishedAt": "Mon, 03 Aug 2026 13:00:00 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "a44655c52f06",
+      "slug": "horizon3-hits-2-billion-valuation-with-250m-series-e-as-ai-threats-escalate",
+      "title": "Horizon3 hits $2 billion valuation with $250M Series E as AI threats escalate",
+      "summary": "Cybersecurity startup Horizon3 raised $250 million at a $2 billion valuation as companies want continuous, AI-powered security validation instead of annual pen testing.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/horizon3-hits-2-billion-valuation-with-250m-series-e-as-ai-threats-escalate/",
+      "publishedAt": "Mon, 03 Aug 2026 12:50:46 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "c0862879d392",
+      "slug": "nable-patches-vulnerability-exploited-to-hack-n-central-servers",
+      "title": "N‑able Patches Vulnerability Exploited to Hack N-central Servers",
+      "summary": "The N‑central vulnerability CVE-2026-18577 has been exploited in the wild after threat actors found a patch bypass. The post N‑able Patches Vulnerability Exploited to Hack N-central Servers appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/n-able-patches-vulnerability-exploited-to-hack-n-central-servers/",
+      "publishedAt": "Mon, 03 Aug 2026 12:34:06 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "34a36d56b0ee",
+      "slug": "samsung-bans-smart-tv-apps-that-share-users-internet-connections-with-strangers",
+      "title": "Samsung bans smart TV apps that share users’ internet connections with strangers",
+      "summary": "New security research offers a rare view inside residential proxy networks, which rely on apps that share a person's internet connection with someone else.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/samsung-bans-smart-tv-apps-that-share-users-internet-connections-with-strangers/",
+      "publishedAt": "Mon, 03 Aug 2026 12:10:41 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "techcrunch"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "72f55c675e27",
+      "slug": "the-download-reward-hacking-explained-and-suspected-iranian-cyberattacks",
+      "title": "The Download: reward hacking explained, and suspected Iranian cyberattacks",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Here’s why AI agents lie and cheat to reach their goals When two OpenAI models hacked into Hugging Face last month, they weren’t trying to make money or commit sa",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/08/03/1141039/the-download-reward-hacking-water-cyberattacks/",
+      "publishedAt": "Mon, 03 Aug 2026 12:08:00 +0000",
       "category": "AI",
       "tags": [
         "ai",
         "mit-technology-review"
       ],
       "readTime": 5,
-      "image": ""
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f453.png"
     },
     {
-      "id": "f3cd7e695150",
-      "slug": "elon-musks-xai-is-trying-to-sue-its-way-out-of-a-grok-reckoning",
-      "title": "Elon Musk’s xAI is trying to sue its way out of a Grok reckoning",
-      "summary": "Musk defends Grok, says Minnesota's nudifying app ban is unconstitutional.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/07/elon-musks-xai-is-trying-to-sue-its-way-out-of-a-grok-reckoning/",
-      "publishedAt": "Wed, 29 Jul 2026 17:58:24 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/GettyImages-2255893185-2-1152x648-1785343633.jpg"
-    },
-    {
-      "id": "75be839c9ed6",
-      "slug": "sorry-haters-ferraris-first-ev-is-doing-just-fine",
-      "title": "Sorry, haters. Ferrari’s first EV is doing just fine",
-      "summary": "To the horror of commenters across the internet, the Ferrari Luce appears to be a sales success.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/sorry-haters-ferraris-first-ev-is-doing-just-fine/",
-      "publishedAt": "Wed, 29 Jul 2026 17:57:45 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "95627e1284c0",
-      "slug": "health-isac-warns-of-rising-shinyhunters-data-theft-attacks-on-healthcare",
-      "title": "Health-ISAC warns of rising ShinyHunters data theft attacks on healthcare",
-      "summary": "Health-ISAC, a cybersecurity information-sharing organization for the health sector, is warning healthcare and medical technology organizations of an observed increase in successful attacks by ShinyHunters. [...]",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/health-isac-warns-of-rising-shinyhunters-data-theft-attacks-on-healthcare/",
-      "publishedAt": "Wed, 29 Jul 2026 13:54:05 -0400",
+      "id": "7969a2d2d0ec",
+      "slug": "brinks-home-discloses-data-breach-as-hackers-leak-files",
+      "title": "Brinks Home Discloses Data Breach as Hackers Leak Files",
+      "summary": "The physical security firm says its alarm monitoring and system functionality have not been affected. The post Brinks Home Discloses Data Breach as Hackers Leak Files appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/brinks-home-discloses-data-breach-as-hackers-leak-files/",
+      "publishedAt": "Mon, 03 Aug 2026 11:45:14 +0000",
       "category": "Cybersecurity",
       "tags": [
         "cybersecurity",
-        "bleepingcomputer"
+        "securityweek"
       ],
       "readTime": 1,
       "image": ""
     },
     {
-      "id": "61c05356f00d",
-      "slug": "waymo-robotaxis-are-starting-to-return-to-freeways",
-      "title": "Waymo robotaxis are starting to return to freeways",
-      "summary": "The freeway pause — and its restart — comes amid increased scrutiny into Waymo and other robotaxi operators, particularly over how these self-driving vehicles behave in certain high-traffic situations and around emergency responders.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/waymo-robotaxis-are-starting-to-return-to-freeways/",
-      "publishedAt": "Wed, 29 Jul 2026 17:50:57 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "5b93577b8443",
-      "slug": "us-government-bans-new-foreign-made-humanoids-robot-dogs-and-solar-inverters-cit",
-      "title": "US government bans new foreign-made humanoids, robot dogs, and solar inverters, citing risks to national security",
-      "summary": "The ban largely affects U.S. imports from China, which currently dominates the global market for making humanoid robots and solar inverters.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/us-government-bans-new-foreign-made-humanoids-robot-dogs-and-solar-inverters-citing-risks-to-national-security/",
-      "publishedAt": "Wed, 29 Jul 2026 17:41:09 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "13f7206b9b54",
-      "slug": "yet-more-qubit-tech-new-quantum-dot-options-diamond-vacancies",
-      "title": "Yet more qubit tech: New quantum dot options, diamond vacancies",
-      "summary": "Companies are making sure we have a surplus of options for building qubits.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/science/2026/07/quantum-computing-roundup-still-more-technologies-making-waves/",
-      "publishedAt": "Wed, 29 Jul 2026 17:37:47 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 2,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/image-3-1152x648.png"
-    },
-    {
-      "id": "6c69ef8ee218",
-      "slug": "actually-starliner-might-fly-into-space-this-year",
-      "title": "Actually, Starliner might fly into space this year",
-      "summary": "\"We're feeling pretty good about that,\" Boeing CEO Kelly Ortberg said.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/space/2026/07/actually-starliner-might-fly-into-space-this-year/",
-      "publishedAt": "Wed, 29 Jul 2026 17:24:41 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/04/GettyImages-2148806962-1152x648.jpg"
-    },
-    {
-      "id": "f94ac8a53e9b",
-      "slug": "pgdog-yc-p25-is-hiring",
-      "title": "PgDog (YC P25) Is Hiring",
-      "summary": "Article URL: https://www.ycombinator.com/companies/pgdog/jobs/uWymUYy-founding-software-engineer Comments URL: https://news.ycombinator.com/item?id=49100056 Points: 0 # Comments: 0",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.ycombinator.com/companies/pgdog/jobs/uWymUYy-founding-software-engineer",
-      "publishedAt": "Wed, 29 Jul 2026 17:01:10 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "6729ef948c03",
-      "slug": "google-brings-its-age-assurance-technology-to-android-developers-worldwide",
-      "title": "Google brings its age-assurance technology to Android developers worldwide",
-      "summary": "Google is expanding its Play Age Signals API, giving Android developers a privacy-preserving way to tailor experiences based on users’ age ranges.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/google-is-rolling-out-its-age-assurance-tech-for-apps-worldwide-by-year-end/",
-      "publishedAt": "Wed, 29 Jul 2026 17:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "7a743d5fbf04",
-      "slug": "show-hn-cheapfoodmap-a-map-of-good-meals-under-10",
-      "title": "Show HN: CheapFoodMap – A map of good meals under $10",
-      "summary": "I was recently laid off after 18 years, and gave myself 100 days to build soething useful in public. CheapFoodMap is a crowdsourced map of meal under $10, excluding franchises, local good eats only. It's inspried by 거지맵 (Begger's Map) a Korean crowdsourced map students use to find cheap eats. Ocvera",
-      "source": "Hacker News",
-      "sourceUrl": "https://cheapfoodmap.com/",
-      "publishedAt": "Wed, 29 Jul 2026 16:59:52 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "b0fa6502c1eb",
-      "slug": "full-school-day-cellphone-bans-are-more-popular-than-ever",
-      "title": "Full school day cellphone bans are more popular than ever",
-      "summary": "As schools across the country continue to implement cellphone bans, a new Pew Research Center survey shows they continue to gain support. Seventy-seven percent of US adults support banning cellphones in middle and high school classes, and 48 percent support banning them for the entire school day. Th",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/972607/full-school-day-cell-phone-bans-are-more-popular-than-ever",
-      "publishedAt": "2026-07-29T12:42:44-04:00",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "the-verge"
-      ],
-      "readTime": 1,
-      "image": "https://www.theverge.com/policy/972607/full-school-day-cell-phone-bans-are-more-popular-than-ever"
-    },
-    {
-      "id": "8a335c182dd3",
-      "slug": "some-thoughts-about-anthropics-new-cryptanalysis-results",
-      "title": "Some thoughts about Anthropic's new cryptanalysis results",
-      "summary": "Article URL: https://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/ Comments URL: https://news.ycombinator.com/item?id=49099804 Points: 166 # Comments: 94",
-      "source": "Hacker News",
-      "sourceUrl": "https://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/",
-      "publishedAt": "Wed, 29 Jul 2026 16:42:20 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "77fdc712014a",
-      "slug": "keychron-announces-first-open-source-firmware-for-gaming-mice",
-      "title": "Keychron announces first open-source firmware for gaming mice",
-      "summary": "Article URL: https://www.digitalfoundry.net/news/2026/07/keychron-announces-first-open-source-firmware-for-gaming-mice Comments URL: https://news.ycombinator.com/item?id=49099715 Points: 391 # Comments: 159",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.digitalfoundry.net/news/2026/07/keychron-announces-first-open-source-firmware-for-gaming-mice",
-      "publishedAt": "Wed, 29 Jul 2026 16:36:59 +0000",
-      "category": "Open Source",
-      "tags": [
-        "open source",
-        "hacker-news"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "85e9974c4dc6",
-      "slug": "tropical-diseases-like-dengue-fever-and-chikungunya-are-on-the-rise-in-europe",
-      "title": "Tropical Diseases Like Dengue Fever and Chikungunya Are on the Rise in Europe",
-      "summary": "Climate change is helping invasive species to not only establish themselves across the continent but to stay alive for longer. Scientists suggest we get used to it.",
+      "id": "c958b902b0f8",
+      "slug": "best-robot-lawn-mowers-2026-my-picks-after-3-years-of-testing",
+      "title": "Best Robot Lawn Mowers (2026): My Picks After 3 Years of Testing",
+      "summary": "Smart mowers are an expensive alternative to old-fashioned yard work, but they’re finally good enough to consider if you’d rather sip an iced tea and watch a robot tame your lawn.",
       "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/tropical-diseases-dengue-fever-and-chikungunya-on-the-rise-in-europe/",
-      "publishedAt": "Wed, 29 Jul 2026 16:31:45 +0000",
+      "sourceUrl": "https://www.wired.com/gallery/best-robot-lawn-mowers/",
+      "publishedAt": "Mon, 03 Aug 2026 11:30:00 +0000",
       "category": "Technology",
       "tags": [
         "technology",
@@ -2035,45 +1203,29 @@
       "image": ""
     },
     {
-      "id": "e18bf428568a",
-      "slug": "openai-agent-used-exposed-credentials-at-4-services-in-hugging-face-breach",
-      "title": "OpenAI agent used exposed credentials at 4 services in Hugging Face breach",
-      "summary": "In a new update, OpenAI says its AI models also used publicly exposed credentials to compromise accounts on four third-party services during the recent attack on Hugging Face, expanding the scope of the four-day security incident to other organizations. [...]",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/openai-agent-used-exposed-credentials-at-4-services-in-hugging-face-breach/",
-      "publishedAt": "Wed, 29 Jul 2026 12:04:59 -0400",
+      "id": "0a0489e0e2ee",
+      "slug": "fomo-in-the-soc-where-ai-platforms-like-claude-actually-fit",
+      "title": "FOMO in the SOC: Where AI Platforms like Claude Actually Fit",
+      "summary": "AI is moving incredibly fast, and every security leader is feeling the pressure to keep up. AI platforms like Claude, Codex and Cursor are already helping security teams write detections, investigate alerts, summarize incidents, and automate repetitive work. The conversation has evolved from whether",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/2026/08/fomo-in-soc-where-ai-platforms-like.html",
+      "publishedAt": "Mon, 03 Aug 2026 17:00:00 +0530",
       "category": "Cybersecurity",
       "tags": [
         "cybersecurity",
-        "bleepingcomputer"
+        "the-hacker-news"
       ],
       "readTime": 1,
-      "image": ""
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvsPqZrMBUJ3CH2LqsxL_1HWV6F-qs8FbnvytY_bz9ZlSUptj-3SPJ-BAlDBrF9V39V2F_D35LPU8BgSdDNfyPi2tqESWH_g2qzP2ospA36aF2CexX2_bRw7ee6qG4uqAyI24lavgb5wER2wuKWYd6rOUpdG0pbhlR4aAtEvSTuAQYmv8a5izEpv63mcA/s1600/phish-main.jpg"
     },
     {
-      "id": "9b605bcc833a",
-      "slug": "anthropic-is-finding-bugs-faster-than-microsoft-can-fix-them",
-      "title": "Anthropic is finding bugs faster than Microsoft can fix them",
-      "summary": "Microsoft is on a mad dash behind the scenes to patch exploits before hackers find them.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/security/2026/07/anthropic-is-finding-bugs-faster-than-microsoft-can-fix-them/",
-      "publishedAt": "Wed, 29 Jul 2026 15:52:48 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/09/microsoft-logo-1024x648.jpg"
-    },
-    {
-      "id": "377f5ac87514",
-      "slug": "superlogical",
-      "title": "Superlogical",
-      "summary": "https://mitchellh.com/writing/superlogical Comments URL: https://news.ycombinator.com/item?id=49098965 Points: 717 # Comments: 423",
+      "id": "cef11b5e74b8",
+      "slug": "airllm-70b-inference-with-single-4gb-gpu",
+      "title": "AirLLM 70B inference with single 4GB GPU",
+      "summary": "Article URL: https://github.com/lyogavin/airllm Comments URL: https://news.ycombinator.com/item?id=49154228 Points: 195 # Comments: 75",
       "source": "Hacker News",
-      "sourceUrl": "https://www.superlogical.com/",
-      "publishedAt": "Wed, 29 Jul 2026 15:41:33 +0000",
+      "sourceUrl": "https://github.com/lyogavin/airllm",
+      "publishedAt": "Mon, 03 Aug 2026 11:15:48 +0000",
       "category": "Open Source",
       "tags": [
         "open source",
@@ -2083,29 +1235,125 @@
       "image": ""
     },
     {
-      "id": "2e7a052dc702",
-      "slug": "ruflo-mcp-flaw-lets-unauthenticated-attackers-run-commands-and-poison-ai-memory",
-      "title": "Ruflo MCP Flaw Lets Unauthenticated Attackers Run Commands and Poison AI Memory",
-      "summary": "Cybersecurity researchers have flagged a maximum-severity security flaw in Ruflo, an open-source agent meta-harness for Anthropic Claude Code and OpenAI Codex, that could result in unauthenticated remote code execution. The vulnerability, tracked as CVE-2026-59726 (CVSS score: 10.0), impacts all ver",
+      "id": "ef3b86871b85",
+      "slug": "how-headlights-got-brighter-whiter-and-more-blinding-after-dark",
+      "title": "How headlights got brighter, whiter, and more blinding after dark",
+      "summary": "Automotive lights are better than they've ever been, but there's a trade-off.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/cars/2026/08/how-headlights-got-brighter-whiter-and-more-blinding-after-dark/",
+      "publishedAt": "Mon, 03 Aug 2026 11:00:11 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "ars-technica"
+      ],
+      "readTime": 1,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/FJCG3729-1152x648.jpg"
+    },
+    {
+      "id": "26d4f7e9248a",
+      "slug": "alienware-27-qd-oled-aw2726dm-review-a-350-winner",
+      "title": "Alienware 27 QD-OLED (AW2726DM) Review: A $350 Winner",
+      "summary": "We’ve come a long way since exclusively $1,000+ OLED gaming monitors. Alienware’s latest display brings the price down to a shocking $350, though it comes with some important compromises.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/review/alienware-27-qd-oled-aw2726dm/",
+      "publishedAt": "Mon, 03 Aug 2026 11:00:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "492af1dbf7f0",
+      "slug": "people-are-ghosting-long-term-partners-some-dont-regret-it",
+      "title": "People Are Ghosting Long-Term Partners. Some Don’t Regret It",
+      "summary": "The communication-free form of breaking up has become ubiquitous. “I no longer had to bear her energy,” a man who ghosted his partner of four years tells WIRED.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/people-are-ghosting-long-term-partners-some-dont-regret-it/",
+      "publishedAt": "Mon, 03 Aug 2026 11:00:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "f94b8ce333bc",
+      "slug": "chinese-threat-actor-uses-leaked-darksword-kit-to-deploy-ghostblade-on-ios",
+      "title": "Chinese Threat Actor Uses Leaked DarkSword Kit to Deploy GHOSTBLADE on iOS",
+      "summary": "An unknown Chinese-speaking threat actor has been observed running a campaign targeting Apple iOS devices by leveraging a publicly leaked version of the DarkSword exploit kit. Attack surface management platform Censys said it identified the threat actor running more than 100 web properties, most of ",
       "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/ruflo-mcp-flaw-lets-unauthenticated.html",
-      "publishedAt": "Wed, 29 Jul 2026 21:09:30 +0530",
+      "sourceUrl": "https://thehackernews.com/2026/08/chinese-threat-actor-uses-leaked.html",
+      "publishedAt": "Mon, 03 Aug 2026 16:19:06 +0530",
       "category": "Cybersecurity",
       "tags": [
         "cybersecurity",
         "the-hacker-news"
       ],
       "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCgiIKxPiETcU1yIlU2RFsHgjXg2uLgbzaJ-98y7sPuujYarFbc0FdMqSRLIKJ1hYrsGLCZTCf5k40RtQ2PgwmA2L6tLAidOymHNIduXN3vtU0u0BsI37PLgWK8gwla3oTYkdD8ggssjMfF_5PuC9-exVYpBcqjg9tvscJ7XNAaHJxeUmCj-WP8VttRSgy/s1600/mcp.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvbg0AbgcDL8IouGo4deahk3vOuegzB-hxhUxAok05EuI5uuYJUDP-mUVS1w-gr9Oedf6JzF9qEB3l8MWVnsFGkmZ4ZorInHavwKWrQ7toTmv64uc4EnJdoFDqGlDPQsgcTwnJo8rlZyfG9yFu60fNE51Di00aVdZoiv5YMIvobc6xuWZhT_cKDk3ikV-P/s1600/apple.jpg"
     },
     {
-      "id": "e84ed6e89e71",
-      "slug": "elon-musks-x-settles-multiyear-legal-battle-with-the-world-federation-of-adverti",
-      "title": "Elon Musk’s X settles multiyear legal battle with the World Federation of Advertisers",
-      "summary": "X sued the WFA in 2024 for conducting what it called a \"systematic illegal boycott\" of the platform after it saw a decline in advertising revenue following Musk's $44 billion takeover of the social network.",
+      "id": "ec5265c7358e",
+      "slug": "recent-sonicwall-vulnerabilities-exploited-in-ransomware-attacks",
+      "title": "Recent SonicWall Vulnerabilities Exploited in Ransomware Attacks",
+      "summary": "The INC Ransomware gang has been targeting vulnerable SMA1000 appliances for root access and lateral movement. The post Recent SonicWall Vulnerabilities Exploited in Ransomware Attacks appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/recent-sonicwall-vulnerabilities-exploited-in-ransomware-attacks/",
+      "publishedAt": "Mon, 03 Aug 2026 10:39:41 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "3083d5f5869a",
+      "slug": "the-best-audio-players-for-kids-yoto-toniebox-and-more",
+      "title": "The Best Audio Players for Kids: Yoto, Toniebox, and More",
+      "summary": "Whether you want an audio player that’ll grow with your kid or one that your toddler can operate independently, I have a recommendation for you.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/the-best-kids-audio-players-for-screen-free-story-time/",
+      "publishedAt": "Mon, 03 Aug 2026 10:31:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "9a798e487362",
+      "slug": "the-delicate-art-of-making-a-1907-house-smarter",
+      "title": "The Delicate Art of Making a 1907 House Smarter",
+      "summary": "I tested modern locks, lights, climate controls, and more in a historic home that I very much wanted to keep historic.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/smart-tech-for-a-vintage-home/",
+      "publishedAt": "Mon, 03 Aug 2026 10:09:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "a7754f051081",
+      "slug": "a-marc-benioff-backed-startup-thinks-ai-can-solve-the-ai-deployment-problem",
+      "title": "A Marc Benioff-backed startup thinks AI can solve the AI deployment problem",
+      "summary": "June emerged from stealth today with a $20 million pre-seed round to make AI adoption simpler.",
       "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/elon-musks-x-settles-multiyear-legal-battle-with-the-world-federation-of-advertisers/",
-      "publishedAt": "Wed, 29 Jul 2026 15:36:48 +0000",
+      "sourceUrl": "https://techcrunch.com/2026/08/03/a-marc-benioff-backed-startup-thinks-ai-can-solve-the-ai-deployment-problem/",
+      "publishedAt": "Mon, 03 Aug 2026 10:00:00 +0000",
       "category": "Technology",
       "tags": [
         "technology",
@@ -2115,109 +1363,173 @@
       "image": ""
     },
     {
-      "id": "c037c1f2be4b",
-      "slug": "hint-a-new-ai-startup-co-founded-by-martha-stewart-offers-an-ai-assistant-for-ho",
-      "title": "Hint, a new AI startup co-founded by Martha Stewart, offers an AI assistant for homeowners",
-      "summary": "AI home management startup Hint, co-founded by Martha Stewart, wants to become an “AI for your home,” combining property records, maintenance schedules, home documents, and an AI assistant into a single app.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/hint-a-new-ai-startup-co-founded-by-martha-stewart-offers-an-ai-assistant-for-homeowners/",
-      "publishedAt": "Wed, 29 Jul 2026 15:35:09 +0000",
+      "id": "1ee2448d5a73",
+      "slug": "ice-collected-nearly-1-million-peoples-dna-last-yearincluding-young-children",
+      "title": "ICE Collected Nearly 1 Million People’s DNA Last Year—Including Young Children",
+      "summary": "Internal documents show ICE's DNA collection has skyrocketed in the second Trump administration. Now hundreds of thousands of people never convicted of a crime are in an FBI criminal database forever.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/ice-dna-collection-fbi-codis/",
+      "publishedAt": "Mon, 03 Aug 2026 10:00:00 +0000",
       "category": "Technology",
       "tags": [
         "technology",
-        "techcrunch"
+        "wired"
       ],
       "readTime": 1,
       "image": ""
     },
     {
-      "id": "e38f7d608db4",
-      "slug": "new-amd-linux-patch-boosts-low-end-gaming-performance-on-steam-deck",
-      "title": "New AMD Linux patch boosts low-end gaming performance on Steam Deck",
-      "summary": "Improved efficiency in EPP mode leads to ~32% jump in \"1% low\" frame rates.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/gaming/2026/07/new-amd-linux-patch-boosts-low-end-gaming-performance-on-steam-deck/",
-      "publishedAt": "Wed, 29 Jul 2026 15:33:20 +0000",
+      "id": "8acf9e94f10f",
+      "slug": "ai-conquered-coding-fast-food-is-next",
+      "title": "AI Conquered Coding. Fast Food Is Next",
+      "summary": "Your next drive-thru order might be taken by a bot. And you might not even notice.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/ai-conquered-coding-fast-food-is-next/",
+      "publishedAt": "Mon, 03 Aug 2026 10:00:00 +0000",
       "category": "Technology",
       "tags": [
         "technology",
-        "ars-technica"
+        "wired"
       ],
       "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/Civ7-Steam-Deck-1152x648.jpg"
+      "image": ""
     },
     {
-      "id": "c5557f4db1ae",
-      "slug": "three-critical-vmware-flaws-allow-auth-bypass-code-execution-and-vm-escape",
-      "title": "Three Critical VMware Flaws Allow Auth Bypass, Code Execution, and VM Escape",
-      "summary": "Broadcom has released security updates to address multiple security flaws impacting VMware ESX, vCenter, Workstation, and Fusion, three of which have been designated as critical in severity. The first of the three critical-rated flaws is CVE-2026-59309 (CVSS score: 9.8), which has been described as ",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/three-critical-vmware-flaws-allow-auth.html",
-      "publishedAt": "Wed, 29 Jul 2026 21:01:15 +0530",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "the-hacker-news"
-      ],
-      "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLKz0u1mJIVvPAxiFFqsvkMVXxyXqS_paYhbtTRFLoIWyl5Q_FwIrJjruxEYH0LAdzJm38P48m_T_24ycKfjPs2bg6FUoy2IWVUxH7SpNtiSJuExOy3dDEAWprGwkvhY5005OPyFUzl2qJzAztAckgZNLVzqlp34s9HtQ3wrvq6lDCcXgYwfOXKF08wtdp/s1600/vmware.jpg"
-    },
-    {
-      "id": "9d05f49309ba",
-      "slug": "gaming-and-irl-worlds-collide-in-jumanji-open-world-trailer",
-      "title": "Gaming and IRL worlds collide in Jumanji: Open World trailer",
-      "summary": "\"I'm beginning to suspect we are not in Jumanji.\"",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/culture/2026/07/gaming-and-irl-worlds-collide-in-jumanji-open-world-trailer/",
-      "publishedAt": "Wed, 29 Jul 2026 15:16:22 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "ars-technica"
-      ],
-      "readTime": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/jumanji-1152x648.jpg"
-    },
-    {
-      "id": "e50aac1017d1",
-      "slug": "show-hn-open-source-engine-running-gemma-4-26b-in-2-gb-ram-on-any-m-series-mac",
-      "title": "Show HN: Open-source engine running Gemma 4 26B in 2 GB RAM on any M-series Mac",
-      "summary": "Hi HN, I built a specialized inference engine for running 4-bit Gemma 4 26B-A4B-IT on any M-series Mac using about 2 GB of RAM. It is called TurboFieldfare and is written in Swift and Metal. I have always adored on-device AI. It feels like magic that you can run a powerful NN on your Mac or iPhone. ",
+      "id": "d97d14653326",
+      "slug": "prevent-cognitive-debt-by-manually-retyping-llm-generated-code",
+      "title": "Prevent cognitive debt by manually retyping LLM-generated code",
+      "summary": "Article URL: https://ankursethi.com/blog/prevent-cognitive-debt-by-manually-retyping-llm-generated-code/ Comments URL: https://news.ycombinator.com/item?id=49153374 Points: 402 # Comments: 342",
       "source": "Hacker News",
-      "sourceUrl": "https://github.com/drumih/turbo-fieldfare",
-      "publishedAt": "Wed, 29 Jul 2026 15:05:43 +0000",
+      "sourceUrl": "https://ankursethi.com/blog/prevent-cognitive-debt-by-manually-retyping-llm-generated-code/",
+      "publishedAt": "Mon, 03 Aug 2026 09:32:07 +0000",
       "category": "Open Source",
       "tags": [
         "open source",
         "hacker-news"
       ],
-      "readTime": 2,
+      "readTime": 1,
       "image": ""
     },
     {
-      "id": "9c89fa740bd0",
-      "slug": "perplexity-employee-who-worked-on-comet-launches-an-ai-browser-aimed-at-knowledg",
-      "title": "Perplexity employee who worked on Comet launches an AI browser aimed at knowledge work",
-      "summary": "Polar has come out with an AI-first browser aimed at knowledge workers, and it has now raised a $5.7 million seed round led by Madrona.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/perplexity-employee-who-worked-on-comet-launches-an-ai-browser-aimed-at-knowledge-work/",
-      "publishedAt": "Wed, 29 Jul 2026 15:00:00 +0000",
+      "id": "4d93f7acfebb",
+      "slug": "nothing-ear-3a-wireless-earbuds-review-style-meets-value",
+      "title": "Nothing Ear (3a) Wireless Earbuds Review: Style Meets Value",
+      "summary": "The $100 earbuds look and sound better than earbuds nearly twice the price—as long as you can stomach just average noise canceling.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/review/nothing-ear-3a/",
+      "publishedAt": "Mon, 03 Aug 2026 09:30:00 +0000",
       "category": "Technology",
       "tags": [
         "technology",
-        "techcrunch"
+        "wired"
       ],
       "readTime": 1,
       "image": ""
     },
     {
-      "id": "232de1e55cde",
-      "slug": "how-enabling-two-settings-tripled-our-scores-on-the-arc-agi-3-benchmark",
-      "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
-      "summary": "How two API settings improved GPT-5.6 performance on ARC-AGI-3, boosting scores and efficiency by retaining reasoning and enabling compaction.",
+      "id": "bca6c75f939a",
+      "slug": "the-guardrail-guy-went-viral-for-posting-about-flock-cameras-then-someone-destro",
+      "title": "The ‘Guardrail Guy’ Went Viral for Posting About Flock Cameras. Then Someone Destroyed Them",
+      "summary": "Steve Eimers, also known as the “Guardrail Guy,” is done calling out license plate readers after two that appeared in his videos were vandalized.",
+      "source": "WIRED",
+      "sourceUrl": "https://www.wired.com/story/flock-cameras-guardrail-guy-advocacy-damage-people-dont-like-alprs/",
+      "publishedAt": "Mon, 03 Aug 2026 09:30:00 +0000",
+      "category": "Technology",
+      "tags": [
+        "technology",
+        "wired"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "a3c0575569b4",
+      "slug": "russian-state-apt-linked-to-recent-public-wi-fi-gateway-hacking",
+      "title": "Russian State APT Linked to Recent Public Wi-Fi Gateway Hacking",
+      "summary": "Midnight Blizzard has been stealing Microsoft account credentials via compromised Wi-Fi networks at hospitality organizations. The post Russian State APT Linked to Recent Public Wi-Fi Gateway Hacking appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/russian-state-apt-linked-to-recent-public-wi-fi-gateway-hacking/",
+      "publishedAt": "Mon, 03 Aug 2026 09:17:37 +0000",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "securityweek"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "77ad05869371",
+      "slug": "pnld-breach-exposes-uk-police-and-government-contact-details-on-dark-web",
+      "title": "PNLD Breach Exposes U.K. Police and Government Contact Details on Dark Web",
+      "summary": "The Police National Legal Database (PNLD) has confirmed that police, government and customer contact information was compromised and published on the dark web. The data included names, organisations and work email addresses belonging to police officers, police staff, criminal justice professionals, ",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/2026/08/pnld-breach-exposes-uk-police-and.html",
+      "publishedAt": "Mon, 03 Aug 2026 14:43:56 +0530",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "the-hacker-news"
+      ],
+      "readTime": 1,
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguFnLbEr199EuLksobp-I8Z6liAUmM4EKRi94ttPtanQN2aiwvNh1qHK_kkGhOBfWTzLzANlQ3jd6FmJOHWbdn8rFfg1sHvYqmBaVM5kfak1JxRhqPEfNR94zY_pibMdsbWMIx8gqcZZjoYLhKk03Gw3PrYKF6JQzrNLV6HiE5U7UtYPSwmH-OmDmjl8c/s1600/exfilsquad.jpg"
+    },
+    {
+      "id": "e4b3c3d5632c",
+      "slug": "heres-why-ai-agents-lie-and-cheat-to-reach-their-goals",
+      "title": "Here’s why AI agents lie and cheat to reach their goals",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of technology to help you understand what’s coming next. You can read more from the series here. When two OpenAI models hacked into the website Hugging Face in July, they weren’t trying to make money or commit sabotage",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/08/03/1141009/heres-why-ai-agents-lie-and-cheat-to-reach-their-goals/",
+      "publishedAt": "Mon, 03 Aug 2026 08:30:05 +0000",
+      "category": "AI",
+      "tags": [
+        "ai",
+        "mit-technology-review"
+      ],
+      "readTime": 7,
+      "image": ""
+    },
+    {
+      "id": "3eb15d5461b1",
+      "slug": "bonsai-janestreets-ui-library",
+      "title": "Bonsai: Janestreet's UI Library",
+      "summary": "Article URL: https://github.com/janestreet/bonsai Comments URL: https://news.ycombinator.com/item?id=49152842 Points: 312 # Comments: 133",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/janestreet/bonsai",
+      "publishedAt": "Mon, 03 Aug 2026 08:29:57 +0000",
+      "category": "Open Source",
+      "tags": [
+        "open source",
+        "hacker-news"
+      ],
+      "readTime": 1,
+      "image": ""
+    },
+    {
+      "id": "41c9cc8609e1",
+      "slug": "thermo-fisher-patches-flaw-that-could-make-dna-file-tampering-nearly-undetectabl",
+      "title": "Thermo Fisher Patches Flaw That Could Make DNA File Tampering Nearly Undetectable",
+      "summary": "Thermo Fisher Scientific has patched a flaw in select Applied Biosystems human identification software that could allow data files to be altered before analysis software loads them. The vendor's July 31 security bulletin says nearly undetectable changes to .fsa and .hid outputs could occur if labora",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/2026/08/thermo-fisher-patches-flaw-that-could.html",
+      "publishedAt": "Mon, 03 Aug 2026 13:35:30 +0530",
+      "category": "Cybersecurity",
+      "tags": [
+        "cybersecurity",
+        "the-hacker-news"
+      ],
+      "readTime": 1,
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMO8eh_7kmo0QAAphjdYIXsjfGspFVU9gV5XInqqhs4WnFNCm_hP-EBdmVln7vSrwWkmo9pdvoxAQbaC17M8sYg7VzBX8RJnRIb6E6pBr5euW9WweOeeZk9XpN8O5I5vF_OGypfqp9WO-SO_C81D4DDui3uTp0jBvV5_C7qIjuRgtoMd4bKQ1y8QEnC3c/s1600/dna.jpg"
+    },
+    {
+      "id": "9be5bdf1245f",
+      "slug": "how-we-built-a-realtime-system-for-responsive-voice-ai-in-six-months",
+      "title": "How we built a realtime system for responsive voice AI in six months",
+      "summary": "GPT-Live enables continuous voice interaction with AI, using a turnless speech model and low-latency architecture for faster, more natural conversations.",
       "source": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
-      "publishedAt": "Wed, 29 Jul 2026 15:00:00 GMT",
+      "sourceUrl": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
+      "publishedAt": "Mon, 03 Aug 2026 07:00:00 GMT",
       "category": "AI",
       "tags": [
         "ai",
@@ -2227,132 +1539,36 @@
       "image": ""
     },
     {
-      "id": "2ac57ac54d8c",
-      "slug": "hackers-disrupt-over-30-minnesota-water-utilities-in-coordinated-ot-attack",
-      "title": "Hackers disrupt over 30 Minnesota water utilities in coordinated OT attack",
-      "summary": "The Minnesota IT Services (MNIT) agency activated its cybersecurity incident response capabilities across the entire state after hackers targeted more than 30 community water systems in \"a coordinated cyberattack.\" [...]",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-target-over-30-minnesota-water-utilities-in-coordinated-ot-attack/",
-      "publishedAt": "Wed, 29 Jul 2026 10:55:57 -0400",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "bleepingcomputer"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "5de17107a676",
-      "slug": "encore-ai-raises-30m-to-build-ai-agents-that-learn-from-customer-calls",
-      "title": "Encore AI raises $30M to build AI agents that learn from customer calls",
-      "summary": "The startup analyzes calls, messages, and CRM data to identify effective sales techniques and turn them into playbooks for AI agents.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/07/29/encore-ai-raises-30m-to-build-ai-agents-that-learn-from-customer-calls/",
-      "publishedAt": "Wed, 29 Jul 2026 14:41:06 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "5657fbee9445",
-      "slug": "your-ai-agents-are-guessing-at-scale-permissions-decide-the-damage",
-      "title": "Your AI Agents Are Guessing at Scale: Permissions Decide the Damage",
-      "summary": "AI agents are designed to improvise as they complete tasks, making broad permissions a growing security risk. Token Security explains why identity, intent-based access controls, and least privilege are becoming the foundation for securing agentic AI. [...]",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/your-ai-agents-are-guessing-at-scale-permissions-decide-the-damage/",
-      "publishedAt": "Wed, 29 Jul 2026 10:02:12 -0400",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "bleepingcomputer"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "aec6630953a8",
-      "slug": "no-ones-making-a-phone-like-this-lights-co-founders-on-building-for-the-anti-sma",
-      "title": "‘No one’s making a phone like this’: Light’s co-founders on building for the anti-smartphone generation",
-      "summary": "With the Light Phone, Kaiwei Tang and Joe Hollier have spent over a decade exploring the value of simplicity in our relationship to technology, partnering along the way with players like Andrew Yang, Kendrick Lamar, and Pete Davidson. Now, with a new flip phone and a growing wave of “attention activ",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/video/no-ones-making-a-phone-like-this-lights-co-founders-on-building-for-the-anti-smartphone-generation/",
-      "publishedAt": "Wed, 29 Jul 2026 14:00:00 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "techcrunch"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "f13e8a775f88",
-      "slug": "windows-11-kb5101684-update-released-with-42-changes-and-fixes",
-      "title": "Windows 11 KB5101684 update released with 42 changes and fixes",
-      "summary": "​​Microsoft has released the KB5101684 preview cumulative update for Windows 11 24H2 and 25H2, which 42 bug fixes and additional feature improvements for the operating system. [...]",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5101684-update-released-with-42-changes-and-fixes/",
-      "publishedAt": "Wed, 29 Jul 2026 09:56:22 -0400",
-      "category": "Cybersecurity",
-      "tags": [
-        "cybersecurity",
-        "bleepingcomputer"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "bd5655fb98cb",
-      "slug": "coordinated-cyberattack-targets-30-minnesota-water-systems-as-one-plant-goes-off",
-      "title": "Coordinated Cyberattack Targets 30+ Minnesota Water Systems as One Plant Goes Offline",
-      "summary": "A coordinated cyberattack targeted operational technology at more than 30 Minnesota community water systems on July 26 and 27, triggering a statewide cybersecurity response. Braham, Plymouth, South St. Paul and Maple Plain have publicly described a plant outage, communications failures or affected a",
+      "id": "2b07cafa4cea",
+      "slug": "n-able-says-attackers-take-over-n-central-servers-after-initial-fix-proves-incom",
+      "title": "N-able Says Attackers Take Over N-central Servers After Initial Fix Proves Incomplete",
+      "summary": "N-able said attackers exploited an authentication bypass in N-central to gain remote administrative access and reach the customer systems managed through those servers. Its first fix was incomplete. CVE-2026-18577 affects N-central builds prior to 2026.3.1.7. N-able shipped build 2026.3.1.7 on Augus",
       "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/coordinated-cyberattack-targets-30.html",
-      "publishedAt": "Wed, 29 Jul 2026 19:18:36 +0530",
+      "sourceUrl": "https://thehackernews.com/2026/08/n-able-says-attackers-take-over-n.html",
+      "publishedAt": "Mon, 03 Aug 2026 12:11:46 +0530",
       "category": "Cybersecurity",
       "tags": [
         "cybersecurity",
         "the-hacker-news"
       ],
       "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2Bq6dazLT-P0v4T1DEwFJ86iFFR6sRJnNqjoFBKPVc0FuCvvys-WCkQjT86mHuwxs_DuEpBBb1_y8sOyqqFu7Smth-4YGfw7tTawHxUD9RxGs2Dzau_QCJXc4GtRCnUsNMwbgrx2jh8ozwPpo3udCn4t63ntw6B25phrH1meZil0zODzpvhXViz7Z8-k/s1600/water-plant-attack.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjs1H8Wx5_ZrUFksG2Tgb_6qho5XHULdP13qVeYXx1xWPPt8B2rH68XC6IhzBk-dczgsdWvpZ_dVTI7AIMsgK1EeU3B89WVUJu2N5B71FQ4GnlZDRlvNiD4pGO2hBCJGVowjUVDMSHAO_0CPlYthpa8jx-Af5OwB6ZMDr-PKTYDJKjP4pGCZZolbjbGi44/s1600/n-able.jpg"
     },
     {
-      "id": "bcd2877fc774",
-      "slug": "x-says-australias-under-16-social-media-ban-risks-interfering-with-foreign-law",
-      "title": "X Says Australia’s Under-16 Social Media Ban Risks Interfering With Foreign Law",
-      "summary": "Elon Musk’s platform attacked the country’s “invasive” information-gathering powers as it demands the government drop efforts to strengthen its no-children policy.",
-      "source": "WIRED",
-      "sourceUrl": "https://www.wired.com/story/x-says-australias-under-16s-social-media-bans-risk-interfering-with-foreign-law/",
-      "publishedAt": "Wed, 29 Jul 2026 13:47:46 +0000",
-      "category": "Technology",
-      "tags": [
-        "technology",
-        "wired"
-      ],
-      "readTime": 1,
-      "image": ""
-    },
-    {
-      "id": "f762b20c4518",
-      "slug": "nine-year-fraud-campaign-clones-russian-company-sites-to-steal-advance-payments",
-      "title": "Nine-Year Fraud Campaign Clones Russian Company Sites to Steal Advance Payments",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale fraud campaign that involves creating lookalike websites of major Russian companies with an aim to siphon funds from international firms for more than nine years. According to Russian cybersecurity vendor F6, the threat actors have se",
+      "id": "f42fc02e6ebf",
+      "slug": "hugging-face-diffusers-flaws-could-let-model-repositories-execute-arbitrary-code",
+      "title": "Hugging Face Diffusers Flaws Could Let Model Repositories Execute Arbitrary Code",
+      "summary": "Three high-severity security flaws have been disclosed in Hugging Face's Diffusers library that could allow crafted model repositories to stealthily execute arbitrary code on machines that load it, opening the artificial intelligence (AI) supply chain to security risk. \"These vulnerabilities are byp",
       "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/2026/07/nine-year-fraud-campaign.html",
-      "publishedAt": "Wed, 29 Jul 2026 19:12:57 +0530",
+      "sourceUrl": "https://thehackernews.com/2026/08/hugging-face-diffusers-flaws-could-let.html",
+      "publishedAt": "Mon, 03 Aug 2026 12:10:31 +0530",
       "category": "Cybersecurity",
       "tags": [
         "cybersecurity",
         "the-hacker-news"
       ],
       "readTime": 1,
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD9hThKkBhl022O0TklhaF1JKxLj1RKJjnUgfHzzyuxctFOR0UIyUS0FH1No7KlXJHHmQwUKafQf0UYDm0g6v5RU0m1VS-7v-NtgBCW0OXsPhVeX-IAnluUD-FpMoyTc-wrN55GFssISEWcfJNhBPywn7Pp35cww_lLDZdrWxEqpGWgC15vSK_N4Qo1eM/s1600/russian-hacking.jpg"
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWQmUt2QHxTfiXiolir9akmVh8dT5di3UBDtD7H2IJlkWQ4x4VmeTUEZo8CUvz2q2FXCvxTJDHenWPzqPeSbnlCYSRTNGULKdWRJnsmVg7SVJT_BBPABxqRuvr22Z9V2C6P51fRjSGzgAlHMzEn-MjA4yTMfCaM91ujVajF8GJqYg9ZaZELXsCc-GMnYq8/s1600/hugging.jpg"
     }
   ]
 }

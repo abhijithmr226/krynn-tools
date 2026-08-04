@@ -7,7 +7,7 @@
     <link>https://www.krynntools.online/trending-news</link>
     <description>Latest trending news in technology, AI, and cybersecurity. Curated from trusted sources, updated automatically.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 30 Jul 2026 13:36:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 04 Aug 2026 03:33:50 GMT</lastBuildDate>
     <atom:link href="https://www.krynntools.online/trending-news/rss.xml" rel="self" type="application/rss+xml" />
     <generator>Krynn Tools News Aggregator</generator>
     <image>
@@ -16,604 +16,604 @@
       <link>https://www.krynntools.online</link>
     </image>
     <item>
-      <title>FTC sues Hims &amp; Hers for allegedly sharing patients’ medical data with advertisers Meta and Snap</title>
-      <link>https://www.krynntools.online/trending-news/ftc-sues-hims-hers-for-allegedly-sharing-patients-medical-data-with-advertisers-</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/ftc-sues-hims-hers-for-allegedly-sharing-patients-medical-data-with-advertisers-</guid>
-      <description>The U.S. federal consumer watchdog said Hims &amp; Hers, which prescribes for sexual wellness and mental health conditions, used website trackers to share customers&apos; information with advertisers.</description>
+      <title>New York Awards $9 Million to Strengthen Cybersecurity at 153 Water Systems</title>
+      <link>https://www.krynntools.online/trending-news/new-york-awards-9-million-to-strengthen-cybersecurity-at-153-water-systems</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/new-york-awards-9-million-to-strengthen-cybersecurity-at-153-water-systems</guid>
+      <description>The grants will help local governments assess and improve cyber defenses amid a multistate campaign targeting water and wastewater infrastructure. The post New York Awards $9 Million to Strengthen Cybersecurity at 153 Water Systems appeared first on SecurityWeek .</description>
+      <dc:creator>SecurityWeek</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 01:54:00 GMT</pubDate>
+        <category>cybersecurity</category>
+        <category>securityweek</category>
+      <category>Cybersecurity</category>
+      <source url="https://www.securityweek.com/new-york-awards-9-million-to-strengthen-cybersecurity-at-153-water-systems/">SecurityWeek</source>
+    </item>
+    <item>
+      <title>Hotel Wi-Fi attacks use custom malware to breach Microsoft 365 accounts</title>
+      <link>https://www.krynntools.online/trending-news/hotel-wi-fi-attacks-use-custom-malware-to-breach-microsoft-365-accounts</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/hotel-wi-fi-attacks-use-custom-malware-to-breach-microsoft-365-accounts</guid>
+      <description>Microsoft has linked a global campaign targeting hospitality Wi-Fi networks to the Russian threat actor Midnight Blizzard, also known as APT29. [...]</description>
+      <dc:creator>BleepingComputer</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 00:17:15 GMT</pubDate>
+        <category>cybersecurity</category>
+        <category>bleepingcomputer</category>
+      <category>Cybersecurity</category>
+      <source url="https://www.bleepingcomputer.com/news/security/hotel-wi-fi-attacks-use-custom-malware-to-breach-microsoft-365-accounts/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>The studio behind Pokémon struggles to find its voice in Beast of Reincarnation</title>
+      <link>https://www.krynntools.online/trending-news/the-studio-behind-pokmon-struggles-to-find-its-voice-in-beast-of-reincarnation</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/the-studio-behind-pokmon-struggles-to-find-its-voice-in-beast-of-reincarnation</guid>
+      <description>You have to imagine that the team at Game Freak is bursting with ideas. The studio puts out new mainline Pokémon adventures with a machinelike precision. But every so often it launches a curious experiment, whether it&apos;s an action title about a militarized elephant or turning horse races into a card </description>
+      <dc:creator>The Verge</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 00:00:00 GMT</pubDate>
+        <category>technology</category>
+        <category>the-verge</category>
+      <category>Technology</category>
+      <source url="https://www.theverge.com/entertainment/974505/beast-of-reincarnation-review-ps5-xbox">The Verge</source>
+    </item>
+    <item>
+      <title>New Pass-ta-key attacks let malware hijack Google-synced passkeys</title>
+      <link>https://www.krynntools.online/trending-news/new-pass-ta-key-attacks-let-malware-hijack-google-synced-passkeys</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/new-pass-ta-key-attacks-let-malware-hijack-google-synced-passkeys</guid>
+      <description>Security researchers have discovered three attacks that allow malware on already-compromised Windows devices to abuse Google Password Manager&apos;s synced passkeys to take over accounts, bypass user verification, and extract passkey private keys. [...]</description>
+      <dc:creator>BleepingComputer</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 23:58:01 GMT</pubDate>
+        <category>cybersecurity</category>
+        <category>bleepingcomputer</category>
+      <category>Cybersecurity</category>
+      <source url="https://www.bleepingcomputer.com/news/security/new-pass-ta-key-attacks-let-malware-hijack-google-synced-passkeys/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>There Will Come Soft Rains (1950) [pdf]</title>
+      <link>https://www.krynntools.online/trending-news/there-will-come-soft-rains-1950-pdf</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/there-will-come-soft-rains-1950-pdf</guid>
+      <description>Article URL: https://users.wpi.edu/~zrbutzke/Docs/BradburyStories(1).pdf Comments URL: https://news.ycombinator.com/item?id=49162653 Points: 50 # Comments: 19</description>
+      <dc:creator>Hacker News</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 23:24:53 GMT</pubDate>
+        <category>open source</category>
+        <category>hacker-news</category>
+      <category>Open Source</category>
+      <source url="https://users.wpi.edu/~zrbutzke/Docs/BradburyStories(1).pdf">Hacker News</source>
+    </item>
+    <item>
+      <title>After killer quarter, Palantir CEO Alex Karp calls AI industry ‘Marxist’</title>
+      <link>https://www.krynntools.online/trending-news/after-killer-quarter-palantir-ceo-alex-karp-calls-ai-industry-marxist</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/after-killer-quarter-palantir-ceo-alex-karp-calls-ai-industry-marxist</guid>
+      <description>After a quarter that delivered $1 billion in profit, Palantir CEO Alex Karp on Monday once again warned that AI frontier labs are too untrustworthy for enterprises.</description>
       <dc:creator>TechCrunch</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:30:52 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 23:19:50 GMT</pubDate>
         <category>technology</category>
         <category>techcrunch</category>
       <category>Technology</category>
-      <source url="https://techcrunch.com/2026/07/30/ftc-sues-hims-hers-for-allegedly-sharing-patients-medical-data-with-advertisers-meta-and-snap/">TechCrunch</source>
+      <source url="https://techcrunch.com/2026/08/03/after-killer-quarter-palantir-ceo-alex-karp-calls-ai-industry-marxist/">TechCrunch</source>
     </item>
     <item>
-      <title>DOGE Veterans Are Landing Big Jobs at Prediction Markets</title>
-      <link>https://www.krynntools.online/trending-news/doge-veterans-are-landing-big-jobs-at-prediction-markets</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/doge-veterans-are-landing-big-jobs-at-prediction-markets</guid>
-      <description>Polymarket and Novig have both recently brought ex-DOGE affiliates onboard as scrutiny of the industry intensifies.</description>
+      <title>Did an AI Music App Just Snitch on the Song of the Summer?</title>
+      <link>https://www.krynntools.online/trending-news/did-an-ai-music-app-just-snitch-on-the-song-of-the-summer</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/did-an-ai-music-app-just-snitch-on-the-song-of-the-summer</guid>
+      <description>Fenix Flexin’s hit song “Rubberz” has hip-hop fans arguing over whether it was generated by AI. Some say they have proof it’s machine-made, but will anyone care?</description>
       <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:20:16 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 22:27:46 GMT</pubDate>
         <category>technology</category>
         <category>wired</category>
       <category>Technology</category>
-      <source url="https://www.wired.com/story/doge-veterans-are-landing-big-jobs-at-prediction-markets/">WIRED</source>
+      <source url="https://www.wired.com/story/ai-music-app-treblo-just-snitched-on-rubberz-song-of-the-summer/">WIRED</source>
     </item>
     <item>
-      <title>Zoox clears final federal hurdle to launch paid robotaxi service</title>
-      <link>https://www.krynntools.online/trending-news/zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service</guid>
-      <description>Federal safety regulators have given Zoox a temporary exemption that will allow the Amazon-owned autonomous vehicle technology company to charge customers for rides in its custom-built robotaxi.</description>
+      <title>US company’s AI lets Ukraine’s cheap kamikaze drones track targets on their own</title>
+      <link>https://www.krynntools.online/trending-news/us-companys-ai-lets-ukraines-cheap-kamikaze-drones-track-targets-on-their-own</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/us-companys-ai-lets-ukraines-cheap-kamikaze-drones-track-targets-on-their-own</guid>
+      <description>$100 million deal gives 50,000 Ukrainian drones US-developed AI capabilities.</description>
+      <dc:creator>Ars Technica</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 22:11:39 GMT</pubDate>
+        <category>technology</category>
+        <category>ars-technica</category>
+      <category>Technology</category>
+      <source url="https://arstechnica.com/ai/2026/08/ukraines-drones-get-ai-upgrades-for-kamikaze-strikes-future-swarm-attacks/">Ars Technica</source>
+    </item>
+    <item>
+      <title>Snap CEO sidesteps Specs preorder questions on Q2 earnings call</title>
+      <link>https://www.krynntools.online/trending-news/snap-ceo-sidesteps-specs-preorder-questions-on-q2-earnings-call</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/snap-ceo-sidesteps-specs-preorder-questions-on-q2-earnings-call</guid>
+      <description>When asked about product-market fit, Spiegel said he believes mass-market consumer adoption won&apos;t occur until the end of the decade.</description>
       <dc:creator>TechCrunch</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:09:03 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 22:10:58 GMT</pubDate>
         <category>technology</category>
         <category>techcrunch</category>
       <category>Technology</category>
-      <source url="https://techcrunch.com/2026/07/30/zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service/">TechCrunch</source>
+      <source url="https://techcrunch.com/2026/08/03/snap-ceo-sidesteps-specs-pre-order-questions-on-q2-earnings-call/">TechCrunch</source>
     </item>
     <item>
-      <title>RFC 8890 – The Internet is for End Users (2020)</title>
-      <link>https://www.krynntools.online/trending-news/rfc-8890-the-internet-is-for-end-users-2020</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/rfc-8890-the-internet-is-for-end-users-2020</guid>
-      <description>Article URL: https://mnot.net/blog/2020/for_the_users Comments URL: https://news.ycombinator.com/item?id=49109474 Points: 7 # Comments: 1</description>
+      <title>Windows XP 2002 for the Itanium: Unbridled rage</title>
+      <link>https://www.krynntools.online/trending-news/windows-xp-2002-for-the-itanium-unbridled-rage</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/windows-xp-2002-for-the-itanium-unbridled-rage</guid>
+      <description>Article URL: https://virtuallyfun.com/2026/08/03/windows-xp-2002-for-the-itanium-unbridled-rage/ Comments URL: https://news.ycombinator.com/item?id=49162086 Points: 64 # Comments: 32</description>
       <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:07:53 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 22:04:49 GMT</pubDate>
         <category>open source</category>
         <category>hacker-news</category>
       <category>Open Source</category>
-      <source url="https://mnot.net/blog/2020/for_the_users">Hacker News</source>
+      <source url="https://virtuallyfun.com/2026/08/03/windows-xp-2002-for-the-itanium-unbridled-rage/">Hacker News</source>
     </item>
     <item>
-      <title>&apos;VPNs are lawful technical tools,&apos; says EU Court in landmark copyright ruling</title>
-      <link>https://www.krynntools.online/trending-news/vpns-are-lawful-technical-tools-says-eu-court-in-landmark-copyright-ruling</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/vpns-are-lawful-technical-tools-says-eu-court-in-landmark-copyright-ruling</guid>
-      <description>Article URL: https://remysharp.com/links/2026-07-23-35890312 Comments URL: https://news.ycombinator.com/item?id=49109440 Points: 19 # Comments: 0</description>
+      <title>ZX Spectrum System Tour: Text Mode</title>
+      <link>https://www.krynntools.online/trending-news/zx-spectrum-system-tour-text-mode</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/zx-spectrum-system-tour-text-mode</guid>
+      <description>Article URL: https://bumbershootsoft.wordpress.com/2026/05/30/zx-spectrum-system-tour-text-mode/ Comments URL: https://news.ycombinator.com/item?id=49161801 Points: 25 # Comments: 0</description>
       <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:03:27 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 21:39:12 GMT</pubDate>
         <category>open source</category>
         <category>hacker-news</category>
       <category>Open Source</category>
-      <source url="https://remysharp.com/links/2026-07-23-35890312">Hacker News</source>
+      <source url="https://bumbershootsoft.wordpress.com/2026/05/30/zx-spectrum-system-tour-text-mode/">Hacker News</source>
     </item>
     <item>
-      <title>Spotify adds a running mode to its app</title>
-      <link>https://www.krynntools.online/trending-news/spotify-adds-a-running-mode-to-its-app</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/spotify-adds-a-running-mode-to-its-app</guid>
-      <description>Running Mode will be available to Premium users on iOS in select countries</description>
-      <dc:creator>TechCrunch</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:00:00 GMT</pubDate>
-        <category>technology</category>
-        <category>techcrunch</category>
-      <category>Technology</category>
-      <source url="https://techcrunch.com/2026/07/30/spotify-adds-a-running-mode-to-its-app/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Inforcer raises $50M to help prepare smaller businesses for a new world of AI and security risks</title>
-      <link>https://www.krynntools.online/trending-news/inforcer-raises-50m-to-help-prepare-smaller-businesses-for-a-new-world-of-ai-and</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/inforcer-raises-50m-to-help-prepare-smaller-businesses-for-a-new-world-of-ai-and</guid>
-      <description>London-based Inforcer just closed a $50 million Series C round led by Insight Partners.</description>
-      <dc:creator>TechCrunch</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:00:00 GMT</pubDate>
-        <category>technology</category>
-        <category>techcrunch</category>
-      <category>Technology</category>
-      <source url="https://techcrunch.com/2026/07/30/inforcer-raises-50m-to-help-prepare-smbs-for-a-new-world-of-ai-and-security-risks/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Dili raises $21.7M to bring AI compliance to the infrastructure boom</title>
-      <link>https://www.krynntools.online/trending-news/dili-raises-217m-to-bring-ai-compliance-to-the-infrastructure-boom</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/dili-raises-217m-to-bring-ai-compliance-to-the-infrastructure-boom</guid>
-      <description>The Series A was led by Khosla Ventures, with participation from Allianz, Rebel Fund, Brick and Mortar Ventures’ Darren Bechtel, and Y Combinator’s Garry Tan.</description>
-      <dc:creator>TechCrunch</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:00:00 GMT</pubDate>
-        <category>technology</category>
-        <category>techcrunch</category>
-      <category>Technology</category>
-      <source url="https://techcrunch.com/2026/07/30/dili-raises-15-million-to-bring-ai-compliance-to-the-infrastructure-boom/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Spotify Running Mode helps match tunes to tempo</title>
-      <link>https://www.krynntools.online/trending-news/spotify-running-mode-helps-match-tunes-to-tempo</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/spotify-running-mode-helps-match-tunes-to-tempo</guid>
-      <description>Spotify has introduced a new Running Mode feature that makes it easier to curate playlists around your workout goals, music tastes, and desired beats per minute (BPM). The aim is to help you &quot;spend less time hunting for the right music and more time moving,&quot; according to Spotify&apos;s announcement, prov</description>
+      <title>Your Fitbit data can now connect directly to Apple Health</title>
+      <link>https://www.krynntools.online/trending-news/your-fitbit-data-can-now-connect-directly-to-apple-health</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/your-fitbit-data-can-now-connect-directly-to-apple-health</guid>
+      <description>Google is rolling out an update that will finally allow you to connect your Fitbit workouts, steps, vitals, and other data to Apple Health, as reported earlier by 9to5Mac. With Google Health&apos;s 5.05 update, you can now tap your profile icon, select &quot;Partner apps,&quot; and choose Apple Health to link your</description>
       <dc:creator>The Verge</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:00:00 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 21:24:23 GMT</pubDate>
         <category>technology</category>
         <category>the-verge</category>
       <category>Technology</category>
-      <source url="https://www.theverge.com/entertainment/973002/spotify-running-mode-launch-bpm-playlists">The Verge</source>
+      <source url="https://www.theverge.com/gadgets/974778/google-health-fitbit-data-apple-health-syncing">The Verge</source>
     </item>
     <item>
-      <title>Cantina Emerges From Stealth With $8 Million in Funding</title>
-      <link>https://www.krynntools.online/trending-news/cantina-emerges-from-stealth-with-8-million-in-funding</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/cantina-emerges-from-stealth-with-8-million-in-funding</guid>
-      <description>The startup’s community-powered agentic security platform helps proactively identify, prioritize, and remediate vulnerabilities. The post Cantina Emerges From Stealth With $8 Million in Funding appeared first on SecurityWeek .</description>
-      <dc:creator>SecurityWeek</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 13:00:00 GMT</pubDate>
-        <category>cybersecurity</category>
-        <category>securityweek</category>
-      <category>Cybersecurity</category>
-      <source url="https://www.securityweek.com/cantina-emerges-from-stealth-with-8-million-in-funding/">SecurityWeek</source>
-    </item>
-    <item>
-      <title>Why Is Everyone Trying to Build a Solid-State Battery?</title>
-      <link>https://www.krynntools.online/trending-news/why-is-everyone-trying-to-build-a-solid-state-battery</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/why-is-everyone-trying-to-build-a-solid-state-battery</guid>
-      <description>Article URL: https://www.construction-physics.com/p/why-is-everyone-trying-to-build-a Comments URL: https://news.ycombinator.com/item?id=49109193 Points: 5 # Comments: 1</description>
+      <title>LLMs reward expertise</title>
+      <link>https://www.krynntools.online/trending-news/llms-reward-expertise</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/llms-reward-expertise</guid>
+      <description>Article URL: https://www.seangoedecke.com/llms-reward-expertise/ Comments URL: https://news.ycombinator.com/item?id=49161518 Points: 537 # Comments: 236</description>
       <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:38:51 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 21:13:53 GMT</pubDate>
         <category>open source</category>
         <category>hacker-news</category>
       <category>Open Source</category>
-      <source url="https://www.construction-physics.com/p/why-is-everyone-trying-to-build-a">Hacker News</source>
+      <source url="https://www.seangoedecke.com/llms-reward-expertise/">Hacker News</source>
     </item>
     <item>
-      <title>OpenJDK Interim Policy on Generative AI</title>
-      <link>https://www.krynntools.online/trending-news/openjdk-interim-policy-on-generative-ai</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/openjdk-interim-policy-on-generative-ai</guid>
-      <description>Article URL: https://openjdk.org/legal/ai Comments URL: https://news.ycombinator.com/item?id=49109165 Points: 29 # Comments: 13</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:36:38 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://openjdk.org/legal/ai">Hacker News</source>
-    </item>
-    <item>
-      <title>Amazon’s short story collections are one of the best reasons to own a Kindle</title>
-      <link>https://www.krynntools.online/trending-news/amazons-short-story-collections-are-one-of-the-best-reasons-to-own-a-kindle</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/amazons-short-story-collections-are-one-of-the-best-reasons-to-own-a-kindle</guid>
-      <description>Over the last few years, I&apos;ve gradually shifted away from ebooks. It&apos;s been part of a general return to physical media, an attempt to create a deeper sense of ownership over the art I love and collect. A Kindle is obviously more convenient than a paperback: It&apos;s tiny, holds a huge library, and you c</description>
+      <title>Samsung’s discounted smart monitor is $349.99, its lowest price yet</title>
+      <link>https://www.krynntools.online/trending-news/samsungs-discounted-smart-monitor-is-34999-its-lowest-price-yet</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/samsungs-discounted-smart-monitor-is-34999-its-lowest-price-yet</guid>
+      <description>Samsung makes a variety of TVs and computer monitors, but if want both and you’re limited on space, you might want to consider the M80F. This capable 32-inch 4K panel combines features commonly found on both types of screens, and Amazon and B&amp;H Photo both have it discounted to $349.99, where it’s us</description>
       <dc:creator>The Verge</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:30:00 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 21:13:38 GMT</pubDate>
         <category>technology</category>
         <category>the-verge</category>
       <category>Technology</category>
-      <source url="https://www.theverge.com/tech/972612/amazons-kindle-short-stories">The Verge</source>
+      <source url="https://www.theverge.com/gadgets/974583/samsungs-m80f-smart-monitor-deal-sale">The Verge</source>
     </item>
     <item>
-      <title>Onyx Security Raises $113 Million to Control AI Agents in the Enterprise</title>
-      <link>https://www.krynntools.online/trending-news/onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise</guid>
-      <description>The Series B funding round brings the total raised by Onyx Security to $153 million. The post Onyx Security Raises $113 Million to Control AI Agents in the Enterprise appeared first on SecurityWeek .</description>
-      <dc:creator>SecurityWeek</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:29:03 GMT</pubDate>
+      <title>Research roundup: 6 cool science stories we almost missed</title>
+      <link>https://www.krynntools.online/trending-news/research-roundup-6-cool-science-stories-we-almost-missed</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/research-roundup-6-cool-science-stories-we-almost-missed</guid>
+      <description>Also: Cyborg diving suits for cockroaches, why sleepy sperm whales blow bubbles, Betelgeuse&apos;s companion star.</description>
+      <dc:creator>Ars Technica</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 20:13:37 GMT</pubDate>
+        <category>technology</category>
+        <category>ars-technica</category>
+      <category>Technology</category>
+      <source url="https://arstechnica.com/science/2026/08/research-roundup-6-cool-science-stories-we-almost-missed-5/">Ars Technica</source>
+    </item>
+    <item>
+      <title>New DOUBLECUP ClickFix service hides malware in browser cache images</title>
+      <link>https://www.krynntools.online/trending-news/new-doublecup-clickfix-service-hides-malware-in-browser-cache-images</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/new-doublecup-clickfix-service-hides-malware-in-browser-cache-images</guid>
+      <description>A new Russian loader-as-a-service named DOUBLECUP uses ClickFix attacks to hide malicious code in PNG images cached by victims&apos; browsers, ultimately delivering CountLoader to Windows and macOS devices and a new remote access trojan named DeviceManager to Windows systems. [...]</description>
+      <dc:creator>BleepingComputer</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 20:01:22 GMT</pubDate>
         <category>cybersecurity</category>
-        <category>securityweek</category>
+        <category>bleepingcomputer</category>
       <category>Cybersecurity</category>
-      <source url="https://www.securityweek.com/onyx-security-raises-113-million-to-control-ai-agents-in-the-enterprise/">SecurityWeek</source>
+      <source url="https://www.bleepingcomputer.com/news/security/new-doublecup-clickfix-service-hides-malware-in-browser-cache-images/">BleepingComputer</source>
     </item>
     <item>
-      <title>Why Don&apos;t People Use Formal Methods?</title>
-      <link>https://www.krynntools.online/trending-news/why-dont-people-use-formal-methods</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/why-dont-people-use-formal-methods</guid>
-      <description>Article URL: https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/ Comments URL: https://news.ycombinator.com/item?id=49109026 Points: 13 # Comments: 4</description>
+      <title>AWS is helping vibe-coding startup Superblocks, and the implications are big</title>
+      <link>https://www.krynntools.online/trending-news/aws-is-helping-vibe-coding-startup-superblocks-and-the-implications-are-big</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/aws-is-helping-vibe-coding-startup-superblocks-and-the-implications-are-big</guid>
+      <description>AWS now allows vibe-coding tool Superblocks to be embedded into the private clouds of AWS customers. It&apos;s another step toward decoupling apps from models.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 20:00:00 GMT</pubDate>
+        <category>technology</category>
+        <category>techcrunch</category>
+      <category>Technology</category>
+      <source url="https://techcrunch.com/2026/08/03/aws-is-helping-vibe-coding-startup-superblocks-and-the-implications-are-big/">TechCrunch</source>
+    </item>
+    <item>
+      <title>The SpaceX Falcon Lunar Crash Is a Warning for Moon Bases</title>
+      <link>https://www.krynntools.online/trending-news/the-spacex-falcon-lunar-crash-is-a-warning-for-moon-bases</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/the-spacex-falcon-lunar-crash-is-a-warning-for-moon-bases</guid>
+      <description>The risk of more debris hitting the moon is on the rise as the space race heats up.</description>
+      <dc:creator>WIRED</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 19:58:23 GMT</pubDate>
+        <category>technology</category>
+        <category>wired</category>
+      <category>Technology</category>
+      <source url="https://www.wired.com/story/spacex-falcon-moon-crash-warning-for-lunar-bases/">WIRED</source>
+    </item>
+    <item>
+      <title>Who’s legally to blame for Anthropic and OpenAI’s autonomous AI hacks? It’s complicated</title>
+      <link>https://www.krynntools.online/trending-news/whos-legally-to-blame-for-anthropic-and-openais-autonomous-ai-hacks-its-complica</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/whos-legally-to-blame-for-anthropic-and-openais-autonomous-ai-hacks-its-complica</guid>
+      <description>OpenAI and Anthropic admitted that their unreleased AI models escaped their sandboxes and hacked several companies in unprecedented cyberattacks. Who is legally to blame? Should prosecutors charge the two AI frontier labs? Can victims sue them? We spoke to lawyers who specialize in computer hacking </description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 19:45:35 GMT</pubDate>
+        <category>technology</category>
+        <category>techcrunch</category>
+      <category>Technology</category>
+      <source url="https://techcrunch.com/2026/08/03/whos-legally-to-blame-for-anthropic-and-openais-autonomous-ai-hacks-its-complicated/">TechCrunch</source>
+    </item>
+    <item>
+      <title>The Dunning-Kruger effect may just be a data artefact (2020)</title>
+      <link>https://www.krynntools.online/trending-news/the-dunning-kruger-effect-may-just-be-a-data-artefact-2020</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/the-dunning-kruger-effect-may-just-be-a-data-artefact-2020</guid>
+      <description>Article URL: https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real Comments URL: https://news.ycombinator.com/item?id=49160437 Points: 130 # Comments: 144</description>
       <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:21:34 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 19:39:34 GMT</pubDate>
         <category>open source</category>
         <category>hacker-news</category>
       <category>Open Source</category>
-      <source url="https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/">Hacker News</source>
+      <source url="https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real">Hacker News</source>
     </item>
     <item>
-      <title>‘DangleGeddon’: AI Could Weaponize Forgotten DNS Records at Global Scale</title>
-      <link>https://www.krynntools.online/trending-news/danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale</guid>
-      <description>Researchers warn that AI could turn dangling DNS takeovers into a nation-state weapon capable of disrupting governments, banks and global supply chains. The post ‘DangleGeddon’: AI Could Weaponize Forgotten DNS Records at Global Scale appeared first on SecurityWeek .</description>
-      <dc:creator>SecurityWeek</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:15:24 GMT</pubDate>
+      <title>Design Arena creators raise $7.9 million to bring taste to AI models</title>
+      <link>https://www.krynntools.online/trending-news/design-arena-creators-raise-79-million-to-bring-taste-to-ai-models</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/design-arena-creators-raise-79-million-to-bring-taste-to-ai-models</guid>
+      <description>Design Arena is used by 5.3 million people around the world, providing critical human evaluations to frontier labs.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 19:28:57 GMT</pubDate>
+        <category>technology</category>
+        <category>techcrunch</category>
+      <category>Technology</category>
+      <source url="https://techcrunch.com/2026/08/03/designarena-creators-raise-7-9-million-to-bring-taste-to-ai-models/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Fake Roblox Xeno script launcher pushes infostealer, RAT malware</title>
+      <link>https://www.krynntools.online/trending-news/fake-roblox-xeno-script-launcher-pushes-infostealer-rat-malware</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/fake-roblox-xeno-script-launcher-pushes-infostealer-rat-malware</guid>
+      <description>Fake Xeno Executor installers are infecting unsuspecting Roblox players with malware that provides remote access and steals sensitive information. [...]</description>
+      <dc:creator>BleepingComputer</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 19:25:10 GMT</pubDate>
         <category>cybersecurity</category>
-        <category>securityweek</category>
+        <category>bleepingcomputer</category>
       <category>Cybersecurity</category>
-      <source url="https://www.securityweek.com/danglegeddon-ai-could-weaponize-forgotten-dns-records-at-global-scale/">SecurityWeek</source>
+      <source url="https://www.bleepingcomputer.com/news/security/fake-roblox-xeno-script-launcher-pushes-infostealer-rat-malware/">BleepingComputer</source>
     </item>
     <item>
-      <title>How Old Is Ann?</title>
-      <link>https://www.krynntools.online/trending-news/how-old-is-ann</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/how-old-is-ann</guid>
-      <description>Article URL: https://quuxplusone.github.io/blog/2026/07/29/how-old-is-ann/ Comments URL: https://news.ycombinator.com/item?id=49108971 Points: 8 # Comments: 2</description>
+      <title>Lego deploys Hubble Space Telescope as detailed desktop model</title>
+      <link>https://www.krynntools.online/trending-news/lego-deploys-hubble-space-telescope-as-detailed-desktop-model</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/lego-deploys-hubble-space-telescope-as-detailed-desktop-model</guid>
+      <description>The orbiting observatory in minifigure scale.</description>
+      <dc:creator>Ars Technica</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 19:21:16 GMT</pubDate>
+        <category>technology</category>
+        <category>ars-technica</category>
+      <category>Technology</category>
+      <source url="https://arstechnica.com/space/2026/08/lego-deploys-hubble-space-telescope-as-detailed-desktop-model/">Ars Technica</source>
+    </item>
+    <item>
+      <title>Influencers draw backlash for attending OpenAI’s first luxury trip</title>
+      <link>https://www.krynntools.online/trending-news/influencers-draw-backlash-for-attending-openais-first-luxury-trip</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/influencers-draw-backlash-for-attending-openais-first-luxury-trip</guid>
+      <description>OpenAI’s first-ever influencer brand trip is sparking online backlash as tensions over the use of AI continue.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 19:09:56 GMT</pubDate>
+        <category>technology</category>
+        <category>techcrunch</category>
+      <category>Technology</category>
+      <source url="https://techcrunch.com/2026/08/03/influencers-draw-backlash-for-attending-openais-first-luxury-trip/">TechCrunch</source>
+    </item>
+    <item>
+      <title>An AI-supervised remote exam went so badly that 58,000 students must retake it</title>
+      <link>https://www.krynntools.online/trending-news/an-ai-supervised-remote-exam-went-so-badly-that-58000-students-must-retake-it</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/an-ai-supervised-remote-exam-went-so-badly-that-58000-students-must-retake-it</guid>
+      <description>Top scores increased by 5x.</description>
+      <dc:creator>Ars Technica</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 19:00:50 GMT</pubDate>
+        <category>technology</category>
+        <category>ars-technica</category>
+      <category>Technology</category>
+      <source url="https://arstechnica.com/culture/2026/08/an-ai-supervised-remote-exam-went-so-badly-that-58000-students-must-retake-it/">Ars Technica</source>
+    </item>
+    <item>
+      <title>KisakCOD – Open-source reimplementation of Call of Duty 4 Multiplayer</title>
+      <link>https://www.krynntools.online/trending-news/kisakcod-open-source-reimplementation-of-call-of-duty-4-multiplayer</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/kisakcod-open-source-reimplementation-of-call-of-duty-4-multiplayer</guid>
+      <description>Article URL: https://github.com/SwagSoftware/KisakCOD Comments URL: https://news.ycombinator.com/item?id=49159970 Points: 49 # Comments: 4</description>
       <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:14:23 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 18:58:00 GMT</pubDate>
         <category>open source</category>
         <category>hacker-news</category>
       <category>Open Source</category>
-      <source url="https://quuxplusone.github.io/blog/2026/07/29/how-old-is-ann/">Hacker News</source>
+      <source url="https://github.com/SwagSoftware/KisakCOD">Hacker News</source>
     </item>
     <item>
-      <title>What it means for an API to be RESTful</title>
-      <link>https://www.krynntools.online/trending-news/what-it-means-for-an-api-to-be-restful</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/what-it-means-for-an-api-to-be-restful</guid>
-      <description>Article URL: https://en.andros.dev/blog/9761fd2e/what-it-means-for-an-api-to-be-restful/ Comments URL: https://news.ycombinator.com/item?id=49108966 Points: 10 # Comments: 5</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:13:46 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://en.andros.dev/blog/9761fd2e/what-it-means-for-an-api-to-be-restful/">Hacker News</source>
+      <title>Apple challenges UK government’s latest demand for iCloud backdoor: report</title>
+      <link>https://www.krynntools.online/trending-news/apple-challenges-uk-governments-latest-demand-for-icloud-backdoor-report</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/apple-challenges-uk-governments-latest-demand-for-icloud-backdoor-report</guid>
+      <description>Apple has appealed a new legal demand by the U.K. government, which critics say could threaten the privacy rights of users all over the world.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 18:54:09 GMT</pubDate>
+        <category>technology</category>
+        <category>techcrunch</category>
+      <category>Technology</category>
+      <source url="https://techcrunch.com/2026/08/03/apple-challenges-uk-governments-latest-demand-for-icloud-backdoor-report/">TechCrunch</source>
     </item>
     <item>
-      <title>CosmosEscape: Taking over Every Database in Azure Cosmos DB</title>
-      <link>https://www.krynntools.online/trending-news/cosmosescape-taking-over-every-database-in-azure-cosmos-db</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/cosmosescape-taking-over-every-database-in-azure-cosmos-db</guid>
-      <description>Article URL: https://www.wiz.io/blog/cosmosescape-taking-over-every-database-in-azure-cosmos-db Comments URL: https://news.ycombinator.com/item?id=49108963 Points: 7 # Comments: 1</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:13:42 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://www.wiz.io/blog/cosmosescape-taking-over-every-database-in-azure-cosmos-db">Hacker News</source>
+      <title>18 Malicious npm Packages Deliver Cross-Platform RAT to Alibaba Tool Users</title>
+      <link>https://www.krynntools.online/trending-news/18-malicious-npm-packages-deliver-cross-platform-rat-to-alibaba-tool-users</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/18-malicious-npm-packages-deliver-cross-platform-rat-to-alibaba-tool-users</guid>
+      <description>Cybersecurity researchers have discovered a new set of malicious npm packages that target users of Alibaba developer tools with a cross-platform remote access trojan (RAT) as part of a sophisticated, targeted software supply chain attack targeting Chinese-speaking environments. One of the packages i</description>
+      <dc:creator>The Hacker News</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 18:43:53 GMT</pubDate>
+        <category>cybersecurity</category>
+        <category>the-hacker-news</category>
+      <category>Cybersecurity</category>
+      <source url="https://thehackernews.com/2026/08/18-malicious-npm-packages-deliver-cross.html">The Hacker News</source>
     </item>
     <item>
-      <title>The Download: tricking LLMs, and reviving geothermal plants</title>
-      <link>https://www.krynntools.online/trending-news/the-download-tricking-llms-and-reviving-geothermal-plants</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/the-download-tricking-llms-and-reviving-geothermal-plants</guid>
-      <description>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A fundamental flaw leaves LLMs strikingly vulnerable to attack It is impossible to make large language models fully secure against hacks because of a fundamental </description>
+      <title>Apple finally fixed Siri. So why does it feel anticlimactic?</title>
+      <link>https://www.krynntools.online/trending-news/apple-finally-fixed-siri-so-why-does-it-feel-anticlimactic</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/apple-finally-fixed-siri-so-why-does-it-feel-anticlimactic</guid>
+      <description>Apple’s long-awaited AI overhaul finally makes Siri the assistant it was always supposed to be. Yet it arrives at a moment when simply being a capable AI assistant no longer feels revolutionary.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 18:43:43 GMT</pubDate>
+        <category>technology</category>
+        <category>techcrunch</category>
+      <category>Technology</category>
+      <source url="https://techcrunch.com/2026/08/03/apple-finally-fixed-siri-so-why-does-it-feel-anticlimactic/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Trump’s AI protectionism has come for robotics</title>
+      <link>https://www.krynntools.online/trending-news/trumps-ai-protectionism-has-come-for-robotics</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/trumps-ai-protectionism-has-come-for-robotics</guid>
+      <description>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Humanoid robots usually elicit more cringe than awe: They stumble, kick children, and despite advances are still worse at using their hands than my toddler. It’s </description>
       <dc:creator>MIT Technology Review</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:10:00 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 18:43:30 GMT</pubDate>
         <category>ai</category>
         <category>mit-technology-review</category>
       <category>AI</category>
-      <source url="https://www.technologyreview.com/2026/07/30/1140936/the-download-tricking-llms-reviving-geothermal/">MIT Technology Review</source>
+      <source url="https://www.technologyreview.com/2026/08/03/1141056/trumps-ai-protectionism-has-come-for-robotics/">MIT Technology Review</source>
     </item>
     <item>
-      <title>Mbodi AI (YC P25) Is Hiring Robotics/Research Engineers</title>
-      <link>https://www.krynntools.online/trending-news/mbodi-ai-yc-p25-is-hiring-roboticsresearch-engineers</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/mbodi-ai-yc-p25-is-hiring-roboticsresearch-engineers</guid>
-      <description>Article URL: https://www.ycombinator.com/companies/mbodi-ai/jobs Comments URL: https://news.ycombinator.com/item?id=49108840 Points: 0 # Comments: 0</description>
+      <title>ZX Spectrum System Tour: Sound</title>
+      <link>https://www.krynntools.online/trending-news/zx-spectrum-system-tour-sound</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/zx-spectrum-system-tour-sound</guid>
+      <description>Article URL: https://bumbershootsoft.wordpress.com/2026/08/01/zx-spectrum-system-tour-sound/ Comments URL: https://news.ycombinator.com/item?id=49159676 Points: 33 # Comments: 8</description>
       <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:01:05 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 18:32:06 GMT</pubDate>
         <category>open source</category>
         <category>hacker-news</category>
       <category>Open Source</category>
-      <source url="https://www.ycombinator.com/companies/mbodi-ai/jobs">Hacker News</source>
+      <source url="https://bumbershootsoft.wordpress.com/2026/08/01/zx-spectrum-system-tour-sound/">Hacker News</source>
     </item>
     <item>
-      <title>Best Vacuum Cleaners (2026): Cordless Vacuums, Robot Vacuums, Dysons</title>
-      <link>https://www.krynntools.online/trending-news/best-vacuum-cleaners-2026-cordless-vacuums-robot-vacuums-dysons</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/best-vacuum-cleaners-2026-cordless-vacuums-robot-vacuums-dysons</guid>
-      <description>Looking for all our top recommended vacuums? Here are our favorites in every category, from cordless models to robot vacs.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:01:00 GMT</pubDate>
+      <title>Outernet turns your saved posts into real-world adventures</title>
+      <link>https://www.krynntools.online/trending-news/outernet-turns-your-saved-posts-into-real-world-adventures</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/outernet-turns-your-saved-posts-into-real-world-adventures</guid>
+      <description>Founded by the creators of viral offline events like San Francisco’s citywide scavenger hunt Pursuit, Outernet&apos;s app helps users save places and events they discover online, then nudges them to actually go.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 18:00:24 GMT</pubDate>
         <category>technology</category>
-        <category>wired</category>
+        <category>techcrunch</category>
       <category>Technology</category>
-      <source url="https://www.wired.com/gallery/the-best-vacuum-cleaner/">WIRED</source>
+      <source url="https://techcrunch.com/2026/08/03/outernet-turns-your-saved-posts-into-real-world-adventures/">TechCrunch</source>
     </item>
     <item>
-      <title>A second lens makes DJI’s Osmo Pocket 4P my new favorite video camera</title>
-      <link>https://www.krynntools.online/trending-news/a-second-lens-makes-djis-osmo-pocket-4p-my-new-favorite-video-camera</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/a-second-lens-makes-djis-osmo-pocket-4p-my-new-favorite-video-camera</guid>
-      <description>DJI&apos;s Osmo Pocket 4P is a pretty simple proposition: an Osmo Pocket 4 with a second camera lens slapped inside. But is that extra lens worth the added size, weight, and cost relative to the regular Pocket 4? And how does it compare to the only rival on the market, Insta360&apos;s dual-lens Luna Ultra? It</description>
+      <title>WhatsApp says it is fixing an issue that disabled several accounts</title>
+      <link>https://www.krynntools.online/trending-news/whatsapp-says-it-is-fixing-an-issue-that-disabled-several-accounts</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/whatsapp-says-it-is-fixing-an-issue-that-disabled-several-accounts</guid>
+      <description>Meta says it’s restoring access to WhatsApp accounts that were mistakenly flagged and placed “under review” after users reported being unexpectedly locked out of the messaging app.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 17:46:01 GMT</pubDate>
+        <category>technology</category>
+        <category>techcrunch</category>
+      <category>Technology</category>
+      <source url="https://techcrunch.com/2026/08/03/whatsapp-says-it-is-is-fixing-an-issue-that-disabled-several-accounts/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Europe’s AI labeling and transparency rules are now in effect</title>
+      <link>https://www.krynntools.online/trending-news/europes-ai-labeling-and-transparency-rules-are-now-in-effect</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/europes-ai-labeling-and-transparency-rules-are-now-in-effect</guid>
+      <description>The European Union has ushered in some additional rules that aim to make it easier for people to identify chatbots and AI deepfakes online. The new transparency obligations under the bloc&apos;s landmark AI Act came into effect on August 2nd, requiring companies to disclose when people are interacting wi</description>
       <dc:creator>The Verge</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 12:00:00 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 17:38:45 GMT</pubDate>
         <category>technology</category>
         <category>the-verge</category>
       <category>Technology</category>
-      <source url="https://www.theverge.com/gadgets/972456/dji-osmo-pocket-4p-review">The Verge</source>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/974571/eu-ai-act-transparency-labels-rules-deepfakes">The Verge</source>
     </item>
     <item>
-      <title>Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)</title>
-      <link>https://www.krynntools.online/trending-news/go-llm-sdk-for-streaming-tool-calling-ai-backends-plus-frontend-react-lib</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/go-llm-sdk-for-streaming-tool-calling-ai-backends-plus-frontend-react-lib</guid>
-      <description>Article URL: https://github.com/grafana/ai-sdk Comments URL: https://news.ycombinator.com/item?id=49108778 Points: 13 # Comments: 0</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:55:39 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://github.com/grafana/ai-sdk">Hacker News</source>
-    </item>
-    <item>
-      <title>Microsoft Copilot for Word Can Copy Hidden Prompts Into New Documents</title>
-      <link>https://www.krynntools.online/trending-news/microsoft-copilot-for-word-can-copy-hidden-prompts-into-new-documents</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/microsoft-copilot-for-word-can-copy-hidden-prompts-into-new-documents</guid>
-      <description>Hidden instructions in a Word document can make Microsoft 365 Copilot rewrite figures in a report, then copy the same instructions into the finished file. Håkon Måløy disclosed the technique on July 28, 144 days after reporting it to Microsoft. In his proof of concept, the internally generated file </description>
-      <dc:creator>The Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:54:49 GMT</pubDate>
-        <category>cybersecurity</category>
-        <category>the-hacker-news</category>
-      <category>Cybersecurity</category>
-      <source url="https://thehackernews.com/2026/07/microsoft-copilot-for-word-can-copy.html">The Hacker News</source>
-    </item>
-    <item>
-      <title>GCC steering committee announces AI policy</title>
-      <link>https://www.krynntools.online/trending-news/gcc-steering-committee-announces-ai-policy</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/gcc-steering-committee-announces-ai-policy</guid>
-      <description>Article URL: https://lwn.net/Articles/1086041/ Comments URL: https://news.ycombinator.com/item?id=49108685 Points: 23 # Comments: 5</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:45:44 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://lwn.net/Articles/1086041/">Hacker News</source>
-    </item>
-    <item>
-      <title>I made a game where you build a CPU from logic gates</title>
-      <link>https://www.krynntools.online/trending-news/i-made-a-game-where-you-build-a-cpu-from-logic-gates</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/i-made-a-game-where-you-build-a-cpu-from-logic-gates</guid>
-      <description>Article URL: https://select.supply/game/chipbuilder Comments URL: https://news.ycombinator.com/item?id=49108571 Points: 11 # Comments: 5</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:33:02 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://select.supply/game/chipbuilder">Hacker News</source>
-    </item>
-    <item>
-      <title>7 Best Shower Filters of 2026 Are WIRED-Tested and -Approved</title>
-      <link>https://www.krynntools.online/trending-news/7-best-shower-filters-of-2026-are-wired-tested-and-approved</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/7-best-shower-filters-of-2026-are-wired-tested-and-approved</guid>
-      <description>I tested leading filtered showerheads to see how well they remove total chlorine from your water.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:33:00 GMT</pubDate>
-        <category>technology</category>
-        <category>wired</category>
-      <category>Technology</category>
-      <source url="https://www.wired.com/gallery/best-shower-water-filters/">WIRED</source>
-    </item>
-    <item>
-      <title>The Network Has Become the Control Plane for AI Security</title>
-      <link>https://www.krynntools.online/trending-news/the-network-has-become-the-control-plane-for-ai-security</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/the-network-has-become-the-control-plane-for-ai-security</guid>
-      <description>Network firewalls are the workhorses of modern cybersecurity. They are trusted to protect the network, blocking malicious traffic and preventing intrusions and breaches. And for decades, network security teams have built controls around a relatively stable model: users connect to applications, appli</description>
-      <dc:creator>The Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:32:46 GMT</pubDate>
-        <category>cybersecurity</category>
-        <category>the-hacker-news</category>
-      <category>Cybersecurity</category>
-      <source url="https://thehackernews.com/2026/07/the-network-has-become-control-plane.html">The Hacker News</source>
-    </item>
-    <item>
-      <title>ChatGPT, Roblox to Fall Under Strictest EU Rules for Platforms</title>
-      <link>https://www.krynntools.online/trending-news/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms</guid>
-      <description>Article URL: https://www.bloomberg.com/news/articles/2026-07-29/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms Comments URL: https://news.ycombinator.com/item?id=49108556 Points: 8 # Comments: 0</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:30:34 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://www.bloomberg.com/news/articles/2026-07-29/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms">Hacker News</source>
-    </item>
-    <item>
-      <title>3D Pinball for Windows (1995)</title>
-      <link>https://www.krynntools.online/trending-news/3d-pinball-for-windows-1995</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/3d-pinball-for-windows-1995</guid>
-      <description>Article URL: https://98.js.org/programs/pinball/space-cadet.html Comments URL: https://news.ycombinator.com/item?id=49108485 Points: 9 # Comments: 0</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:23:12 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://98.js.org/programs/pinball/space-cadet.html">Hacker News</source>
-    </item>
-    <item>
-      <title>Semiconductor Firm Analog Devices Discloses Data Breach</title>
-      <link>https://www.krynntools.online/trending-news/semiconductor-firm-analog-devices-discloses-data-breach</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/semiconductor-firm-analog-devices-discloses-data-breach</guid>
-      <description>Hackers were detected on Analog Devices systems in June, and an investigation found that they stole files. The post Semiconductor Firm Analog Devices Discloses Data Breach appeared first on SecurityWeek .</description>
-      <dc:creator>SecurityWeek</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:16:23 GMT</pubDate>
-        <category>cybersecurity</category>
-        <category>securityweek</category>
-      <category>Cybersecurity</category>
-      <source url="https://www.securityweek.com/semiconductor-firm-analog-devices-discloses-data-breach/">SecurityWeek</source>
-    </item>
-    <item>
-      <title>4 Best Budget Smartwatch Models for Less Than $250 (2026)</title>
-      <link>https://www.krynntools.online/trending-news/4-best-budget-smartwatch-models-for-less-than-250-2026</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/4-best-budget-smartwatch-models-for-less-than-250-2026</guid>
-      <description>From fitness tracking to notifications, the best budget smartwatch can do a lot without costing a fortune.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:01:00 GMT</pubDate>
-        <category>technology</category>
-        <category>wired</category>
-      <category>Technology</category>
-      <source url="https://www.wired.com/story/best-budget-smartwatch/">WIRED</source>
-    </item>
-    <item>
-      <title>‘Spider-Man: Brand New Day’ Is a Superhero Movie for Yearners</title>
-      <link>https://www.krynntools.online/trending-news/spider-man-brand-new-day-is-a-superhero-movie-for-yearners</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/spider-man-brand-new-day-is-a-superhero-movie-for-yearners</guid>
-      <description>Peter Parker’s isolation lands especially hard in the age of AI, a loneliness crisis, and endless scrolling.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 11:00:00 GMT</pubDate>
-        <category>technology</category>
-        <category>wired</category>
-      <category>Technology</category>
-      <source url="https://www.wired.com/story/spider-man-brand-new-day-is-a-superhero-movie-for-yearners/">WIRED</source>
-    </item>
-    <item>
-      <title>Don’t Get Too Attached to Jimothy</title>
-      <link>https://www.krynntools.online/trending-news/dont-get-too-attached-to-jimothy</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/dont-get-too-attached-to-jimothy</guid>
-      <description>Urban wildlife biologists say the stumpy raccoon seems to have adapted well to his environment and spinal condition—but his internet fame presents a new threat.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:45:00 GMT</pubDate>
-        <category>technology</category>
-        <category>wired</category>
-      <category>Technology</category>
-      <source url="https://www.wired.com/story/dont-get-too-attached-to-jimothy/">WIRED</source>
-    </item>
-    <item>
-      <title>Hackers Exploit AnySign4PC via Hacked Korean Sites to Install Backdoors Without Prompts</title>
-      <link>https://www.krynntools.online/trending-news/hackers-exploit-anysign4pc-via-hacked-korean-sites-to-install-backdoors-without-</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/hackers-exploit-anysign4pc-via-hacked-korean-sites-to-install-backdoors-without-</guid>
-      <description>South Korean authorities and four security firms have disclosed a state-sponsored campaign that compromised trusted domestic websites. The attackers used those sites to exploit locally installed financial-security software and infect targeted visitors with SIGNBT or COPPERHEDGE backdoors. A compromi</description>
-      <dc:creator>The Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:33:15 GMT</pubDate>
-        <category>cybersecurity</category>
-        <category>the-hacker-news</category>
-      <category>Cybersecurity</category>
-      <source url="https://thehackernews.com/2026/07/hackers-exploit-anysign4pc-via-hacked.html">The Hacker News</source>
-    </item>
-    <item>
-      <title>SilverFox Targets Japanese Manufacturer with 3-Driver BYOVD Chain and ValleyRAT</title>
-      <link>https://www.krynntools.online/trending-news/silverfox-targets-japanese-manufacturer-with-3-driver-byovd-chain-and-valleyrat</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/silverfox-targets-japanese-manufacturer-with-3-driver-byovd-chain-and-valleyrat</guid>
-      <description>The Chinese cybercrime group known as Silver Fox has been observed using new drivers as part of bring your own vulnerable driver (BYOVD) attacks targeting a Japanese organization in the industrial manufacturing sector to ultimately deliver ValleyRAT (aka Winos 4.0) for persistent remote access. &quot;In </description>
-      <dc:creator>The Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:32:59 GMT</pubDate>
-        <category>cybersecurity</category>
-        <category>the-hacker-news</category>
-      <category>Cybersecurity</category>
-      <source url="https://thehackernews.com/2026/07/silverfox-targets-japanese-manufacturer.html">The Hacker News</source>
-    </item>
-    <item>
-      <title>Gpiozero Flow</title>
-      <link>https://www.krynntools.online/trending-news/gpiozero-flow</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/gpiozero-flow</guid>
-      <description>Article URL: https://bennuttall.com/blog/2026/07/gpiozero-flow/ Comments URL: https://news.ycombinator.com/item?id=49108048 Points: 41 # Comments: 7</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:32:41 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://bennuttall.com/blog/2026/07/gpiozero-flow/">Hacker News</source>
-    </item>
-    <item>
-      <title>SwitchBot makes a better fan</title>
-      <link>https://www.krynntools.online/trending-news/switchbot-makes-a-better-fan</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/switchbot-makes-a-better-fan</guid>
-      <description>I was already a big fan of SwitchBot&apos;s big circulator fan I recently reviewed, and now we&apos;re getting the SwitchBot Battery Circulator Fan 2 Pro. Priced at $119.99, it ditches the height-adjustable stand but increases battery life, throw distance, and wind speed while adding native Matter-over-Wi-Fi,</description>
+      <title>The first-gen Kindle Scribe is a big e-reader and digital notebook that’s $150 refurbished</title>
+      <link>https://www.krynntools.online/trending-news/the-first-gen-kindle-scribe-is-a-big-e-reader-and-digital-notebook-thats-150-ref</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/the-first-gen-kindle-scribe-is-a-big-e-reader-and-digital-notebook-thats-150-ref</guid>
+      <description>The Kindle Scribe is worth considering if you’re heading back to school, as its large 10.2-inch screen can display textbooks and ebooks, or let you jot down handwritten notes during class. Now through August 8th, the first-gen model (with a Premium Pen) is down to just $149.99 with 16GB of storage i</description>
       <dc:creator>The Verge</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:30:55 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 17:17:54 GMT</pubDate>
         <category>technology</category>
         <category>the-verge</category>
       <category>Technology</category>
-      <source url="https://www.theverge.com/tech/972986/switchbot-makes-a-better-fan">The Verge</source>
+      <source url="https://www.theverge.com/gadgets/974536/kindle-scribe-2022-refurbished-woot-deal-sale">The Verge</source>
     </item>
     <item>
-      <title>OpenAI’s Hacking Debacle Was a Human Mistake</title>
-      <link>https://www.krynntools.online/trending-news/openais-hacking-debacle-was-a-human-mistake</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/openais-hacking-debacle-was-a-human-mistake</guid>
-      <description>If the generative AI giant had followed well-known security best practices, it’s likely that its AI agent would never have escaped to the open internet and hacked multiple companies.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:30:00 GMT</pubDate>
+      <title>Sequoia’s Shaun Maguire leads $1B round for nuclear startup Valar Atomics</title>
+      <link>https://www.krynntools.online/trending-news/sequoias-shaun-maguire-leads-1b-round-for-nuclear-startup-valar-atomics</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/sequoias-shaun-maguire-leads-1b-round-for-nuclear-startup-valar-atomics</guid>
+      <description>Valar Atomics raised $1 billion at a $6 billion valuation after signing a development deal with Nvidia in June.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 17:16:43 GMT</pubDate>
         <category>technology</category>
-        <category>wired</category>
+        <category>techcrunch</category>
       <category>Technology</category>
-      <source url="https://www.wired.com/story/openais-hacking-debacle-was-a-human-mistake/">WIRED</source>
+      <source url="https://techcrunch.com/2026/08/03/sequoias-shaun-maguire-leads-1b-round-for-nuclear-startup-valar-atomics/">TechCrunch</source>
     </item>
     <item>
-      <title>A fundamental flaw leaves LLMs strikingly vulnerable to attack</title>
-      <link>https://www.krynntools.online/trending-news/a-fundamental-flaw-leaves-llms-strikingly-vulnerable-to-attack</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/a-fundamental-flaw-leaves-llms-strikingly-vulnerable-to-attack</guid>
-      <description>It is impossible to make large language models fully secure against hacks because of a fundamental flaw in how they work, a team of researchers argue in a paper presented at the International Conference on Machine Learning, a top AI conference, this month. The claim has huge implications for the saf</description>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:15:19 GMT</pubDate>
-        <category>ai</category>
-        <category>mit-technology-review</category>
-      <category>AI</category>
-      <source url="https://www.technologyreview.com/2026/07/30/1140927/a-fundamental-flaw-leaves-llms-vulnerable-to-attack/">MIT Technology Review</source>
-    </item>
-    <item>
-      <title>LinkedIn Won’t Be Expanding Its Data Centers in the Next Year</title>
-      <link>https://www.krynntools.online/trending-news/linkedin-wont-be-expanding-its-data-centers-in-the-next-year</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/linkedin-wont-be-expanding-its-data-centers-in-the-next-year</guid>
-      <description>Despite the ongoing AI boom, LinkedIn is holding the line on compute spending. Instead, it’s challenging engineers to make every GPU count.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:15:00 GMT</pubDate>
-        <category>technology</category>
-        <category>wired</category>
-      <category>Technology</category>
-      <source url="https://www.wired.com/story/how-linkedin-is-keeping-its-compute-capacity-flat/">WIRED</source>
-    </item>
-    <item>
-      <title>Google will expand age checks on Android worldwide till the end of the year</title>
-      <link>https://www.krynntools.online/trending-news/google-will-expand-age-checks-on-android-worldwide-till-the-end-of-the-year</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/google-will-expand-age-checks-on-android-worldwide-till-the-end-of-the-year</guid>
-      <description>Article URL: https://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html Comments URL: https://news.ycombinator.com/item?id=49107950 Points: 95 # Comments: 109</description>
+      <title>Smaller, faster, safer: running Kimi and GLM at scale</title>
+      <link>https://www.krynntools.online/trending-news/smaller-faster-safer-running-kimi-and-glm-at-scale</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/smaller-faster-safer-running-kimi-and-glm-at-scale</guid>
+      <description>Article URL: https://blog.cloudflare.com/smaller-faster-safer-models/ Comments URL: https://news.ycombinator.com/item?id=49158581 Points: 159 # Comments: 40</description>
       <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:13:46 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 17:08:46 GMT</pubDate>
         <category>open source</category>
         <category>hacker-news</category>
       <category>Open Source</category>
-      <source url="https://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html">Hacker News</source>
+      <source url="https://blog.cloudflare.com/smaller-faster-safer-models/">Hacker News</source>
     </item>
     <item>
-      <title>TCL Tab A1 Plus Review (2026): Cheap Tablet That Doesn’t Feel It</title>
-      <link>https://www.krynntools.online/trending-news/tcl-tab-a1-plus-review-2026-cheap-tablet-that-doesnt-feel-it</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/tcl-tab-a1-plus-review-2026-cheap-tablet-that-doesnt-feel-it</guid>
-      <description>For most people, the Tab A1 Plus checks all the boxes and is the best budget tablet you can buy, but don’t expect power or long-term Android support.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:00:00 GMT</pubDate>
+      <title>Celebrating 45 Years of Kermit with the First New C-Kermit Release in 15 Years</title>
+      <link>https://www.krynntools.online/trending-news/celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years</guid>
+      <description>Article URL: https://changelog.complete.org/archives/44456-celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years-and-working-with-a-decades-old-c-codebase Comments URL: https://news.ycombinator.com/item?id=49158474 Points: 135 # Comments: 37</description>
+      <dc:creator>Hacker News</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 17:02:10 GMT</pubDate>
+        <category>open source</category>
+        <category>hacker-news</category>
+      <category>Open Source</category>
+      <source url="https://changelog.complete.org/archives/44456-celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years-and-working-with-a-decades-old-c-codebase">Hacker News</source>
+    </item>
+    <item>
+      <title>N-able warns of N-central auth bypass flaw exploited in attacks</title>
+      <link>https://www.krynntools.online/trending-news/n-able-warns-of-n-central-auth-bypass-flaw-exploited-in-attacks</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/n-able-warns-of-n-central-auth-bypass-flaw-exploited-in-attacks</guid>
+      <description>N-able is warning customers that hackers are exploiting an authentication bypass vulnerability (CVE-2026-18577) affecting both hosted and on-premises N-central servers. [...]</description>
+      <dc:creator>BleepingComputer</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 17:00:56 GMT</pubDate>
+        <category>cybersecurity</category>
+        <category>bleepingcomputer</category>
+      <category>Cybersecurity</category>
+      <source url="https://www.bleepingcomputer.com/news/security/n-able-warns-of-n-central-auth-bypass-flaw-exploited-in-attacks/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Show HN: Run an 80B Qwen in 4.3 GB of RAM on a Mac, and a 35B on an iPhone</title>
+      <link>https://www.krynntools.online/trending-news/show-hn-run-an-80b-qwen-in-43-gb-of-ram-on-a-mac-and-a-35b-on-an-iphone</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/show-hn-run-an-80b-qwen-in-43-gb-of-ram-on-a-mac-and-a-35b-on-an-iphone</guid>
+      <description>Article URL: https://github.com/leonickson1/Swiftlet Comments URL: https://news.ycombinator.com/item?id=49158333 Points: 10 # Comments: 0</description>
+      <dc:creator>Hacker News</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:54:15 GMT</pubDate>
+        <category>open source</category>
+        <category>hacker-news</category>
+      <category>Open Source</category>
+      <source url="https://github.com/leonickson1/Swiftlet">Hacker News</source>
+    </item>
+    <item>
+      <title>Base Power raises another $1B to save the grid using backyard batteries</title>
+      <link>https://www.krynntools.online/trending-news/base-power-raises-another-1b-to-save-the-grid-using-backyard-batteries</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/base-power-raises-another-1b-to-save-the-grid-using-backyard-batteries</guid>
+      <description>Base Power’s $1 billion round will help the startup ramp production of its home batteries.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:46:57 GMT</pubDate>
         <category>technology</category>
-        <category>wired</category>
+        <category>techcrunch</category>
       <category>Technology</category>
-      <source url="https://www.wired.com/review/tcl-tab-a1-plus-tablet/">WIRED</source>
+      <source url="https://techcrunch.com/2026/08/03/base-power-raises-another-1b-to-save-the-grid-using-backyard-batteries/">TechCrunch</source>
     </item>
     <item>
-      <title>A Civilian Plane Crashed in New Mexico. Was the Military’s Tech to Blame?</title>
-      <link>https://www.krynntools.online/trending-news/a-civilian-plane-crashed-in-new-mexico-was-the-militarys-tech-to-blame</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/a-civilian-plane-crashed-in-new-mexico-was-the-militarys-tech-to-blame</guid>
-      <description>Drone warfare is making the skies more dangerous, even for airplanes far from the battlefield.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 10:00:00 GMT</pubDate>
+      <title>Congress’ favorite AI tool? ChatGPT</title>
+      <link>https://www.krynntools.online/trending-news/congress-favorite-ai-tool-chatgpt</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/congress-favorite-ai-tool-chatgpt</guid>
+      <description>House spending records show OpenAI&apos;s ChatGPT dominates paid AI use on Capitol Hill, with congressional offices relying on the chatbot to draft memos, summarize legislation, and assist constituent communications.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:40:55 GMT</pubDate>
         <category>technology</category>
-        <category>wired</category>
+        <category>techcrunch</category>
       <category>Technology</category>
-      <source url="https://www.wired.com/story/a-civilian-plane-crashed-in-new-mexico-was-the-militarys-tech-to-blame/">WIRED</source>
+      <source url="https://techcrunch.com/2026/08/03/congresss-favorite-ai-tool-chatgpt/">TechCrunch</source>
     </item>
     <item>
-      <title>Critical Ruflo Flaw Lets Attackers Spawn Rogue AI Swarms</title>
-      <link>https://www.krynntools.online/trending-news/critical-ruflo-flaw-lets-attackers-spawn-rogue-ai-swarms</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/critical-ruflo-flaw-lets-attackers-spawn-rogue-ai-swarms</guid>
-      <description>Unauthenticated attackers could send HTTP requests to an exposed endpoint to execute commands inside the MCP bridge container. The post Critical Ruflo Flaw Lets Attackers Spawn Rogue AI Swarms appeared first on SecurityWeek .</description>
+      <title>Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents</title>
+      <link>https://www.krynntools.online/trending-news/launch-hn-hoplite-yc-s26-effortlessly-deploy-cloud-coding-agents</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/launch-hn-hoplite-yc-s26-effortlessly-deploy-cloud-coding-agents</guid>
+      <description>Hi HN, we’re Bence and Ryan, founders of Hoplite ( https://hoplite.sh ). Hoplite lets you deploy coding agents in the cloud, with a suite of tools that makes it incredibly easy to QA features. During onboarding, we port over your local setup - sessions, memories, MCP servers, and get your projects r</description>
+      <dc:creator>Hacker News</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:32:06 GMT</pubDate>
+        <category>open source</category>
+        <category>hacker-news</category>
+      <category>Open Source</category>
+      <source url="https://hoplite.sh">Hacker News</source>
+    </item>
+    <item>
+      <title>Microsoft is bringing Xbox 360 games to PC</title>
+      <link>https://www.krynntools.online/trending-news/microsoft-is-bringing-xbox-360-games-to-pc</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/microsoft-is-bringing-xbox-360-games-to-pc</guid>
+      <description>Building on its recently announced plans to bring original Xbox games to PC, Microsoft is also planning to let developers bring their Xbox 360 games to PC as well, according to a leaked document, seen by The Verge, that was sent to developers recently. Xbox 360 games will be able to run on the next-</description>
+      <dc:creator>The Verge</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:31:35 GMT</pubDate>
+        <category>technology</category>
+        <category>the-verge</category>
+      <category>Technology</category>
+      <source url="https://www.theverge.com/games/974544/microsoft-xbox-360-games-pc-disc-digital-program">The Verge</source>
+    </item>
+    <item>
+      <title>Wispr Flow is preparing to launch a meeting notetaker, updated terms suggest</title>
+      <link>https://www.krynntools.online/trending-news/wispr-flow-is-preparing-to-launch-a-meeting-notetaker-updated-terms-suggest</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/wispr-flow-is-preparing-to-launch-a-meeting-notetaker-updated-terms-suggest</guid>
+      <description>Wispr Flow&apos;s new terms of service indicate it will introduce a notetaker that generates meeting summaries and action items.</description>
+      <dc:creator>TechCrunch</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:29:30 GMT</pubDate>
+        <category>technology</category>
+        <category>techcrunch</category>
+      <category>Technology</category>
+      <source url="https://techcrunch.com/2026/08/03/wispr-flow-is-preparing-to-launch-a-meeting-notetaker-updated-terms-suggest/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Google Password Manager Attacks Could Let Malware Hijack Passkey-Protected Accounts</title>
+      <link>https://www.krynntools.online/trending-news/google-password-manager-attacks-could-let-malware-hijack-passkey-protected-accou</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/google-password-manager-attacks-could-let-malware-hijack-passkey-protected-accou</guid>
+      <description>Malware running as an ordinary user on a Windows machine can sign into a victim&apos;s passkey-protected accounts without a fingerprint, a PIN, or anything at all appearing on the victim&apos;s screen. Unit 42 detailed three attack paths against Chrome&apos;s Google Password Manager cloud authenticator, which it c</description>
+      <dc:creator>The Hacker News</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:24:47 GMT</pubDate>
+        <category>cybersecurity</category>
+        <category>the-hacker-news</category>
+      <category>Cybersecurity</category>
+      <source url="https://thehackernews.com/2026/08/google-password-manager-attacks-could.html">The Hacker News</source>
+    </item>
+    <item>
+      <title>INC Ransomware Emerges as Dominant Actor Exploiting SonicWall SMA 1000 Flaws</title>
+      <link>https://www.krynntools.online/trending-news/inc-ransomware-emerges-as-dominant-actor-exploiting-sonicwall-sma-1000-flaws</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/inc-ransomware-emerges-as-dominant-actor-exploiting-sonicwall-sma-1000-flaws</guid>
+      <description>The INC Ransomware operation has emerged as the &quot;dominant threat actor&quot; exploiting the recently disclosed security flaws in SonicWall Secure Mobile Access (SMA) 1000 series VPN appliances. In a report published over the weekend, Resecurity said it observed the INC Ransomware accelerating its activit</description>
+      <dc:creator>The Hacker News</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:15:13 GMT</pubDate>
+        <category>cybersecurity</category>
+        <category>the-hacker-news</category>
+      <category>Cybersecurity</category>
+      <source url="https://thehackernews.com/2026/08/inc-ransomware-emerges-as-dominant.html">The Hacker News</source>
+    </item>
+    <item>
+      <title>2026 Volkswagen Jetta Sport: The cheap car isn&apos;t completely extinct yet</title>
+      <link>https://www.krynntools.online/trending-news/2026-volkswagen-jetta-sport-the-cheap-car-isnt-completely-extinct-yet</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/2026-volkswagen-jetta-sport-the-cheap-car-isnt-completely-extinct-yet</guid>
+      <description>At $25,305, you won&apos;t find many new cars for less. But you get what you pay for.</description>
+      <dc:creator>Ars Technica</dc:creator>
+      <pubDate>Mon, 03 Aug 2026 16:10:22 GMT</pubDate>
+        <category>technology</category>
+        <category>ars-technica</category>
+      <category>Technology</category>
+      <source url="https://arstechnica.com/cars/2026/08/2026-volkswagen-jetta-sport-the-cheap-car-isnt-completely-extinct-yet/">Ars Technica</source>
+    </item>
+    <item>
+      <title>Black Hat USA 2026 – Summary of Vendor Announcements (Part 1)</title>
+      <link>https://www.krynntools.online/trending-news/black-hat-usa-2026-summary-of-vendor-announcements-part-1</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/black-hat-usa-2026-summary-of-vendor-announcements-part-1</guid>
+      <description>Many companies are showcasing their products and services this week at the 2026 edition of the Black Hat conference in Las Vegas. The post Black Hat USA 2026 – Summary of Vendor Announcements (Part 1) appeared first on SecurityWeek .</description>
       <dc:creator>SecurityWeek</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 09:56:10 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 15:50:00 GMT</pubDate>
         <category>cybersecurity</category>
         <category>securityweek</category>
       <category>Cybersecurity</category>
-      <source url="https://www.securityweek.com/critical-ruflo-flaw-lets-attackers-spawn-rogue-ai-swarms/">SecurityWeek</source>
+      <source url="https://www.securityweek.com/black-hat-usa-2026-summary-of-vendor-announcements-part-1/">SecurityWeek</source>
     </item>
     <item>
-      <title>Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode</title>
-      <link>https://www.krynntools.online/trending-news/agent-manager-a-tmux-tui-for-running-claude-code-codex-and-opencode</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/agent-manager-a-tmux-tui-for-running-claude-code-codex-and-opencode</guid>
-      <description>Article URL: https://github.com/YoanWai/agent-manager Comments URL: https://news.ycombinator.com/item?id=49107749 Points: 7 # Comments: 3</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 09:34:27 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://github.com/YoanWai/agent-manager">Hacker News</source>
-    </item>
-    <item>
-      <title>AI Scammers Are Better at Building Trust Than Humans</title>
-      <link>https://www.krynntools.online/trending-news/ai-scammers-are-better-at-building-trust-than-humans</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/ai-scammers-are-better-at-building-trust-than-humans</guid>
-      <description>Researchers pitted a person against a Claude agent and found that, after a week of texting, the AI chatbot was more effective at creating “exploitable trust” with others.</description>
-      <dc:creator>WIRED</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 09:30:00 GMT</pubDate>
-        <category>technology</category>
-        <category>wired</category>
-      <category>Technology</category>
-      <source url="https://www.wired.com/story/ai-scammers-are-better-at-building-trust-than-humans/">WIRED</source>
-    </item>
-    <item>
-      <title>1 in 5 Data Center Assets Are Within Easy Reach of Attackers</title>
-      <link>https://www.krynntools.online/trending-news/1-in-5-data-center-assets-are-within-easy-reach-of-attackers</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/1-in-5-data-center-assets-are-within-easy-reach-of-attackers</guid>
-      <description>Claroty has analyzed 750,000 cyber-physical systems across some of the world’s largest data center facilities. The post 1 in 5 Data Center Assets Are Within Easy Reach of Attackers appeared first on SecurityWeek .</description>
+      <title>Visa to Acquire Fraud Intelligence Firm BioCatch for $2.4 Billion</title>
+      <link>https://www.krynntools.online/trending-news/visa-to-acquire-fraud-intelligence-firm-biocatch-for-24-billion</link>
+      <guid isPermaLink="true">https://www.krynntools.online/trending-news/visa-to-acquire-fraud-intelligence-firm-biocatch-for-24-billion</guid>
+      <description>The payments giant says BioCatch’s behavioral and device intelligence will help financial institutions combat account takeovers, scams and other forms of digital fraud. The post Visa to Acquire Fraud Intelligence Firm BioCatch for $2.4 Billion appeared first on SecurityWeek .</description>
       <dc:creator>SecurityWeek</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 09:28:37 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 15:32:05 GMT</pubDate>
         <category>cybersecurity</category>
         <category>securityweek</category>
       <category>Cybersecurity</category>
-      <source url="https://www.securityweek.com/1-in-5-data-center-assets-are-within-easy-reach-of-attackers/">SecurityWeek</source>
-    </item>
-    <item>
-      <title>Carolina Cloud pays SOFR on unused prepaid credits</title>
-      <link>https://www.krynntools.online/trending-news/carolina-cloud-pays-sofr-on-unused-prepaid-credits</link>
-      <guid isPermaLink="true">https://www.krynntools.online/trending-news/carolina-cloud-pays-sofr-on-unused-prepaid-credits</guid>
-      <description>Article URL: https://docs.carolinacloud.io/organizations/prepaid-interest/ Comments URL: https://news.ycombinator.com/item?id=49107713 Points: 14 # Comments: 2</description>
-      <dc:creator>Hacker News</dc:creator>
-      <pubDate>Thu, 30 Jul 2026 09:28:01 GMT</pubDate>
-        <category>open source</category>
-        <category>hacker-news</category>
-      <category>Open Source</category>
-      <source url="https://docs.carolinacloud.io/organizations/prepaid-interest/">Hacker News</source>
+      <source url="https://www.securityweek.com/visa-to-acquire-fraud-intelligence-firm-biocatch-for-2-4-billion/">SecurityWeek</source>
     </item>
   </channel>
 </rss>

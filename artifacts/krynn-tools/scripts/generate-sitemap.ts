@@ -116,9 +116,7 @@ async function generateSitemap() {
     const newsData = JSON.parse(await fs.readFile(newsDataPath, "utf-8"));
     for (const article of newsData.articles || []) {
       if (article.slug) {
-        const lastmod = article.publishedAt
-          ? new Date(article.publishedAt).toISOString().split("T")[0]
-          : todayStr;
+        const lastmod = toIsoDate(article.publishedAt);
         entries.push({
           url: `trending-news/${article.slug}`,
           lastmod,

@@ -50,13 +50,25 @@ const PageSpinner = () => (
   </div>
 );
 
-const NotFoundPage = () => (
-  <div className="min-h-[60vh] flex flex-col items-center justify-center gap-4 text-center px-6">
-    <h1 className="text-6xl font-extrabold text-primary">404</h1>
-    <p className="text-muted-foreground text-lg">Page not found</p>
-    <a href="/" className="btn-primary mt-2">← Back to Home</a>
-  </div>
-);
+const NotFoundPage = () => {
+  useEffect(() => {
+    let robotsMeta = document.querySelector('meta[name="robots"]');
+    if (!robotsMeta) {
+      robotsMeta = document.createElement('meta');
+      robotsMeta.setAttribute('name', 'robots');
+      document.head.appendChild(robotsMeta);
+    }
+    robotsMeta.setAttribute('content', 'noindex, follow');
+  }, []);
+
+  return (
+    <div className="min-h-[60vh] flex flex-col items-center justify-center gap-4 text-center px-6">
+      <h1 className="text-6xl font-extrabold text-primary">404</h1>
+      <p className="text-muted-foreground text-lg">Page not found</p>
+      <a href="/" className="btn-primary mt-2">← Back to Home</a>
+    </div>
+  );
+};
 
 function LazyPage({ Page }: { Page: ComponentType<unknown> | null }) {
   if (!Page) return <NotFoundPage />;
@@ -76,6 +88,8 @@ function SeoUpdater() {
   useEffect(() => {
     window.scrollTo(0, 0);
     const cleanPath = pathname.replace(/\/$/, '');
+    const sanitizedPath = cleanPath === '' ? '/' : cleanPath;
+    const canonicalUrl = `https://www.krynntools.online${sanitizedPath === '/' ? '' : sanitizedPath}`;
     
     const tool = tools.find(t => {
       const toolPath = `/${t.categorySlug}/${t.slug}`;
@@ -138,6 +152,12 @@ function SeoUpdater() {
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', desc);
 
+    // Reset robots meta if not 404
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    if (robotsMeta && robotsMeta.getAttribute('content') === 'noindex, follow') {
+      robotsMeta.setAttribute('content', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+    }
+
     // Update OpenGraph meta tags
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.setAttribute('content', title);
@@ -146,7 +166,7 @@ function SeoUpdater() {
     if (ogDesc) ogDesc.setAttribute('content', desc);
 
     const ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) ogUrl.setAttribute('content', `https://www.krynntools.online${pathname}`);
+    if (ogUrl) ogUrl.setAttribute('content', canonicalUrl);
 
     const ogImage = document.querySelector('meta[property="og:image"]');
     if (ogImage) ogImage.setAttribute('content', `https://www.krynntools.online/logo.png`);
@@ -161,14 +181,14 @@ function SeoUpdater() {
     const twImage = document.querySelector('meta[name="twitter:image"]');
     if (twImage) twImage.setAttribute('content', `https://www.krynntools.online/logo.png`);
 
-    // Dynamically insert/update Canonical link tag
+    // Dynamically insert/update Canonical link tag with sanitized clean URL
     let canonicalLink = document.querySelector('link[rel="canonical"]');
     if (!canonicalLink) {
       canonicalLink = document.createElement('link');
       canonicalLink.setAttribute('rel', 'canonical');
       document.head.appendChild(canonicalLink);
     }
-    canonicalLink.setAttribute('href', `https://www.krynntools.online${pathname}`);
+    canonicalLink.setAttribute('href', canonicalUrl);
 
     // Update hreflang
     let hrefLang = document.querySelector('link[rel="alternate"][hreflang="en"]');
@@ -178,7 +198,7 @@ function SeoUpdater() {
       hrefLang.setAttribute('hreflang', 'en');
       document.head.appendChild(hrefLang);
     }
-    hrefLang.setAttribute('href', `https://www.krynntools.online${pathname}`);
+    hrefLang.setAttribute('href', canonicalUrl);
 
     // Update hreflang x-default
     let hrefLangDefault = document.querySelector('link[rel="alternate"][hreflang="x-default"]');
@@ -188,7 +208,7 @@ function SeoUpdater() {
       hrefLangDefault.setAttribute('hreflang', 'x-default');
       document.head.appendChild(hrefLangDefault);
     }
-    hrefLangDefault.setAttribute('href', `https://www.krynntools.online${pathname}`);
+    hrefLangDefault.setAttribute('href', canonicalUrl);
   }, [pathname]);
 
   return null;
