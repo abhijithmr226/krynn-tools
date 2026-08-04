@@ -45,9 +45,282 @@ export const categories: Category[] = [
   { name: "Misc Tools", slug: "misc", description: "Random numbers, dice roller, coin flip, barcode generator, and more.", icon: "Sparkles", color: "#6366F1" },
   { name: "Social Media Tools", slug: "social-media", description: "Character counters, image resizers, hashtag tools, and more for social media.", icon: "ShareNetwork", color: "#E8100A" },
   { name: "AI Writing Tools", slug: "ai-writing", description: "AI-powered writing assistants for essays, blogs, social posts, and more.", icon: "Pen", color: "#8B5CF6" },
+  { name: "SEO Tools", slug: "seo", description: "Meta tags, robots.txt, sitemaps, Open Graph, and JSON-LD schema markup generators.", icon: "MagnifyingGlass", color: "#10B981" },
 ];
 
 export const tools: Tool[] = [
+  // 10 High-Priority Long-Tail SEO Tools
+  {
+    slug: "chatgpt-prompt-generator",
+    name: "ChatGPT Prompt Generator",
+    description: "Generate structured, high-performing ChatGPT prompts online free. Build role, context, task instructions, and format rules for GPT-4o.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "Sparkles",
+    keywords: ["chatgpt prompt generator", "best prompt builder", "gpt-4 prompt generator", "ai prompt engineering tool", "chatgpt prompt builder free"],
+    popular: true,
+    seoTitle: "ChatGPT Prompt Generator Free — Build System Prompts for GPT-4o",
+    seoDescription: "Create optimized ChatGPT prompts free online. Includes persona selection, chain-of-thought reasoning, output formatting, and zero signup.",
+    prerender: {
+      steps: [
+        "Select your AI Persona/Role (e.g., Senior Software Engineer, Copywriter, SEO Specialist).",
+        "Enter your topic or task details in the input workspace.",
+        "Choose desired output format (Markdown table, bullet points, step-by-step).",
+        "Click Copy Prompt to copy your optimized ChatGPT prompt."
+      ],
+      benefits: [
+        "<strong>Role-Based Framework:</strong> Implements proven AI prompt engineering structures (Role, Task, Context, Output format).",
+        "<strong>1-Click Copy:</strong> Ready to paste directly into ChatGPT, Claude, or Gemini.",
+        "<strong>100% Free:</strong> No login required, unlimited prompt generations."
+      ],
+      faqs: [
+        { question: "Does this prompt generator work for GPT-4o and ChatGPT Plus?", answer: "Yes, the generated prompts follow OpenAI best practices suitable for GPT-3.5, GPT-4, and GPT-4o." }
+      ]
+    }
+  },
+  {
+    slug: "midjourney-prompt-generator",
+    name: "Midjourney Prompt Generator",
+    description: "Build detailed Midjourney v6 and Niji image prompts online free. Customize aspect ratios (--ar), lighting, style, and chaos parameters.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "Palette",
+    keywords: ["midjourney prompt generator", "ai image prompt builder", "midjourney v6 prompt generator", "niji prompt generator", "midjourney parameters tool"],
+    popular: true,
+    seoTitle: "Midjourney Prompt Generator Free — Build V6 & Niji Prompts",
+    seoDescription: "Create stunning Midjourney V6 and Niji AI image prompts free. Easily configure aspect ratios (--ar 16:9), stylize (--s), chaos (--c), and camera lighting.",
+    prerender: {
+      steps: [
+        "Type your subject description into the prompt box.",
+        "Select art style (Photorealistic, Anime, Cyberpunk, 3D Render, Oil Painting).",
+        "Set aspect ratio (--ar 16:9, 1:1, 9:16) and lighting effects.",
+        "Click Copy Midjourney Prompt and paste into Discord /imagine."
+      ],
+      benefits: [
+        "<strong>Parameter Helper:</strong> Automatically appends correct Midjourney syntax like --ar 16:9, --v 6.0, --stylize 250.",
+        "<strong>Artistic Preset Tags:</strong> Instant access to cinematic lighting, camera lenses, and render engines.",
+        "<strong>No Account Needed:</strong> Generate unlimited image prompts freely."
+      ],
+      faqs: [
+        { question: "How do I use this prompt in Midjourney?", answer: "Copy the generated prompt string, open Discord, type /imagine, and paste the code into the prompt field." }
+      ]
+    }
+  },
+  {
+    slug: "claude-prompt-generator",
+    name: "Claude AI Prompt Generator",
+    description: "Generate structured Anthropic Claude 3.5 Sonnet prompts online free. Implements XML tags <instructions>, system prompts, and thinking steps.",
+    category: "AI Writing Tools",
+    categorySlug: "ai-writing",
+    icon: "Pen",
+    keywords: ["claude prompt generator", "anthropic claude prompt builder", "claude 3.5 sonnet prompts", "xml prompt builder", "claude system prompt tool"],
+    popular: true,
+    seoTitle: "Claude AI Prompt Generator Free — Build XML Prompts for Claude 3.5",
+    seoDescription: "Build structured XML prompts for Anthropic Claude 3.5 Sonnet and Opus free online. Enhances context clarity, rules, and reasoning steps.",
+    prerender: {
+      steps: [
+        "Specify your system instructions and target domain.",
+        "Wrap context data in clean XML tags (<context>, <documents>, <instructions>).",
+        "Set output constraints and format guidelines.",
+        "Copy your structured Claude prompt instantly."
+      ],
+      benefits: [
+        "<strong>XML Tag Formatting:</strong> Follows Anthropic official documentation for optimal Claude 3.5 Sonnet comprehension.",
+        "<strong>Long Context Support:</strong> Ideal for analyzing long documents and complex coding tasks."
+      ],
+      faqs: [
+        { question: "Why does this tool use XML tags for Claude?", answer: "Anthropic specifically recommends XML tags (<context>, <instructions>) to help Claude differentiate between background data and user directives." }
+      ]
+    }
+  },
+  {
+    slug: "meta-tag-generator",
+    name: "Meta Tag Generator & Previewer",
+    description: "Create HTML meta tags, title tags, descriptions, Open Graph, and Twitter card tags online free with live Google snippet preview.",
+    category: "SEO Tools",
+    categorySlug: "seo",
+    icon: "Globe",
+    keywords: ["meta tag generator", "seo meta tag generator", "open graph generator", "twitter card generator", "google snippet preview", "meta description generator"],
+    popular: true,
+    seoTitle: "Meta Tag Generator Free — Generate SEO Meta Tags & Social Cards",
+    seoDescription: "Generate HTML meta tags, Open Graph (OG), and Twitter Cards free online. Real-time Google Search and social media snippet preview.",
+    prerender: {
+      steps: [
+        "Enter your Page Title, Meta Description, and Canonical URL.",
+        "Upload or link an Open Graph social preview image.",
+        "Preview how your link will display on Google, Facebook, and Twitter.",
+        "Copy the clean `<meta>` tags into your HTML `<head>`."
+      ],
+      benefits: [
+        "<strong>Live Snippet Preview:</strong> Shows character count limits (60 chars for titles, 160 for meta descriptions) with real-time preview.",
+        "<strong>Complete Tag Coverage:</strong> Generates standard SEO, Open Graph (og:title, og:image), and Twitter Cards (summary_large_image)."
+      ],
+      faqs: [
+        { question: "What is the recommended title and description length?", answer: "Keep Title tags under 60 characters and Meta Descriptions between 120-160 characters to prevent truncation in Google Search results." }
+      ]
+    }
+  },
+  {
+    slug: "schema-generator",
+    name: "JSON-LD Schema Markup Generator",
+    description: "Generate Schema.org JSON-LD structured data online free for SoftwareApplication, Article, FAQPage, Organization, and Local Business.",
+    category: "SEO Tools",
+    categorySlug: "seo",
+    icon: "Code",
+    keywords: ["json-ld schema generator", "schema markup generator", "rich snippet generator", "faq schema generator", "softwareapplication schema"],
+    popular: true,
+    seoTitle: "JSON-LD Schema Markup Generator Free — Create Rich Snippets",
+    seoDescription: "Generate Google-compliant JSON-LD schema markup free online. Build SoftwareApplication, FAQPage, Article, and Product schema for rich search results.",
+    prerender: {
+      steps: [
+        "Select your Schema type (SoftwareApplication, FAQPage, Article, Organization).",
+        "Fill in name, description, rating, author, and price fields.",
+        "The generator formats valid JSON-LD code instantly.",
+        "Copy and paste the script tag into your web page `<head>`."
+      ],
+      benefits: [
+        "<strong>Rich Result Eligibility:</strong> Helps your pages qualify for Google Rich Snippets (star ratings, FAQ accordions, price badges).",
+        "<strong>Valid Syntax:</strong> Pre-validated according to Schema.org standards."
+      ],
+      faqs: [
+        { question: "Where do I place JSON-LD schema in my website HTML?", answer: "Paste the generated `<script type=\"application/ld+json\">` block inside the `<head>` or `<body>` section of your HTML document." }
+      ]
+    }
+  },
+  {
+    slug: "robots-txt-generator",
+    name: "Robots.txt Generator & Validator",
+    description: "Create and validate clean robots.txt files online free. Configure User-agent rules, Disallow paths, delay rules, and XML sitemap links.",
+    category: "SEO Tools",
+    categorySlug: "seo",
+    icon: "FileText",
+    keywords: ["robots.txt generator", "create robots.txt online", "robots.txt validator", "disallow bot crawler", "sitemap robots.txt"],
+    popular: true,
+    seoTitle: "Robots.txt Generator Free — Create & Validate Robots.txt",
+    seoDescription: "Generate clean robots.txt files free online. Easily allow/disallow Googlebot, Bingbot, ChatGPT crawler (GPTBot), and specify XML sitemaps.",
+    prerender: {
+      steps: [
+        "Set default permissions for all web crawlers (User-agent: *).",
+        "Add Disallow paths for admin or private directories (e.g. /admin/, /api/).",
+        "Specify your XML Sitemap URL.",
+        "Copy your formatted robots.txt file or download it directly."
+      ],
+      benefits: [
+        "<strong>AI Crawler Control:</strong> Includes toggles to allow or block AI scrapers (GPTBot, ClaudeBot, PerplexityBot).",
+        "<strong>Syntax Checked:</strong> Generates standard RFC-compliant robots.txt rules."
+      ],
+      faqs: [
+        { question: "Can I block AI bots using robots.txt?", answer: "Yes, you can specify `User-agent: GPTBot` with `Disallow: /` to request AI crawlers not to scrape your site." }
+      ]
+    }
+  },
+  {
+    slug: "uuid-generator",
+    name: "UUID v4 & v7 Generator",
+    description: "Generate bulk cryptographically secure UUID v4 and time-ordered UUID v7 strings online free. 1-click copy and JSON array export.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "Key",
+    keywords: ["uuid generator", "uuid v4 generator", "uuid v7 generator", "guid generator online", "bulk uuid generator free"],
+    popular: true,
+    seoTitle: "UUID v4 & v7 Generator Free — Generate Random & Time-Ordered UUIDs",
+    seoDescription: "Generate bulk RFC 4122 compliant UUID v4 and UUID v7 strings free online. Cryptographically secure random GUIDs with 1-click copy.",
+    prerender: {
+      steps: [
+        "Choose UUID version (v4 Random or v7 Time-Ordered).",
+        "Set quantity (1 to 100 UUIDs).",
+        "Click Generate to produce fresh UUID strings instantly.",
+        "Copy individual UUIDs or export as bulk list."
+      ],
+      benefits: [
+        "<strong>Cryptographically Secure:</strong> Uses browser `crypto.getRandomValues()` for collision-free UUID v4 generation.",
+        "<strong>UUID v7 Support:</strong> Time-ordered UUIDs ideal for database primary keys and indexing performance."
+      ],
+      faqs: [
+        { question: "What is the difference between UUID v4 and UUID v7?", answer: "UUID v4 is entirely random (122 bits of entropy), whereas UUID v7 incorporates a Unix millisecond timestamp prefix for sortable database indexing." }
+      ]
+    }
+  },
+  {
+    slug: "url-encoder-decoder",
+    name: "URL Encoder & Decoder",
+    description: "Encode or decode URLs online free. Convert special characters, spaces, and query parameters into percentage-encoded URI format.",
+    category: "Developer Tools",
+    categorySlug: "dev",
+    icon: "Link",
+    keywords: ["url encoder", "url decoder", "encode url online", "decode uri component", "percent encoding tool", "url escape free"],
+    popular: true,
+    seoTitle: "URL Encoder & Decoder Free — Percent Encoding Tool",
+    seoDescription: "Encode and decode URLs and URI query parameters free online. Converts special characters and spaces into valid percent-encoded format.",
+    prerender: {
+      steps: [
+        "Paste your URL or raw string into the workspace.",
+        "Choose Encode URL or Decode URL.",
+        "The converted output is rendered instantly.",
+        "Click Copy Result to clipboard."
+      ],
+      benefits: [
+        "<strong>RFC 3986 Compliant:</strong> Uses standard `encodeURIComponent` and `decodeURIComponent` functions.",
+        "<strong>Zero Server Log:</strong> Converts strings 100% locally in your web browser."
+      ],
+      faqs: [
+        { question: "Why do URLs need to be encoded?", answer: "URLs can only contain ASCII characters. Non-ASCII characters, spaces, and special symbols (?, &, =) must be percent-encoded (e.g. space = %20)." }
+      ]
+    }
+  },
+  {
+    slug: "border-radius-generator",
+    name: "CSS Border Radius Generator",
+    description: "Create custom CSS border-radius curves and organic 8-point shapes online free. Live interactive preview and 1-click CSS code copy.",
+    category: "Web Design Tools",
+    categorySlug: "design",
+    icon: "Square",
+    keywords: ["css border radius generator", "border radius builder", "fancy border radius", "blob shape generator", "css shape generator"],
+    popular: true,
+    seoTitle: "CSS Border Radius Generator Free — Create Organic CSS Shapes",
+    seoDescription: "Design custom CSS border-radius curves and morphing blob shapes online free. Interactive sliders, live preview, and CSS code export.",
+    prerender: {
+      steps: [
+        "Adjust corner sliders (Top-Left, Top-Right, Bottom-Right, Bottom-Left).",
+        "Toggle 8-point advanced mode for organic blob curves.",
+        "Copy generated CSS `border-radius` code instantly."
+      ],
+      benefits: [
+        "<strong>Interactive Sliders:</strong> Smooth real-time visual feedback as you adjust curvature.",
+        "<strong>Blob Mode:</strong> Creates modern organic glassmorphic and hero section background shapes."
+      ],
+      faqs: [
+        { question: "Is this border-radius CSS supported in all browsers?", answer: "Yes, standard CSS `border-radius` is supported across 100% of modern web browsers." }
+      ]
+    }
+  },
+  {
+    slug: "glassmorphism-generator",
+    name: "Glassmorphism CSS Generator",
+    description: "Design modern glassmorphic frosted UI cards online free. Customize backdrop blur, background transparency, border, and shadows.",
+    category: "Web Design Tools",
+    categorySlug: "design",
+    icon: "Sparkle",
+    keywords: ["glassmorphism generator", "glassmorphism css", "frosted glass css builder", "backdrop blur generator", "css glass effect"],
+    popular: true,
+    seoTitle: "Glassmorphism CSS Generator Free — Frosted Glass UI Builder",
+    seoDescription: "Create modern Glassmorphism frosted glass UI components online free. Live preview, backdrop-filter blur controls, opacity, and CSS export.",
+    prerender: {
+      steps: [
+        "Adjust backdrop blur slider (0px to 30px).",
+        "Set background opacity and border highlight color.",
+        "View live glass card preview against dynamic background.",
+        "Copy CSS code including `backdrop-filter: blur(...)` snippet."
+      ],
+      benefits: [
+        "<strong>Cross-Browser CSS:</strong> Includes `-webkit-backdrop-filter` fallback rules for Safari compatibility.",
+        "<strong>Live Gradient Background:</strong> Test glass cards over different vibrant visual backgrounds."
+      ],
+      faqs: [
+        { question: "Why is `backdrop-filter` needed for glassmorphism?", answer: "`backdrop-filter: blur()` applies the blurring effect to elements sitting behind the container, creating the realistic frosted glass aesthetic." }
+      ]
+    }
+  },
   // 4 New High-Demand Web Tools
   {
     slug: "curl-converter",

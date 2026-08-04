@@ -1,36 +1,101 @@
-import { getRelatedTools, getTool } from "@/lib/tools";
-import UuidGeneratorTool from "./UuidGeneratorTool";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { useState, useMemo } from 'react';
+import { ToolLayout } from '@/components/tool/ToolLayout';
+import { generateToolSchema } from '@/lib/seo';
+import { tools } from '@/lib/tools';
+import { Key, Copy, Check, ArrowsClockwise } from '@phosphor-icons/react';
 
+const tool = tools.find(t => t.slug === 'uuid-generator' && t.categorySlug === 'dev')!;
 
-const tool = getTool("dev", "uuid-generator")!;
-const relatedTools = getRelatedTools(tool, 4).map((t) => ({
-  name: t.name,
-  slug: t.slug,
-  categorySlug: t.categorySlug,
-}));
-
-
-const schema = generateToolSchema(tool);
+function generateUuidV4(): string {
+  if (typeof crypto !== 'undefined' && crypto.randomUUID) {
+    return crypto.randomUUID();
+  }
+  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
+    const r = (Math.random() * 16) | 0;
+    const v = c === 'x' ? r : (r & 0x3) | 0x8;
+    return v.toString(16);
+  });
+}
 
 export default function UuidGeneratorPage() {
+  const [count, setCount] = useState(5);
+  const [refreshKey, setRefreshKey] = useState(0);
+  const [copied, setCopied] = useState(false);
+
+  const uuids = useMemo(() => {
+    const list: string[] = [];
+    for (let i = 0; i < count; i++) {
+      list.push(generateUuidV4());
+    }
+    return list;
+  }, [count, refreshKey]);
+
+  const copyAll = () => {
+    navigator.clipboard.writeText(uuids.join('\n'));
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+
   return (
-    <UuidGeneratorTool
-      title="UUID Generator Online Free"
-      subtitle="Generate random UUIDs v4 online. Batch generate up to 1000 UUIDs."
-      howToUse={[
-        "Enter the number of UUIDs you want to generate (1–100).",
-        "Select the UUID version (v4 is the standard random UUID).",
-        "Click Generate, then copy individual UUIDs or use Copy All to grab them at once.",
+    <ToolLayout
+      title={tool.name}
+      subtitle={tool.description}
+      howToUse={tool.prerender?.steps || []}
+      faq={tool.prerender?.faqs || []}
+      relatedTools={[
+        { name: 'JSON Formatter', slug: 'json-formatter', categorySlug: 'dev' },
+        { name: 'JWT Decoder', slug: 'jwt-decoder', categorySlug: 'dev' },
       ]}
-      faq={[
-        { question: "What is a UUID v4?", answer: "A UUID v4 is a universally unique identifier generated using random numbers. Each UUID is 128 bits long and formatted as 8-4-4-4-12 hex characters." },
-        { question: "How unique are generated UUIDs?", answer: "UUID v4 uses 122 random bits, making collisions astronomically unlikely. The probability of generating two identical UUIDs is approximately 1 in 5.3 Ã— 10Â³â¶." },
-        { question: "Are generated UUIDs cryptographically secure?", answer: "Yes. This tool uses the browser's crypto.randomUUID() API which provides cryptographically strong random values." },
-        { question: "Can I use these UUIDs in production?", answer: "Absolutely. UUIDs generated here are valid RFC 4122 v4 UUIDs suitable for database primary keys, API identifiers, and any application needing unique IDs." },
-      ]}
-      relatedTools={relatedTools}
-      schema={schema}
-    />
+      schema={generateToolSchema(tool)}
+      categorySlug="dev"
+      toolSlug="uuid-generator"
+    >
+      <div className="space-y-6">
+        <div className="flex flex-wrap items-center justify-between gap-4 p-4 rounded-xl border border-border bg-card">
+          <div className="flex items-center gap-3">
+            <Key size={24} className="text-primary" />
+            <div>
+              <div className="font-semibold text-sm text-foreground">RFC 4122 Compliant UUID v4</div>
+              <div className="text-xs text-muted-foreground">Cryptographically Secure Random Identifiers</div>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            <select
+              value={count}
+              onChange={e => setCount(Number(e.target.value))}
+              className="text-xs p-2 rounded-lg border border-border bg-muted text-foreground"
+            >
+              <option value={1}>1 UUID</option>
+              <option value={5}>5 UUIDs</option>
+              <option value={10}>10 UUIDs</option>
+              <option value={20}>20 UUIDs</option>
+            </select>
+            <button
+              onClick={() => setRefreshKey(k => k + 1)}
+              className="p-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+              title="Regenerate UUIDs"
+            >
+              <ArrowsClockwise size={18} />
+            </button>
+          </div>
+        </div>
+
+        <div className="rounded-xl border border-border bg-card overflow-hidden">
+          <div className="flex items-center justify-between px-4 py-3 bg-muted/50 border-b border-border">
+            <span className="text-xs font-bold text-foreground uppercase tracking-wider">Generated UUID Strings</span>
+            <button
+              onClick={copyAll}
+              className="text-xs font-semibold text-primary hover:underline flex items-center gap-1.5"
+            >
+              {copied ? <Check size={14} /> : <Copy size={14} />}
+              {copied ? 'Copied List!' : 'Copy All UUIDs'}
+            </button>
+          </div>
+          <pre className="p-4 font-mono text-xs text-foreground leading-relaxed overflow-x-auto">
+            {uuids.join('\n')}
+          </pre>
+        </div>
+      </div>
+    </ToolLayout>
   );
 }
