@@ -27,6 +27,9 @@ const _SettingsPage     = lazy(() => import('./app/settings/page'));
 const _SlugPage         = lazy(() => import('./app/[slug]/page'));
 const _TrendingNewsPage = lazy(() => import('./app/trending-news/page'));
 const _NewsArticlePage = lazy(() => import('./app/trending-news/[slug]/page'));
+const _ToolkitPage      = lazy(() => import('./app/toolkit/[slug]/page'));
+const _BlogPostTemplate = lazy(() => import('./app/blog/BlogPostTemplate'));
+const _ComparisonPage   = lazy(() => import('./app/comparison/ComparisonPage'));
 
 const toolModules = import.meta.glob('./app/*/*/page.tsx') as Record<string, () => Promise<{ default: ComponentType<unknown> }>>;
 const blogModules = import.meta.glob('./app/blog/*/page.tsx') as Record<string, () => Promise<{ default: ComponentType<unknown> }>>;
@@ -239,7 +242,11 @@ function NewsArticleRoute() {
 function BlogPostRoute() {
   const { slug } = useParams<{ slug: string }>();
   const Page = getOrCreateLazy(`./app/blog/${slug}/page.tsx`, blogModules);
-  return <LazyPage Page={Page} />;
+  return <LazyPage Page={Page ?? _BlogPostTemplate} />;
+}
+
+function ToolkitRoute() {
+  return <LazyPage Page={_ToolkitPage} />;
 }
 
 function ToolRoute() {
@@ -248,8 +255,17 @@ function ToolRoute() {
   return <LazyPage Page={Page} />;
 }
 
+const comparisonSlugs = new Set([
+  "ilovepdf-alternative", "smallpdf-alternative", "pdf24-alternative",
+  "tinypng-alternative", "removebg-alternative", "heic-converter-alternative",
+  "grammarly-alternative", "iloveimg-alternative", "ezgif-alternative", "pdf-candy-alternative"
+]);
+
 function CategoryOrSlugRoute() {
   const { slug } = useParams<{ slug: string }>();
+  if (slug && comparisonSlugs.has(slug)) {
+    return <LazyPage Page={_ComparisonPage} />;
+  }
   const specificKey = `./app/${slug}/page.tsx`;
   const specificPage = getOrCreateLazy(specificKey, categoryModules);
   return <LazyPage Page={specificPage ?? _SlugPage} />;
@@ -277,6 +293,7 @@ function AppRouter() {
           <Route path="/"                 component={HomePage} />
           <Route path="/blog"             component={BlogPage} />
           <Route path="/blog/:slug"       component={BlogPostRoute} />
+          <Route path="/toolkit/:slug"    component={ToolkitRoute} />
           <Route path="/about"            component={AboutPage} />
           <Route path="/contact"          component={ContactPage} />
           <Route path="/privacy-policy"   component={PrivacyPage} />
