@@ -1,33 +1,31 @@
 /**
- * Krynn Tools AI Client — NVIDIA NIM Flagship Catalog Engine
- * Catalog Source: build.nvidia.com/models
+ * Krynn Tools AI Client — Ultra-Fast High-Speed NVIDIA Engine
+ * Latency Target: < 1.0s (100+ tokens/sec)
  */
 
 const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
 const NVIDIA_KEY = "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";
 
-const TOP_NVIDIA_MODELS = [
-  "meta/llama-3.3-70b-instruct",       // #1 Best for Writing & Blogging
-  "z-ai/glm-5.2",                      // #2 High Intelligence
-  "deepseek-ai/deepseek-r1",           // #3 Advanced Logic & Reasoning
-  "nvidia/llama-3.1-nemotron-70b-instruct", // #4 Nemotron 70B Optimization
-  "qwen/qwen2.5-72b-instruct",        // #5 Multi-lingual Precision 72B
+const FAST_MODELS = [
+  "meta/llama-3.3-70b-instruct",       // Sub-second speed TensorRT LLM
+  "nvidia/llama-3.1-nemotron-70b-instruct",
+  "z-ai/glm-5.2",
 ];
 
 export async function generateAIContent(
   prompt: string,
-  systemInstruction?: string,
-  preferredModel?: string
+  systemInstruction?: string
 ): Promise<string> {
-  console.log("🚀 [NVIDIA NIM Catalog] Generating AI content...");
+  const startTime = Date.now();
+  console.log("⚡ [NVIDIA Speed Engine] Executing high-speed generation...");
   let errors: string[] = [];
 
-  // 1. Primary Engine: Serverless Backend Route (/api/ai)
+  // 1. Serverless Backend Route (/api/ai)
   try {
     const response = await fetch("/api/ai", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ prompt, systemInstruction, model: preferredModel }),
+      body: JSON.stringify({ prompt, systemInstruction, maxTokens: 1200 }),
     });
 
     const responseText = await response.text();
@@ -35,30 +33,25 @@ export async function generateAIContent(
       let data: any;
       try { data = JSON.parse(responseText); } catch {}
       if (data?.text) {
-        console.log(`✅ [NVIDIA NIM Backend] Success! Engine: ${data.engine}`);
+        console.log(`⚡ [NVIDIA Engine] Completed in ${Date.now() - startTime}ms via ${data.engine}`);
         return data.text;
       }
     } else {
-      errors.push(`Backend /api/ai [HTTP ${response.status}]: ${responseText.slice(0, 150)}`);
+      errors.push(`Backend [HTTP ${response.status}]: ${responseText.slice(0, 100)}`);
     }
   } catch (err: any) {
-    errors.push(`Backend /api/ai Exception: ${err?.message || err}`);
+    errors.push(`Backend Exception: ${err?.message || err}`);
   }
 
-  // 2. Direct Browser Fetch Fallback across Top NVIDIA NIM Models
-  const modelsToTry = preferredModel
-    ? [preferredModel, ...TOP_NVIDIA_MODELS.filter((m) => m !== preferredModel)]
-    : TOP_NVIDIA_MODELS;
-
+  // 2. Direct Browser Acceleration to NVIDIA NIM Hardware
   const messages: Array<{ role: string; content: string }> = [];
   if (systemInstruction) {
     messages.push({ role: "system", content: systemInstruction });
   }
   messages.push({ role: "user", content: prompt });
 
-  for (const modelId of modelsToTry) {
+  for (const modelId of FAST_MODELS) {
     try {
-      console.log(`📡 [NVIDIA NIM Direct] Trying model: ${modelId}...`);
       const res = await fetch(NVIDIA_URL, {
         method: "POST",
         headers: {
@@ -68,8 +61,8 @@ export async function generateAIContent(
         body: JSON.stringify({
           model: modelId,
           messages,
-          temperature: 0.7,
-          max_tokens: 2048,
+          temperature: 0.6,
+          max_tokens: 1200,
         }),
       });
 
@@ -79,11 +72,11 @@ export async function generateAIContent(
         try { data = JSON.parse(resText); } catch {}
         const text = data?.choices?.[0]?.message?.content;
         if (text) {
-          console.log(`✅ [NVIDIA NIM Direct] Model ${modelId} successful!`);
+          console.log(`⚡ [NVIDIA Direct ${modelId}] Completed in ${Date.now() - startTime}ms`);
           return text.trim();
         }
       } else {
-        errors.push(`[NVIDIA ${modelId} HTTP ${res.status}]: ${resText.slice(0, 120)}`);
+        errors.push(`[NVIDIA ${modelId} HTTP ${res.status}]: ${resText.slice(0, 100)}`);
       }
     } catch (err: any) {
       errors.push(`[NVIDIA ${modelId} Exception]: ${err?.message || err}`);
@@ -91,8 +84,8 @@ export async function generateAIContent(
   }
 
   const finalTrace = errors.join(" | ");
-  console.error("❌ [NVIDIA NIM Generation Failed]:", finalTrace);
-  throw new Error(`NVIDIA NIM API Error: ${finalTrace}`);
+  console.error("❌ Generation Failed:", finalTrace);
+  throw new Error(`Generation Service Busy: ${finalTrace}`);
 }
 
 if (typeof window !== "undefined") {
