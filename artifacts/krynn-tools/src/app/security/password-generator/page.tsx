@@ -1,6 +1,6 @@
 import { getRelatedTools, getTool } from "@/lib/tools";
 import PasswordGeneratorTool from "./PasswordGeneratorTool";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 
 const tool = getTool("security", "password-generator")!;

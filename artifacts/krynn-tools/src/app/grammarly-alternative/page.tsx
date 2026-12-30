@@ -1,4 +1,7 @@
 import { Link } from "wouter";
+import { tools } from "@/lib/tools";
+
+const TOOL_COUNT = tools.length;
 
 const COMPARE_DATA = [
   {
@@ -63,7 +66,7 @@ const COMPARE_DATA = [
   },
   {
     feature: "Additional tools",
-    krynn: "140+ PDF, image, developer, calculator tools",
+    krynn: `${TOOL_COUNT} PDF, image, developer, calculator tools`,
     competitor: "Grammar+writing only",
     winner: "krynn",
   },
@@ -98,7 +101,7 @@ export default function GrammarlyAlternativePage() {
             Best Free <span className="text-[var(--color-primary)]">Grammarly Alternative</span> — No Signup Required
           </h1>
           <p className="text-lg text-[var(--color-muted-foreground)] mb-8 leading-relaxed">
-            Need grammar checking, paraphrasing, or AI writing help without paying for Grammarly Premium? Krynn Tools offers free grammar checking, paragraph rewriting, text summarization, and AI content generation — all without creating an account. Plus 140+ other free tools for PDFs, images, and development.
+            Need grammar checking, paraphrasing, or AI writing help without paying for Grammarly Premium? Krynn Tools offers free grammar checking, paragraph rewriting, text summarization, and AI content generation — all without creating an account. Plus {TOOL_COUNT} total free tools for PDFs, images, and development.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/ai-writing" className="btn-primary px-8 py-3 text-base">
@@ -117,7 +120,7 @@ export default function GrammarlyAlternativePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             {[
               { value: "10+", label: "Writing Tools" },
-              { value: "140+", label: "Total Tools" },
+              { value: String(TOOL_COUNT), label: "Total Tools" },
               { value: "$0", label: "Forever" },
               { value: "0", label: "Signups Needed" },
             ].map(s => (
@@ -219,8 +222,8 @@ export default function GrammarlyAlternativePage() {
               icon: "💸",
             },
             {
-              title: "140+ Bonus Tools Included",
-              desc: "Beyond writing, Krynn Tools includes PDF compressors, image editors, JSON formatters, password generators, and 100+ more utilities — all free, no signup needed.",
+              title: `${TOOL_COUNT} Free Tools Included`,
+              desc: "Beyond writing, Krynn Tools includes PDF compressors, image editors, JSON formatters, password generators, and dozens more utilities — all free, no signup needed.",
               icon: "🛠️",
             },
           ].map(item => (

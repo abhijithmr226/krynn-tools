@@ -1,6 +1,6 @@
 import { getRelatedTools, getTool } from "@/lib/tools";
 import UuidBatchGeneratorTool from "./UuidBatchGeneratorTool";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 
 const tool = getTool("misc", "uuid-batch-generator")!;

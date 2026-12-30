@@ -1,6 +1,6 @@
 import { getRelatedTools, getTool } from "@/lib/tools";
 import HashGeneratorTool from "./HashGeneratorTool";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 
 const tool = getTool("dev", "hash-generator")!;

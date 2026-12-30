@@ -1,8 +1,11 @@
-import { useMemo } from 'react';
-import { Link, useParams } from 'wouter';
-import { Shield, Lightning, Lock, Check, X, ArrowLeft, CaretRight, Sparkle } from '@phosphor-icons/react';
-import { tools } from '@/lib/tools';
-import KrynnIcon from '@/components/common/KrynnIcon';
+import { useMemo } from "react";
+import { Link, useParams } from "wouter";
+import { ArrowLeft, ArrowRight, Check, X } from "@phosphor-icons/react";
+import { tools } from "@/lib/tools";
+import KrynnIcon from "@/components/common/KrynnIcon";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import JsonLd from "@/components/common/JsonLd";
+import { SITE_URL, generateItemListSchema } from "@/lib/seo";
 
 interface ComparisonData {
   slug: string;
@@ -19,103 +22,103 @@ const comparisons: Record<string, ComparisonData> = {
   "ilovepdf-alternative": {
     slug: "ilovepdf-alternative",
     competitor: "iLovePDF",
-    title: "Best Free iLovePDF Alternative 2026 — 100% In-Browser & Private",
-    description: "Looking for an iLovePDF alternative without file upload risks or premium paywalls? Krynn Tools processes all PDFs 100% locally in your browser with zero file uploads and no task limits.",
+    title: "Free iLovePDF Alternative — Private & In-Browser",
+    description: "Process PDFs locally in your browser with zero file uploads, no task quotas, and no account required.",
     badge: "PDF Utility Suite",
-    limitsCompetitor: "Uploads private documents to remote cloud servers. Enforces file size limits and daily task quotas unless upgraded.",
-    krynnAdvantage: "100% Client-side WebAssembly processing. Zero server uploads, zero task caps, zero watermarks, and complete privacy.",
-    recommendedToolSlugs: ["compress-pdf", "pdf-to-word", "add-page-numbers", "ocr-pdf", "unlock-pdf", "organize-pdf-pages"]
+    limitsCompetitor: "Uploads documents to remote servers with file size and daily limits.",
+    krynnAdvantage: "100% client-side processing with zero uploads or task caps.",
+    recommendedToolSlugs: ["compress-pdf", "pdf-to-word", "add-page-numbers", "ocr-pdf", "unlock-pdf", "organize-pdf-pages"],
   },
   "smallpdf-alternative": {
     slug: "smallpdf-alternative",
     competitor: "Smallpdf",
-    title: "Best Free Smallpdf Alternative 2026 — Unlimited Tasks, No Sign-up",
-    description: "Tired of Smallpdf's 2-task per day free limit? Krynn Tools provides 20+ PDF utilities with zero daily caps, zero login requirements, and instant execution.",
+    title: "Free Smallpdf Alternative — Unlimited Tasks",
+    description: "Skip daily task limits with free browser-based PDF tools and zero login requirements.",
     badge: "Unlimited PDF Tools",
-    limitsCompetitor: "Strict 2-task daily limit for free users. Forces paid subscription for batch file processing and document conversion.",
-    krynnAdvantage: "Unlimited daily uses for life. Process unlimited documents without creating an account or paying a subscription fee.",
-    recommendedToolSlugs: ["compress-pdf", "pdf-to-word", "add-page-numbers", "ocr-pdf", "pdf-to-jpg"]
+    limitsCompetitor: "Strict daily limits for free accounts.",
+    krynnAdvantage: "Unlimited daily use with zero registration.",
+    recommendedToolSlugs: ["compress-pdf", "pdf-to-word", "add-page-numbers", "ocr-pdf", "pdf-to-jpg"],
   },
   "pdf24-alternative": {
     slug: "pdf24-alternative",
     competitor: "PDF24",
-    title: "Best Free PDF24 Alternative 2026 — No Desktop Install Needed",
-    description: "Need PDF24 features directly in your browser without downloading desktop software? Krynn Tools works instantly on Mac, Windows, iOS, and Android.",
+    title: "Free PDF24 Alternative — No Desktop Install",
+    description: "Run PDF utilities directly in any modern browser on macOS, Windows, iOS, and Android.",
     badge: "Cross-Platform PDF",
-    limitsCompetitor: "Requires downloading heavy desktop software for offline execution or relies on slow web server queues.",
-    krynnAdvantage: "Instant browser execution on any device without downloading or installing executable files.",
-    recommendedToolSlugs: ["compress-pdf", "pdf-to-word", "add-page-numbers", "ocr-pdf"]
+    limitsCompetitor: "Requires desktop install for local execution.",
+    krynnAdvantage: "Instant browser execution on any device.",
+    recommendedToolSlugs: ["compress-pdf", "pdf-to-word", "add-page-numbers", "ocr-pdf"],
   },
   "tinypng-alternative": {
     slug: "tinypng-alternative",
     competitor: "TinyPNG",
-    title: "Best Free TinyPNG Alternative 2026 — Compress Unlimited PNGs & WebP",
-    description: "Compress images without the 5MB file cap or 20-image batch limit of TinyPNG. Shrink PNG, WebP, and JPG files locally with lossy/lossless controls.",
+    title: "Free TinyPNG Alternative — Unlimited Image Compression",
+    description: "Compress PNG, WebP, and JPG files locally without strict file size or batch caps.",
     badge: "Image Compression",
-    limitsCompetitor: "5MB max file size limit per image and max 20 images per batch for free users.",
-    krynnAdvantage: "Compress unlimited images of any file size directly inside browser RAM with zero server upload.",
-    recommendedToolSlugs: ["compress-image", "image-resizer", "crop-image", "convert-image"]
+    limitsCompetitor: "5MB cap and 20-image batch limit for free users.",
+    krynnAdvantage: "Local browser compression with zero server uploads.",
+    recommendedToolSlugs: ["compress-image", "image-resizer", "crop-image", "convert-image"],
   },
   "removebg-alternative": {
     slug: "removebg-alternative",
     competitor: "Remove.bg",
-    title: "Best Free Remove.bg Alternative 2026 — HD Export, No Watermark",
-    description: "Remove background from photos without low-res preview restrictions or paid credits. Full resolution HD export powered by browser AI.",
-    badge: "AI Background Eraser",
-    limitsCompetitor: "Limits free exports to low-resolution preview quality. Requires paid credits for HD photo downloads.",
-    krynnAdvantage: "100% free high-definition background removal exports with zero watermarks or credit tokens.",
-    recommendedToolSlugs: ["remove-background", "compress-image", "image-resizer", "crop-image"]
+    title: "Free Remove.bg Alternative — No Watermarks",
+    description: "Remove backgrounds locally without credit walls or low-resolution previews.",
+    badge: "Background Removal",
+    limitsCompetitor: "Limits free exports to low-resolution previews.",
+    krynnAdvantage: "Free high-resolution exports with no watermarks.",
+    recommendedToolSlugs: ["remove-background", "compress-image", "image-resizer", "crop-image"],
   },
   "heic-converter-alternative": {
     slug: "heic-converter-alternative",
-    competitor: "iMazing / Online HEIC Converters",
-    title: "Best Free HEIC Converter Alternative 2026 — Batch Convert iPhone Photos",
-    description: "Convert Apple HEIC photos to JPG/PNG locally on Windows and Android without uploading private family photos to cloud servers.",
-    badge: "HEIC to JPG",
-    limitsCompetitor: "Uploads personal photos to unknown cloud servers with slow download speeds.",
-    krynnAdvantage: "Batch convert iPhone HEIC photos to JPG/PNG locally in browser memory with instant zip downloads.",
-    recommendedToolSlugs: ["heic-to-jpg", "convert-image", "compress-image"]
+    competitor: "Cloud HEIC Converters",
+    title: "Free HEIC Converter Alternative — Local Photo Conversion",
+    description: "Convert iPhone HEIC photos to JPG or PNG privately inside your browser.",
+    badge: "HEIC Conversion",
+    limitsCompetitor: "Uploads personal photos to third-party servers.",
+    krynnAdvantage: "Local conversion with instant downloads.",
+    recommendedToolSlugs: ["heic-to-jpg", "convert-image", "compress-image"],
   },
   "grammarly-alternative": {
     slug: "grammarly-alternative",
     competitor: "Grammarly",
-    title: "Best Free Grammarly Alternative 2026 — Private & Offline AI Writing",
-    description: "Fix grammar, spelling, and sentence tone without sending your private documents, essays, or client emails to external AI servers.",
-    badge: "AI Writing Assistant",
-    limitsCompetitor: "Requires mandatory account creation and continuously sends keystrokes to remote servers.",
-    krynnAdvantage: "100% private text analysis with zero data tracking, zero account logins, and instant execution.",
-    recommendedToolSlugs: ["ai-essay-writer", "ai-paragraph-writer", "ai-summarizer", "ai-rephraser", "word-counter"]
+    title: "Free Grammarly Alternative — No Signup Writing Tools",
+    description: "Fix grammar, rewrite sentences, and count words without creating an account.",
+    badge: "Writing Utilities",
+    limitsCompetitor: "Requires account registration and continuous cloud sync.",
+    krynnAdvantage: "Instant writing utilities with zero login required.",
+    recommendedToolSlugs: ["grammar-fixer", "word-counter"],
   },
   "iloveimg-alternative": {
     slug: "iloveimg-alternative",
     competitor: "iLoveIMG",
-    title: "Best Free iLoveIMG Alternative 2026 — Fast Image Tools No Signup",
-    description: "Resize, crop, convert, compress, and edit images in your web browser with zero popups, zero ad bloat, and zero file limits.",
-    badge: "Image Editing Suite",
-    limitsCompetitor: "Heavy ad popups, strict batch processing limits, and server upload requirements.",
-    krynnAdvantage: "Clean, ad-light interface with client-side WebAssembly image processing.",
-    recommendedToolSlugs: ["compress-image", "image-resizer", "crop-image", "convert-image", "svg-optimizer"]
+    title: "Free iLoveIMG Alternative — Clean Image Workspace",
+    description: "Resize, crop, convert, and compress images locally with a clean interface.",
+    badge: "Image Suite",
+    limitsCompetitor: "Batch caps and server upload requirements.",
+    krynnAdvantage: "Fast browser-based image processing.",
+    recommendedToolSlugs: ["compress-image", "image-resizer", "crop-image", "svg-optimizer"],
   },
   "ezgif-alternative": {
     slug: "ezgif-alternative",
     competitor: "Ezgif",
-    title: "Best Free Ezgif Alternative 2026 — Modern UI & Fast Graphics Tools",
-    description: "Modern, responsive alternative to Ezgif. Crop, resize, and convert WebP, GIF, PNG, and SVG graphics without clunky interfaces.",
-    badge: "Modern Graphics Tools",
-    limitsCompetitor: "Outdated 2010 interface, slow processing steps, and frequent server timeouts.",
-    krynnAdvantage: "Modern, responsive UI with real-time live preview and instant local canvas export.",
-    recommendedToolSlugs: ["convert-image", "crop-image", "image-resizer", "svg-optimizer"]
+    title: "Free Ezgif Alternative — Modern Graphics Tools",
+    description: "Crop, resize, and optimize graphics with live previews in a responsive layout.",
+    badge: "Graphics Utilities",
+    limitsCompetitor: "Dated interface and server-side processing queues.",
+    krynnAdvantage: "Modern responsive canvas tools.",
+    recommendedToolSlugs: ["crop-image", "image-resizer", "svg-optimizer"],
   },
   "pdf-candy-alternative": {
     slug: "pdf-candy-alternative",
     competitor: "PDF Candy",
-    title: "Best Free PDF Candy Alternative 2026 — No Task Timeouts",
-    description: "Convert and manage PDF files without waiting for 1-hour hourly task cooldowns or purchasing premium licenses.",
-    badge: "Unlimited PDF Utility",
-    limitsCompetitor: "Imposes 1-hour hourly wait limit between free PDF tasks.",
-    krynnAdvantage: "Zero waiting periods, zero countdown timers, and immediate batch processing.",
-    recommendedToolSlugs: ["compress-pdf", "pdf-to-word", "add-page-numbers", "ocr-pdf"]
-  }
+    title: "Free PDF Candy Alternative — No Cooldown Timers",
+    description: "Convert and edit PDF files without hourly task wait periods.",
+    badge: "Unlimited PDF Tools",
+    limitsCompetitor: "Enforces hourly wait periods between free tasks.",
+    krynnAdvantage: "Zero waiting periods or cooldown timers.",
+    recommendedToolSlugs: ["compress-pdf", "pdf-to-word", "add-page-numbers", "ocr-pdf"],
+  },
 };
 
 export default function ComparisonPage() {
@@ -134,114 +137,110 @@ export default function ComparisonPage() {
   }, [data]);
 
   return (
-    <div className="min-h-screen bg-background text-foreground py-10">
-      <div className="container-app space-y-10">
-        <Link href="/" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-primary transition-colors">
-          <ArrowLeft size={14} /> Back to All Tools
-        </Link>
+    <div className="container-app max-w-4xl py-12 sm:py-16 space-y-12">
+      <JsonLd
+        id={`comparison-${data.slug}`}
+        data={generateItemListSchema(
+          data.title,
+          `${SITE_URL}/${data.slug}`,
+          recommendedTools.map((t) => ({
+            name: t.name,
+            url: `/${t.categorySlug}/${t.slug}`,
+            description: t.description,
+          }))
+        )}
+      />
 
-        {/* Hero Banner */}
-        <div className="rounded-3xl border border-border bg-card p-8 sm:p-12 relative overflow-hidden shadow-sm">
-          <div className="max-w-3xl space-y-4 relative z-10">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20">
-              <Sparkle size={14} />
-              {data.badge}
-            </span>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-foreground">
-              {data.title}
-            </h1>
-            <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              {data.description}
-            </p>
-          </div>
-        </div>
+      <Breadcrumbs items={[{ label: `${data.competitor} Alternative` }]} />
 
-        {/* Comparison Matrix Table */}
-        <div className="space-y-4">
-          <h2 className="text-2xl font-bold text-foreground">Why Switch to Krynn Tools?</h2>
-          <div className="overflow-x-auto rounded-2xl border border-border bg-card shadow-sm">
-            <table className="w-full text-left text-sm border-collapse">
-              <thead>
-                <tr className="border-b border-border bg-muted/50 text-muted-foreground">
-                  <th className="p-4 font-semibold">Feature & Privacy Guarantee</th>
-                  <th className="p-4 font-semibold text-rose-500">{data.competitor}</th>
-                  <th className="p-4 font-semibold text-emerald-500">Krynn Tools (Recommended)</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-border text-foreground">
-                <tr>
-                  <td className="p-4 font-medium">File Privacy & Security</td>
-                  <td className="p-4 text-muted-foreground flex items-center gap-1.5 text-xs sm:text-sm">
-                    <X size={16} className="text-rose-500 shrink-0" /> Uploads files to remote servers
-                  </td>
-                  <td className="p-4 font-semibold text-emerald-500 flex items-center gap-1.5 text-xs sm:text-sm">
-                    <Check size={16} className="text-emerald-500 shrink-0" /> 100% In-browser WebAssembly (Zero uploads)
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-4 font-medium">Task & Usage Limits</td>
-                  <td className="p-4 text-muted-foreground flex items-center gap-1.5 text-xs sm:text-sm">
-                    <X size={16} className="text-rose-500 shrink-0" /> {data.limitsCompetitor}
-                  </td>
-                  <td className="p-4 font-semibold text-emerald-500 flex items-center gap-1.5 text-xs sm:text-sm">
-                    <Check size={16} className="text-emerald-500 shrink-0" /> Unlimited daily tasks & unlimited file size
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-4 font-medium">Account & Sign-up</td>
-                  <td className="p-4 text-muted-foreground flex items-center gap-1.5 text-xs sm:text-sm">
-                    <X size={16} className="text-rose-500 shrink-0" /> Forces email registration or subscription
-                  </td>
-                  <td className="p-4 font-semibold text-emerald-500 flex items-center gap-1.5 text-xs sm:text-sm">
-                    <Check size={16} className="text-emerald-500 shrink-0" /> Zero signup required — Use instantly
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-4 font-medium">Watermarks & Fees</td>
-                  <td className="p-4 text-muted-foreground flex items-center gap-1.5 text-xs sm:text-sm">
-                    <X size={16} className="text-rose-500 shrink-0" /> Adds watermarks or paywalls
-                  </td>
-                  <td className="p-4 font-semibold text-emerald-500 flex items-center gap-1.5 text-xs sm:text-sm">
-                    <Check size={16} className="text-emerald-500 shrink-0" /> 100% Free forever (No hidden fees)
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
+      <Link
+        href="/"
+        className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] transition-colors"
+      >
+        <ArrowLeft size={14} /> Back to home
+      </Link>
 
-        {/* Recommended Free Tools */}
-        <div className="space-y-4 pt-4">
-          <h2 className="text-2xl font-bold text-foreground">Recommended Free Alternatives</h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <header className="space-y-3 border-b border-[var(--color-border)] pb-8">
+        <p className="krynn-kicker">
+          Comparison · {data.badge}
+        </p>
+        <h1 className="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[var(--color-foreground)]">
+          {data.title}
+        </h1>
+        <p className="text-base text-[var(--color-muted-foreground)] leading-relaxed max-w-2xl">
+          {data.description}
+        </p>
+      </header>
+
+      <div className="overflow-x-auto rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)]">
+        <table className="w-full text-left text-sm border-collapse">
+          <thead>
+            <tr className="border-b border-[var(--color-border)] text-xs text-[var(--color-muted-foreground)]">
+              <th className="p-4 font-semibold">Feature</th>
+              <th className="p-4 font-semibold">{data.competitor}</th>
+              <th className="p-4 font-semibold text-[var(--color-foreground)]">Krynn Tools</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-[var(--color-border)]">
+            <tr>
+              <td className="p-4 font-medium text-[var(--color-foreground)]">File privacy</td>
+              <td className="p-4 text-[var(--color-muted-foreground)]">
+                <span className="inline-flex items-center gap-1.5">
+                  <X size={14} className="shrink-0" /> Uploads to remote servers
+                </span>
+              </td>
+              <td className="p-4 text-[var(--color-foreground)]">
+                <span className="inline-flex items-center gap-1.5 font-medium">
+                  <Check size={14} className="text-[var(--color-success)] shrink-0" /> Local browser processing
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <td className="p-4 font-medium text-[var(--color-foreground)]">Limits</td>
+              <td className="p-4 text-[var(--color-muted-foreground)]">{data.limitsCompetitor}</td>
+              <td className="p-4 font-medium text-[var(--color-foreground)]">{data.krynnAdvantage}</td>
+            </tr>
+            <tr>
+              <td className="p-4 font-medium text-[var(--color-foreground)]">Account</td>
+              <td className="p-4 text-[var(--color-muted-foreground)]">Sign-up or upgrade prompt</td>
+              <td className="p-4 font-medium text-[var(--color-foreground)]">No account required</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      {recommendedTools.length > 0 && (
+        <section className="space-y-5">
+          <h2 className="text-xl font-bold tracking-[-0.02em] text-[var(--color-foreground)]">
+            Recommended alternatives
+          </h2>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {recommendedTools.map((t) => (
               <Link
                 key={t.slug}
                 href={`/${t.categorySlug}/${t.slug}`}
-                className="group flex flex-col justify-between p-6 rounded-2xl border border-border bg-card hover:border-primary/40 hover:shadow-md transition-all"
+                className="group tool-card justify-between"
               >
-                <div className="space-y-3">
-                  <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
-                    <KrynnIcon name={t.icon} size={20} weight="duotone" color="var(--color-primary)" />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-base text-foreground group-hover:text-primary transition-colors">
-                      {t.name}
-                    </h3>
-                    <p className="text-xs text-muted-foreground line-clamp-2 mt-1 leading-relaxed">
-                      {t.description}
-                    </p>
-                  </div>
+                <div>
+                  <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--color-border)] bg-[var(--color-muted)] text-[var(--color-foreground)] mb-3">
+                    <KrynnIcon name={t.icon} size={18} weight="regular" />
+                  </span>
+                  <h3 className="font-semibold text-sm text-[var(--color-foreground)] mb-1">
+                    {t.name}
+                  </h3>
+                  <p className="text-xs text-[var(--color-muted-foreground)] line-clamp-2">
+                    {t.description}
+                  </p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-border flex items-center justify-between text-xs font-semibold text-primary">
-                  <span>Open Free Utility</span>
-                  <CaretRight size={14} className="group-hover:translate-x-1 transition-transform" />
+                <div className="mt-3 pt-3 border-t border-[var(--color-border)] flex items-center justify-between text-xs font-medium text-[var(--color-foreground)]">
+                  <span>Open tool</span>
+                  <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
                 </div>
               </Link>
             ))}
           </div>
-        </div>
-      </div>
+        </section>
+      )}
     </div>
   );
 }

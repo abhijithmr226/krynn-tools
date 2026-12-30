@@ -1,4 +1,7 @@
 import { Link } from "wouter";
+import { tools } from "@/lib/tools";
+
+const TOOL_COUNT = tools.length;
 
 const COMPARE_DATA = [
   {
@@ -111,7 +114,7 @@ export default function HeicConverterAlternativePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             {[
               { value: "15+", label: "Image Tools" },
-              { value: "140+", label: "Total Tools" },
+              { value: String(TOOL_COUNT), label: "Total Tools" },
               { value: "$0", label: "Forever" },
               { value: "0", label: "Uploads Required" },
             ].map(s => (
@@ -213,8 +216,8 @@ export default function HeicConverterAlternativePage() {
               icon: "⚡",
             },
             {
-              title: "140+ Free Tools Included",
-              desc: "Beyond HEIC conversion, Krynn Tools includes image compression, resizing, background removal, and 120+ other tools across PDF, developer, AI writing, and more — all free.",
+              title: `${TOOL_COUNT} Free Tools Included`,
+              desc: `Beyond HEIC conversion, Krynn Tools packs ${TOOL_COUNT} free tools across image editing, PDF, developer, AI writing, and more — all free.`,
               icon: "🛠️",
             },
           ].map(item => (

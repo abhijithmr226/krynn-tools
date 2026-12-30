@@ -1,6 +1,6 @@
 import { lazy } from "react";
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const CompressImageTool = lazy(() => import("./CompressImageTool"));
 

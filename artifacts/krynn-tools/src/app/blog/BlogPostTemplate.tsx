@@ -1,9 +1,12 @@
-import { useMemo } from 'react';
-import { Link, useParams } from 'wouter';
-import { blogPosts } from '@/lib/blog-data';
-import { tools } from '@/lib/tools';
-import KrynnIcon from '@/components/common/KrynnIcon';
-import { ArrowLeft, Clock, Calendar, Sparkle, CaretRight } from '@phosphor-icons/react';
+import { useMemo } from "react";
+import { Link, useParams } from "wouter";
+import { blogPosts } from "@/lib/blog-data";
+import { tools } from "@/lib/tools";
+import KrynnIcon from "@/components/common/KrynnIcon";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import JsonLd from "@/components/common/JsonLd";
+import { generateArticleSchema, toIsoDate } from "@/lib/seo";
+import { ArrowLeft, ArrowRight } from "@phosphor-icons/react";
 
 export default function BlogPostTemplate() {
   const params = useParams<{ slug?: string }>();
@@ -18,95 +21,99 @@ export default function BlogPostTemplate() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background text-foreground py-10">
-      <div className="container-app max-w-4xl space-y-8">
-        <Link href="/blog" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-primary transition-colors">
-          <ArrowLeft size={14} /> Back to Blog
-        </Link>
+    <div className="container-app max-w-3xl py-12 sm:py-16 space-y-10">
+      <JsonLd id={`article-${post.slug}`} data={generateArticleSchema(post)} />
 
-        {/* Header Banner */}
-        <div className="space-y-4">
-          <div className="flex items-center gap-3 text-xs text-muted-foreground">
-            <span className="px-2.5 py-1 rounded-full font-semibold bg-primary/10 text-primary border border-primary/20">
-              {post.category}
-            </span>
-            <span className="flex items-center gap-1"><Calendar size={14} /> {post.date}</span>
-            <span className="flex items-center gap-1"><Clock size={14} /> {post.readingTime} read</span>
-          </div>
+      <Breadcrumbs
+        items={[
+          { label: "Blog", href: "/blog" },
+          { label: post.title },
+        ]}
+      />
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-foreground">
-            {post.title}
-          </h1>
+      <Link
+        href="/blog"
+        className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] transition-colors"
+      >
+        <ArrowLeft size={14} /> Back to Blog
+      </Link>
 
-          <p className="text-base sm:text-lg text-muted-foreground leading-relaxed border-l-4 border-primary pl-4 py-1 italic">
-            {post.description}
-          </p>
+      <header className="space-y-4 border-b border-[var(--color-border)] pb-8">
+        <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--color-muted-foreground)]">
+          <span className="krynn-kicker">{post.category}</span>
+          <span aria-hidden="true">·</span>
+          <time dateTime={toIsoDate(post.date)}>{post.date}</time>
+          <span aria-hidden="true">·</span>
+          <span>{post.readingTime} read</span>
         </div>
 
-        {/* Article Body */}
-        <article className="prose dark:prose-invert max-w-none space-y-6 text-foreground leading-relaxed text-sm sm:text-base">
-          <div className="p-6 rounded-2xl bg-card border border-border space-y-3">
-            <h2 className="text-xl font-bold flex items-center gap-2 text-foreground">
-              <Sparkle size={20} className="text-primary" /> Key Takeaways & Overview
-            </h2>
-            <p className="text-muted-foreground leading-relaxed text-sm">
-              In 2026, web productivity tools have evolved from slow server-side cloud utilities to 100% private, instant client-side WebAssembly apps. Krynn Tools provides 140+ browser utilities processing data entirely inside your local device memory.
+        <h1 className="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] leading-tight text-[var(--color-foreground)]">
+          {post.title}
+        </h1>
+
+        <p className="text-base text-[var(--color-muted-foreground)] leading-relaxed">
+          {post.description}
+        </p>
+      </header>
+
+      <article className="space-y-6 text-[15px] text-[var(--color-foreground)] leading-relaxed">
+        <h2 className="text-xl font-bold tracking-[-0.02em]">
+          Why browser-based processing matters
+        </h2>
+        <p className="text-[var(--color-muted-foreground)]">
+          When working with sensitive PDF documents, spreadsheets, developer tokens, or private images, uploading files to remote cloud servers adds unnecessary risk, waiting time, and file size caps. Krynn Tools executes directly in your browser memory so your files never leave your device.
+        </p>
+
+        <div className="grid gap-6 sm:grid-cols-2 py-6 border-t border-b border-[var(--color-border)]">
+          <div>
+            <h3 className="font-semibold text-sm text-[var(--color-foreground)] mb-1">
+              01. Local privacy
+            </h3>
+            <p className="text-sm text-[var(--color-muted-foreground)] leading-relaxed">
+              Processing runs inside your device browser with zero server uploads or stored copies.
             </p>
           </div>
-
-          <h2 className="text-2xl font-bold text-foreground">Why Browser-Based Privacy Matters in 2026</h2>
-          <p>
-            When processing sensitive PDF invoices, financial spreadsheets, developer JWT tokens, or proprietary client images, uploading files to remote servers introduces security risks, network latency, and strict file size caps.
-          </p>
-
-          <div className="grid gap-4 sm:grid-cols-2 my-6">
-            <div className="p-5 rounded-2xl bg-card border border-border space-y-2">
-              <h3 className="font-bold text-base text-foreground">🔒 100% Private Processing</h3>
-              <p className="text-xs text-muted-foreground leading-relaxed">
-                All algorithms run locally in WebAssembly and browser JS engine. Zero bytes leave your browser.
-              </p>
-            </div>
-            <div className="p-5 rounded-2xl bg-card border border-border space-y-2">
-              <h3 className="font-bold text-base text-foreground">⚡ Zero Queue Waiting</h3>
-              <p className="text-xs text-muted-foreground leading-relaxed">
-                Instant execution without server queue delays, file limits, or mandatory email registration.
-              </p>
-            </div>
-          </div>
-        </article>
-
-        {/* Recommended Free Tools Section */}
-        <div className="space-y-4 pt-8 border-t border-border">
-          <h2 className="text-xl font-bold text-foreground">Try These Related Free Web Tools</h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {recommendedTools.map((t) => (
-              <Link
-                key={t.slug}
-                href={`/${t.categorySlug}/${t.slug}`}
-                className="group flex flex-col justify-between p-5 rounded-2xl border border-border bg-card hover:border-primary/40 hover:shadow-md transition-all"
-              >
-                <div className="space-y-2">
-                  <div className="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center">
-                    <KrynnIcon name={t.icon} size={18} weight="duotone" color="var(--color-primary)" />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-sm text-foreground group-hover:text-primary transition-colors">
-                      {t.name}
-                    </h3>
-                    <p className="text-xs text-muted-foreground line-clamp-2 mt-0.5">
-                      {t.description}
-                    </p>
-                  </div>
-                </div>
-                <div className="mt-3 pt-2 border-t border-border flex items-center justify-between text-xs font-semibold text-primary">
-                  <span>Use Tool</span>
-                  <CaretRight size={12} className="group-hover:translate-x-1 transition-transform" />
-                </div>
-              </Link>
-            ))}
+          <div>
+            <h3 className="font-semibold text-sm text-[var(--color-foreground)] mb-1">
+              02. Instant turnaround
+            </h3>
+            <p className="text-sm text-[var(--color-muted-foreground)] leading-relaxed">
+              No upload queues, registration walls, or hourly task caps blocking your workflow.
+            </p>
           </div>
         </div>
-      </div>
+      </article>
+
+      <section className="space-y-5 pt-4">
+        <h2 className="text-xl font-bold tracking-[-0.02em] text-[var(--color-foreground)]">
+          Related free tools
+        </h2>
+        <div className="grid gap-3 sm:grid-cols-2">
+          {recommendedTools.map((t) => (
+            <Link
+              key={t.slug}
+              href={`/${t.categorySlug}/${t.slug}`}
+              className="group krynn-glass-card flex items-center gap-3 p-3.5"
+            >
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[var(--color-border)] bg-[var(--color-muted)] text-[var(--color-foreground)] group-hover:border-[var(--color-primary)] group-hover:text-[var(--color-primary)] transition-colors">
+                <KrynnIcon name={t.icon} size={18} weight="regular" />
+              </span>
+              <div className="min-w-0 flex-1">
+                <div className="font-semibold text-sm text-[var(--color-foreground)] truncate">
+                  {t.name}
+                </div>
+                <div className="text-xs text-[var(--color-muted-foreground)] truncate">
+                  {t.category}
+                </div>
+              </div>
+              <ArrowRight
+                size={14}
+                className="text-[var(--color-muted-foreground)] group-hover:translate-x-0.5 transition-transform shrink-0"
+              />
+            </Link>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

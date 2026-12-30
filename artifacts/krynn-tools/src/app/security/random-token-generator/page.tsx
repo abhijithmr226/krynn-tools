@@ -1,6 +1,6 @@
 import { getRelatedTools, getTool } from "@/lib/tools";
 import RandomTokenGeneratorTool from "./RandomTokenGeneratorTool";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 
 const tool = getTool("security", "random-token-generator")!;

@@ -34,6 +34,7 @@ async function generateSitemap() {
 
   // 2. Static pages
   const staticPages: { slug: string; date?: string }[] = [
+    { slug: "search" },
     { slug: "about" },
     { slug: "contact" },
     { slug: "blog" },

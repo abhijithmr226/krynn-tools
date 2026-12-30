@@ -1,8 +1,17 @@
-import { createRoot } from 'react-dom/client';
-import '@/lib/ai-client';
+import { createRoot } from "react-dom/client";
+import { registerSW } from "virtual:pwa-register";
+import App from "./App";
+import "./index.css";
 
-import App from './App';
+if (import.meta.env.PROD) {
+  registerSW({ immediate: true });
+} else if ("serviceWorker" in navigator) {
+  // Clean up any dev-mode service worker so Vite prebundled React chunks never mismatch
+  navigator.serviceWorker.getRegistrations().then((registrations) => {
+    for (const registration of registrations) {
+      registration.unregister();
+    }
+  });
+}
 
-import './index.css';
-
-createRoot(document.getElementById('root')!).render(<App />);
+createRoot(document.getElementById("root")!).render(<App />);

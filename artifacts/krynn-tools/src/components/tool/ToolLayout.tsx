@@ -1,14 +1,21 @@
 import { useState, useCallback, useEffect, useMemo } from "react";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import Breadcrumbs from "../layout/Breadcrumbs";
-import StickyMobileCTA from "./StickyMobileCTA";
-import AdSlot from "../AdSlot";
-import { categories, tools, type CompleteGuideSection } from "@/lib/tools";
+import { categories, tools } from "@/lib/tools";
+import { useWorkspace } from "@/lib/workspace-store";
 import KrynnIcon from "../common/KrynnIcon";
-import { CaretRight, Upload, CheckCircle, Shield, Lightning, DeviceMobile, Star } from "../common/KrynnIcon";
-
-
-/* ── File Drop Zone ── */
+import JsonLd from "../common/JsonLd";
+import { generateFaqSchema, generateToolSchema } from "@/lib/seo";
+import {
+  ArrowRight,
+  CaretDown,
+  UploadSimple,
+  PushPin,
+  CornersOut,
+  CornersIn,
+  Keyboard,
+  X,
+} from "@phosphor-icons/react";
 
 interface FileDropZoneProps {
   accept?: string;
@@ -16,7 +23,11 @@ interface FileDropZoneProps {
   label?: string;
 }
 
-export function FileDropZone({ accept = ".pdf,.jpg,.jpeg,.png,.webp", onFile, label }: FileDropZoneProps) {
+export function FileDropZone({
+  accept = ".pdf,.jpg,.jpeg,.png,.webp",
+  onFile,
+  label,
+}: FileDropZoneProps) {
   const [dragActive, setDragActive] = useState(false);
 
   const handleDrag = useCallback((e: React.DragEvent) => {
@@ -26,16 +37,22 @@ export function FileDropZone({ accept = ".pdf,.jpg,.jpeg,.png,.webp", onFile, la
     else if (e.type === "dragleave") setDragActive(false);
   }, []);
 
-  const handleDrop = useCallback((e: React.DragEvent) => {
-    e.preventDefault();
-    e.stopPropagation();
-    setDragActive(false);
-    if (e.dataTransfer.files?.[0]) onFile(e.dataTransfer.files[0]);
-  }, [onFile]);
+  const handleDrop = useCallback(
+    (e: React.DragEvent) => {
+      e.preventDefault();
+      e.stopPropagation();
+      setDragActive(false);
+      if (e.dataTransfer.files?.[0]) onFile(e.dataTransfer.files[0]);
+    },
+    [onFile]
+  );
 
-  const handleChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
-    if (e.target.files?.[0]) onFile(e.target.files[0]);
-  }, [onFile]);
+  const handleChange = useCallback(
+    (e: React.ChangeEvent<HTMLInputElement>) => {
+      if (e.target.files?.[0]) onFile(e.target.files[0]);
+    },
+    [onFile]
+  );
 
   return (
     <form
@@ -45,18 +62,28 @@ export function FileDropZone({ accept = ".pdf,.jpg,.jpeg,.png,.webp", onFile, la
       onDrop={handleDrop}
       className={`drop-zone ${dragActive ? "active" : ""}`}
     >
-      <input type="file" accept={accept} onChange={handleChange} className="hidden" id="file-upload" />
-      <label htmlFor="file-upload" className="cursor-pointer">
-        <div className="flex flex-col items-center gap-4">
-          <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center">
-            <Upload size={28} weight="duotone" className="text-primary" />
+      <input
+        type="file"
+        accept={accept}
+        onChange={handleChange}
+        className="hidden"
+        id="file-upload"
+      />
+      <label htmlFor="file-upload" className="cursor-pointer block">
+        <div className="flex flex-col items-center gap-3">
+          <div className="flex h-12 w-12 items-center justify-center rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-foreground)]">
+            <UploadSimple size={22} weight="regular" />
           </div>
           <div>
-            <p className="text-base font-semibold text-foreground">{label || "Drag & drop your file here"}</p>
-            <p className="mt-1.5 text-sm text-muted-foreground">or click to browse files</p>
+            <p className="text-[15px] font-semibold text-[var(--color-foreground)]">
+              {label || "Drop your file here"}
+            </p>
+            <p className="mt-1 text-sm text-[var(--color-muted-foreground)]">
+              or click to browse from your device
+            </p>
           </div>
-          <p className="text-xs text-muted-foreground">
-            Supports: {accept.replace(/\./g, "").toUpperCase().split(",").join(", ")}
+          <p className="font-mono text-[11px] text-[var(--color-muted-foreground)]">
+            {accept.replace(/\./g, "").toUpperCase().split(",").join(" · ")}
           </p>
         </div>
       </label>
@@ -64,74 +91,44 @@ export function FileDropZone({ accept = ".pdf,.jpg,.jpeg,.png,.webp", onFile, la
   );
 }
 
-/* ── Trust Badges ── */
-
-interface TrustBadge {
-  icon: typeof Shield;
-  label: string;
-}
-
-interface TrustStripProps {
-  items?: TrustBadge[];
-}
-
-const DEFAULT_TRUST_ITEMS: TrustBadge[] = [
-  { icon: Shield, label: "Files processed locally" },
-  { icon: Lightning, label: "Instant processing" },
-  { icon: CheckCircle, label: "100% free forever" },
-  { icon: DeviceMobile, label: "Works on mobile" },
-];
-
-/** Use for AI-powered tools that call a remote API */
-export const AI_TRUST_BADGES: TrustBadge[] = [
-  { icon: CheckCircle, label: "No signup required" },
-  { icon: Lightning, label: "Generated by AI" },
-  { icon: Shield, label: "Not stored after use" },
-  { icon: DeviceMobile, label: "Works on mobile" },
-];
-
-/** Use for network-dependent tools (e.g. speed test) */
-export const NETWORK_TRUST_BADGES: TrustBadge[] = [
-  { icon: CheckCircle, label: "No signup required" },
-  { icon: Lightning, label: "Real-time measurement" },
-  { icon: Shield, label: "100% free forever" },
-  { icon: DeviceMobile, label: "Works on mobile" },
-];
-
-
-export function TrustStrip({ items }: TrustStripProps) {
-  const badges = items ?? DEFAULT_TRUST_ITEMS;
-
+export function TrustStrip() {
+  const items = [
+    "Files processed locally",
+    "Instant browser execution",
+    "Free with no signup",
+    "Works on mobile",
+  ];
   return (
-    <div className="flex flex-wrap items-center justify-center gap-2 px-4">
-      {badges.map(({ icon: Icon, label }) => (
-        <span key={label} className="badge badge-muted flex items-center gap-1.5 px-3 py-1.5 text-xs">
-          <Icon size={14} weight="fill" className="text-muted-foreground" />
-          <span className="font-medium text-muted-foreground">{label}</span>
+    <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-[var(--color-muted-foreground)]">
+      {items.map((item, idx) => (
+        <span key={item} className="inline-flex items-center gap-3">
+          {idx > 0 && <span aria-hidden="true">·</span>}
+          <span>{item}</span>
         </span>
       ))}
     </div>
   );
 }
 
-/* ── How To Use ── */
-
-interface HowToUseProps { steps: string[]; }
+interface HowToUseProps {
+  steps: string[];
+}
 
 export function HowToUse({ steps }: HowToUseProps) {
   return (
-    <section className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-      <h2 className="text-lg font-bold mb-6 flex items-center gap-2">
-        <div className="w-6 h-6 rounded-md bg-primary/10 flex items-center justify-center">
-          <KrynnIcon name="ListNumbers" size={16} color="var(--color-primary)" weight="duotone" />
-        </div>
-        How to Use
+    <section className="pt-8 border-t border-[var(--color-border)]">
+      <h2 className="mb-6 text-xl font-bold tracking-[-0.02em] text-[var(--color-foreground)]">
+        How to use
       </h2>
       <ol className="space-y-4">
         {steps.map((step, i) => (
-          <li key={i} className="flex gap-4">
-            <span className="w-7 h-7 shrink-0 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center">{i + 1}</span>
-            <span className="pt-0.5 text-sm text-muted-foreground leading-relaxed">{step}</span>
+          <li key={i} className="flex items-start gap-4">
+            <span className="font-mono text-xs font-semibold text-[var(--color-muted-foreground)] tabular-nums pt-0.5 w-6 shrink-0">
+              {String(i + 1).padStart(2, "0")}.
+            </span>
+            <span className="text-sm text-[var(--color-muted-foreground)] leading-relaxed">
+              {step}
+            </span>
           </li>
         ))}
       </ol>
@@ -139,34 +136,37 @@ export function HowToUse({ steps }: HowToUseProps) {
   );
 }
 
-/* ── FAQ Accordion ── */
+interface FAQItem {
+  question: string;
+  answer: string;
+}
 
-interface FAQItem { question: string; answer: string; }
-interface FAQProps { items: FAQItem[]; }
+interface FAQProps {
+  items: FAQItem[];
+}
 
 export function FAQ({ items }: FAQProps) {
   return (
-    <section className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-      <h2 className="text-lg font-bold mb-6 flex items-center gap-2">
-        <div className="w-6 h-6 rounded-md bg-primary/10 flex items-center justify-center">
-          <KrynnIcon name="Question" size={16} color="var(--color-primary)" weight="duotone" />
-        </div>
-        Frequently Asked Questions
+    <section className="pt-8 border-t border-[var(--color-border)]">
+      <h2 className="mb-5 text-xl font-bold tracking-[-0.02em] text-[var(--color-foreground)]">
+        Frequently asked questions
       </h2>
-      <div>
+      <div className="border-t border-[var(--color-border)]">
         {items.map((item, i) => (
           <details
             key={i}
-            className="group"
+            className="group border-b border-[var(--color-border)] py-4"
           >
-            <summary className="cursor-pointer min-h-[48px] py-4 flex items-center justify-between gap-4 font-semibold text-sm text-foreground group-open:text-primary outline-none list-none [&::-webkit-details-marker]:hidden">
+            <summary className="cursor-pointer list-none font-semibold text-sm text-[var(--color-foreground)] flex items-center justify-between gap-4">
               <span>{item.question}</span>
-              <span className="transition-transform duration-200 group-open:rotate-180 shrink-0">
-                <KrynnIcon name="CaretDown" size={16} weight="bold" />
-              </span>
+              <CaretDown
+                size={15}
+                className="shrink-0 text-[var(--color-muted-foreground)] transition-transform duration-150 group-open:rotate-180"
+              />
             </summary>
-            <p className="pb-4 text-sm text-muted-foreground leading-relaxed">{item.answer}</p>
-            {i < items.length - 1 && <div className="border-t border-border" />}
+            <p className="mt-2.5 text-sm text-[var(--color-muted-foreground)] leading-relaxed max-w-3xl">
+              {item.answer}
+            </p>
           </details>
         ))}
       </div>
@@ -174,42 +174,45 @@ export function FAQ({ items }: FAQProps) {
   );
 }
 
-/* ── Related Tools ── */
-
 interface RelatedToolsProps {
   tools: Array<{ name: string; slug: string; categorySlug: string }>;
 }
 
 export function RelatedTools({ tools: relatedTools }: RelatedToolsProps) {
   return (
-    <section className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-      <h2 className="text-lg font-bold mb-6 flex items-center gap-2">
-        <div className="w-6 h-6 rounded-md bg-primary/10 flex items-center justify-center">
-          <KrynnIcon name="Link" size={16} color="var(--color-primary)" weight="duotone" />
-        </div>
-        Related Tools
+    <section className="pt-8 border-t border-[var(--color-border)]">
+      <h2 className="mb-5 text-xl font-bold tracking-[-0.02em] text-[var(--color-foreground)]">
+        Related tools
       </h2>
       <div className="grid gap-3 sm:grid-cols-2">
         {relatedTools.map((t) => {
-          const fullTool = tools.find((x) => x.slug === t.slug && x.categorySlug === t.categorySlug);
+          const fullTool = tools.find(
+            (x) => x.slug === t.slug && x.categorySlug === t.categorySlug
+          );
           const cat = categories.find((c) => c.slug === t.categorySlug);
-          const color = cat?.color ?? "var(--color-primary)";
           const iconName = fullTool?.icon ?? "Lightning";
 
           return (
             <Link
-              key={t.slug}
+              key={`${t.categorySlug}-${t.slug}`}
               href={`/${t.categorySlug}/${t.slug}`}
-              className="group flex items-center gap-3 p-3.5 rounded-xl border border-border bg-muted hover:border-primary/30 transition-all duration-200"
+              className="group krynn-glass-card flex items-center gap-3 p-3.5"
             >
-              <div className="w-10 h-10 shrink-0 rounded-lg flex items-center justify-center group-hover:scale-105 transition-transform" style={{ background: `${color}18` }}>
-                <KrynnIcon name={iconName} size={20} weight="duotone" color={color} />
-              </div>
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[var(--color-border)] bg-[var(--color-muted)] text-[var(--color-foreground)] group-hover:border-[var(--color-primary)] group-hover:text-[var(--color-primary)] group-hover:shadow-[0_0_16px_rgba(244,31,35,0.28)] transition-all">
+                <KrynnIcon name={iconName} size={18} weight="regular" />
+              </span>
               <div className="min-w-0 flex-1">
-                <div className="font-medium text-sm text-foreground truncate group-hover:text-primary transition-colors">{t.name}</div>
-                <div className="text-xs text-muted-foreground">Free Browser Tool</div>
+                <div className="font-semibold text-sm text-[var(--color-foreground)] truncate">
+                  {t.name}
+                </div>
+                <div className="text-xs text-[var(--color-muted-foreground)] truncate">
+                  {cat?.name ?? "Browser tool"}
+                </div>
               </div>
-              <CaretRight size={14} className="text-muted-foreground group-hover:translate-x-0.5 transition-transform" />
+              <ArrowRight
+                size={14}
+                className="text-[var(--color-muted-foreground)] group-hover:text-[var(--color-foreground)] group-hover:translate-x-0.5 transition-all shrink-0"
+              />
             </Link>
           );
         })}
@@ -218,59 +221,10 @@ export function RelatedTools({ tools: relatedTools }: RelatedToolsProps) {
   );
 }
 
-function StarRatingBar({ toolSlug }: { toolSlug: string }) {
-  const [rating, setRating] = useState<number | null>(null);
-  const [hoverRating, setHoverRating] = useState<number | null>(null);
-  const [voted, setVoted] = useState(false);
-
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem(`rating_${toolSlug}`);
-      if (saved) {
-        setRating(Number(saved));
-        setVoted(true);
-      }
-    } catch {}
-  }, [toolSlug]);
-
-  const handleRate = (score: number) => {
-    setRating(score);
-    setVoted(true);
-    try {
-      localStorage.setItem(`rating_${toolSlug}`, String(score));
-    } catch {}
-  };
-
-  const activeScore = hoverRating ?? rating ?? 5;
-
-  return (
-    <div className="mt-3 inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3.5 py-1 text-xs text-muted-foreground shadow-sm backdrop-blur-sm">
-      <div className="flex items-center gap-0.5" onMouseLeave={() => setHoverRating(null)}>
-        {[1, 2, 3, 4, 5].map((star) => (
-          <button
-            key={star}
-            type="button"
-            onClick={() => handleRate(star)}
-            onMouseEnter={() => setHoverRating(star)}
-            className="p-0.5 transition-transform hover:scale-110 focus:outline-none"
-            title={`Rate ${star} star${star > 1 ? "s" : ""}`}
-          >
-            <Star
-              size={14}
-              weight={star <= activeScore ? "fill" : "regular"}
-              className={star <= activeScore ? "text-amber-400" : "text-muted-foreground/30"}
-            />
-          </button>
-        ))}
-      </div>
-      <span className="font-semibold text-foreground">4.9/5</span>
-      <span className="opacity-60">&middot;</span>
-      <span>{voted ? "Thanks for rating!" : "(1,280 reviews)"}</span>
-    </div>
-  );
+export interface CompleteGuideSection {
+  heading: string;
+  body: string[];
 }
-
-/* ── Tool Layout (main) ── */
 
 interface ToolLayoutProps {
   title: string;
@@ -282,9 +236,19 @@ interface ToolLayoutProps {
   schema?: object;
   categorySlug?: string;
   toolSlug?: string;
-  trustBadges?: TrustBadge[];
+  trustBadges?: Array<{ icon: unknown; label: string }>;
   completeGuide?: CompleteGuideSection[];
-  h1?: string;
+}
+
+function isEditableElement(target: EventTarget | null): boolean {
+  if (!(target instanceof HTMLElement)) return false;
+  const tag = target.tagName.toLowerCase();
+  return (
+    tag === "input" ||
+    tag === "textarea" ||
+    tag === "select" ||
+    target.isContentEditable
+  );
 }
 
 export function ToolLayout({
@@ -295,239 +259,316 @@ export function ToolLayout({
   faq,
   relatedTools,
   schema,
-  categorySlug,
-  toolSlug,
-  trustBadges,
+  categorySlug: categorySlugProp,
+  toolSlug: toolSlugProp,
   completeGuide,
-  h1,
 }: ToolLayoutProps) {
-  const category = categorySlug ? categories.find((c) => c.slug === categorySlug) : undefined;
-  const categoryName = category?.name ?? categorySlug;
+  const [pathname] = useLocation();
+  const { isFavorite, toggleFavorite, focusMode, setFocusMode, toggleFocusMode } =
+    useWorkspace();
+  const [shortcutsOpen, setShortcutsOpen] = useState(false);
 
-  const effectiveHowToUse = useMemo(() => {
-    if (howToUse && howToUse.length > 0) return howToUse;
-    return [
-      `Select or upload your input into the ${title} workspace above.`,
-      `Configure settings or options to match your requirements.`,
-      `Click the primary action button to process your request instantly.`,
-      `Download or copy your result — 100% free, private, with zero watermarks.`,
-    ];
-  }, [howToUse, title]);
-
-  const effectiveFaq = useMemo(() => {
-    if (faq && faq.length > 0) return faq;
-    return [
-      {
-        question: `Is ${title} completely free to use?`,
-        answer: `Yes, ${title} on Krynn Tools is 100% free with no signup, no subscriptions, and no hidden limitations.`,
-      },
-      {
-        question: `Are my files and data safe when using ${title}?`,
-        answer: `Absolutely. ${title} operates entirely within your web browser using client-side Web APIs. Your data is never uploaded to external servers.`,
-      },
-      {
-        question: `Do I need to download or install software for ${title}?`,
-        answer: `No software installation or browser plugin is needed. ${title} runs instantly in any modern web browser.`,
-      },
-      {
-        question: `Does ${title} work on mobile devices?`,
-        answer: `Yes, ${title} is optimized for mobile phones, tablets, laptops, and desktop computers.`,
-      },
-    ];
-  }, [faq, title]);
-
-  const effectiveCompleteGuide = useMemo(() => {
-    if (completeGuide && completeGuide.length > 0) return completeGuide;
-    if (categorySlug && toolSlug) {
-      const found = tools.find((t) => t.slug === toolSlug && t.categorySlug === categorySlug);
-      if (found?.guide && found.guide.length > 0) return found.guide;
+  // Auto-resolve route slugs so every tool page gets pin/focus/quick-switch support
+  const { categorySlug, toolSlug } = useMemo(() => {
+    if (categorySlugProp && toolSlugProp) {
+      return { categorySlug: categorySlugProp, toolSlug: toolSlugProp };
     }
-    return null;
-  }, [completeGuide, categorySlug, toolSlug]);
+    const parts = pathname.split("/").filter(Boolean);
+    if (parts.length >= 2) {
+      return {
+        categorySlug: categorySlugProp ?? parts[0],
+        toolSlug: toolSlugProp ?? parts[1],
+      };
+    }
+    return { categorySlug: categorySlugProp, toolSlug: toolSlugProp };
+  }, [pathname, categorySlugProp, toolSlugProp]);
+
+  const category = categorySlug
+    ? categories.find((c) => c.slug === categorySlug)
+    : undefined;
+  const categoryName = category?.name ?? categorySlug;
+  const currentTool =
+    categorySlug && toolSlug
+      ? tools.find((t) => t.categorySlug === categorySlug && t.slug === toolSlug)
+      : undefined;
+  const pinned =
+    categorySlug && toolSlug ? isFavorite(categorySlug, toolSlug) : false;
+
+  // Quick-switch sibling tools right inside the workspace header
+  const quickSwitchTools = useMemo(() => {
+    if (relatedTools.length > 0) return relatedTools.slice(0, 5);
+    if (!categorySlug) return [];
+    return tools
+      .filter((t) => t.categorySlug === categorySlug && t.slug !== toolSlug)
+      .slice(0, 5)
+      .map((t) => ({ name: t.name, slug: t.slug, categorySlug: t.categorySlug }));
+  }, [relatedTools, categorySlug, toolSlug]);
+
+  // Tool workspace keyboard shortcuts: P = pin, F = focus mode, ? = shortcuts, Esc = exit
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === "Escape") {
+        setShortcutsOpen(false);
+        if (focusMode) setFocusMode(false);
+        return;
+      }
+      if (isEditableElement(e.target)) return;
+      const key = e.key.toLowerCase();
+      if (key === "f") {
+        e.preventDefault();
+        toggleFocusMode();
+      } else if (key === "p" && currentTool) {
+        e.preventDefault();
+        toggleFavorite(currentTool.categorySlug, currentTool.slug);
+      } else if (e.key === "?") {
+        e.preventDefault();
+        setShortcutsOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [focusMode, setFocusMode, toggleFocusMode, toggleFavorite, currentTool]);
 
   const breadcrumbItems = [
     ...(categoryName ? [{ label: categoryName, href: `/${categorySlug}` }] : []),
-    ...(toolSlug ? [{ label: title }] : []),
+    ...(toolSlug ? [{ label: currentTool?.name ?? title }] : []),
   ];
+
+  const shortcutItems = [
+    { keys: "⌘K", label: "Open command palette" },
+    { keys: "P", label: "Pin or unpin current tool" },
+    { keys: "F", label: "Toggle focus mode" },
+    { keys: "⌘↵", label: "Run primary action (supported tools)" },
+    { keys: "Esc", label: "Exit focus mode or close panel" },
+    { keys: "?", label: "Toggle shortcuts help" },
+  ];
+
+  if (focusMode) {
+    return (
+      <div className="min-h-screen bg-[var(--color-background)] flex flex-col">
+        <div className="sticky top-0 z-40 h-14 border-b border-[var(--color-border)] bg-[var(--color-surface)]">
+          <div className="mx-auto max-w-5xl h-full px-4 sm:px-6 flex items-center justify-between gap-4">
+            <div className="flex items-center gap-3 min-w-0">
+              <span className="text-xs font-medium text-[var(--color-muted-foreground)] hidden sm:inline">
+                Focus mode
+              </span>
+              <span className="text-[var(--color-border)] hidden sm:inline" aria-hidden="true">
+                /
+              </span>
+              <span className="text-sm font-semibold text-[var(--color-foreground)] truncate">
+                {currentTool?.name ?? title}
+              </span>
+            </div>
+            <div className="flex items-center gap-2 shrink-0">
+              {currentTool && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    toggleFavorite(currentTool.categorySlug, currentTool.slug)
+                  }
+                  aria-label={pinned ? "Unpin tool" : "Pin tool"}
+                  className={`inline-flex items-center gap-1.5 h-8 px-3 rounded-full border text-xs font-semibold transition-all cursor-pointer ${
+                    pinned
+                      ? "border-[var(--color-primary)] text-[var(--color-primary)] bg-[var(--color-primary)]/10 shadow-[0_0_14px_rgba(244,31,35,0.22)]"
+                      : "border-[var(--color-border)] text-[var(--color-muted-foreground)] hover:border-[var(--color-primary)] hover:text-[var(--color-foreground)]"
+                  }`}
+                >
+                  <PushPin size={14} weight={pinned ? "fill" : "regular"} />
+                  <span className="hidden sm:inline">{pinned ? "Pinned" : "Pin"}</span>
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => setFocusMode(false)}
+                className="inline-flex items-center gap-1.5 h-8 px-3.5 rounded-full border border-[var(--color-border)] bg-[var(--color-background)] text-xs font-semibold text-[var(--color-foreground)] hover:border-[var(--color-primary)] transition-colors cursor-pointer"
+              >
+                <CornersIn size={14} />
+                Exit focus
+                <kbd className="hidden sm:inline font-mono text-[10px] text-[var(--color-muted-foreground)] border-l border-[var(--color-border)] pl-1.5 ml-0.5">
+                  Esc
+                </kbd>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div className="mx-auto w-full max-w-5xl flex-1 px-4 sm:px-6 py-6 sm:py-8">
+          <div className="workspace-card">{children}</div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <>
-      {/* ── Hero ── */}
-      <section className="relative overflow-hidden border-b border-border bg-muted">
+      <div className="relative overflow-hidden border-b border-[var(--color-border)] bg-[var(--color-surface)]">
         <div
-          className="absolute pointer-events-none opacity-20 blur-[100px]"
-          style={{
-            top: "-30%", right: "-10%", width: "400px", height: "400px", borderRadius: "50%",
-            background: `radial-gradient(circle, ${category?.color ?? "var(--color-primary)"} 0%, transparent 70%)`,
-          }}
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-56 w-[760px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(244,31,35,0.14),transparent_70%)] dark:bg-[radial-gradient(ellipse_at_center,rgba(244,31,35,0.22),transparent_70%)]"
         />
-        <div className="container-app relative z-10 py-6 sm:py-8 lg:py-10">
+        <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-7 sm:py-10">
           {breadcrumbItems.length > 0 && <Breadcrumbs items={breadcrumbItems} />}
 
-          <div className="mt-3 text-center max-w-2xl mx-auto">
-            {category && (
-              <span
-                className="badge mb-3 text-xs font-semibold"
-                style={{ backgroundColor: `${category.color}15`, color: category.color, borderColor: `${category.color}25` }}
-              >
-                <KrynnIcon name={category.icon} size={14} weight="duotone" color={category.color} />
-                {category.name}
-              </span>
-            )}
-            <h1 className="mb-2 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-foreground">{h1 || title}</h1>
-            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">{subtitle}</p>
-            <StarRatingBar toolSlug={toolSlug || title} />
-          </div>
-        </div>
-      </section>
-
-      {/* ── Tool Workspace ── */}
-      <section className="container-app py-6 sm:py-8">
-        <div className="max-w-3xl mx-auto space-y-4">
-          <div className="workspace-card">{children}</div>
-          <AdSlot position="below-tool" />
-          <TrustStrip items={trustBadges} />
-        </div>
-      </section>
-
-      {/* ── Secondary Sections ── */}
-      <section className="border-t border-border bg-muted">
-        <div className="container-app py-8 sm:py-10 space-y-6 sm:space-y-8">
-          {/* ── Detailed Technical & User Guide Section (AdSense High Value Content) ── */}
-          <section className="rounded-2xl border border-border bg-card p-6 sm:p-8 space-y-6">
-            <div className="flex items-center gap-3 border-b border-border pb-4">
-              <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
-                <KrynnIcon name="BookOpen" size={18} color="var(--color-primary)" weight="duotone" />
-              </div>
-              <h2 className="text-xl font-bold text-foreground">{effectiveCompleteGuide ? effectiveCompleteGuide[0].heading.replace(/:.*/, '') : `Complete Guide to ${title}`}</h2>
+          <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+            <div className="min-w-0">
+              {category && (
+                <p className="krynn-kicker mb-2.5">
+                  {category.name}
+                </p>
+              )}
+              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-[-0.03em] text-[var(--color-foreground)] mb-2">
+                {title}
+              </h1>
+              <p className="text-sm sm:text-base text-[var(--color-muted-foreground)] leading-relaxed max-w-2xl">
+                {subtitle}
+              </p>
             </div>
 
-            <div className="prose max-w-none text-sm text-muted-foreground leading-relaxed space-y-4">
-              {effectiveCompleteGuide ? (
-                effectiveCompleteGuide.map((section, si) => (
-                  <div key={si}>
-                    {si > 0 && <h3 className="text-base font-bold text-foreground mt-4">{section.heading}</h3>}
-                    {section.body.map((p, pi) => (
-                      <p key={pi}>{p}</p>
+            {/* Workspace Toolbar */}
+            <div className="relative flex items-center gap-2 shrink-0 sm:pt-1">
+              {currentTool && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    toggleFavorite(currentTool.categorySlug, currentTool.slug)
+                  }
+                  aria-label={pinned ? "Unpin from workbench" : "Pin to workbench"}
+                  title={pinned ? "Unpin (P)" : "Pin to favorites (P)"}
+                  className={`inline-flex items-center gap-1.5 h-9 px-3.5 rounded-full border text-xs font-semibold transition-all whitespace-nowrap cursor-pointer ${
+                    pinned
+                      ? "border-[var(--color-primary)] text-[var(--color-primary)] bg-[var(--color-primary)]/10 shadow-[0_0_16px_rgba(244,31,35,0.22)]"
+                      : "border-[var(--color-border)] bg-[var(--color-background)]/80 text-[var(--color-muted-foreground)] hover:border-[var(--color-primary)] hover:text-[var(--color-foreground)]"
+                  }`}
+                >
+                  <PushPin size={14} weight={pinned ? "fill" : "regular"} />
+                  {pinned ? "Pinned" : "Pin"}
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={toggleFocusMode}
+                title="Focus mode (F)"
+                className="inline-flex items-center gap-1.5 h-9 px-3.5 rounded-full border border-[var(--color-border)] bg-[var(--color-background)]/80 text-xs font-semibold text-[var(--color-muted-foreground)] hover:border-[var(--color-primary)] hover:text-[var(--color-foreground)] transition-colors whitespace-nowrap cursor-pointer"
+              >
+                <CornersOut size={14} />
+                <span className="hidden sm:inline">Focus</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setShortcutsOpen((prev) => !prev)}
+                aria-label="Keyboard shortcuts"
+                title="Keyboard shortcuts (?)"
+                className="inline-flex items-center justify-center h-9 w-9 rounded-full border border-[var(--color-border)] bg-[var(--color-background)]/80 text-[var(--color-muted-foreground)] hover:border-[var(--color-primary)] hover:text-[var(--color-foreground)] transition-colors shrink-0 cursor-pointer"
+              >
+                <Keyboard size={16} />
+              </button>
+
+              {shortcutsOpen && (
+                <div className="absolute right-0 top-[calc(100%+8px)] z-40 w-72 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 shadow-[var(--shadow-lg)]">
+                  <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-[var(--color-border)]">
+                    <span className="text-xs font-semibold text-[var(--color-foreground)]">
+                      Keyboard shortcuts
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setShortcutsOpen(false)}
+                      aria-label="Close shortcuts"
+                      className="text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] cursor-pointer"
+                    >
+                      <X size={14} />
+                    </button>
+                  </div>
+                  <div className="space-y-2">
+                    {shortcutItems.map((item) => (
+                      <div
+                        key={item.keys}
+                        className="flex items-center justify-between gap-3 text-xs"
+                      >
+                        <span className="text-[var(--color-muted-foreground)]">
+                          {item.label}
+                        </span>
+                        <kbd className="font-mono text-[11px] px-1.5 py-0.5 rounded border border-[var(--color-border)] bg-[var(--color-muted)] text-[var(--color-foreground)] shrink-0">
+                          {item.keys}
+                        </kbd>
+                      </div>
                     ))}
                   </div>
-                ))
-              ) : (
-                <>
-                  <p>
-                    <strong>{title}</strong> processes everything locally in your browser using client-side JavaScript. Your files never leave your device.
-                  </p>
-                  <p>
-                    Select or upload your input above, configure any options, and get your result instantly. No signup, no uploads, no limits.
-                  </p>
-                </>
+                </div>
               )}
             </div>
-          </section>
+          </div>
 
-          <HowToUse steps={effectiveHowToUse} />
-          <FAQ items={effectiveFaq} />
-          {relatedTools.length > 0 && <RelatedTools tools={relatedTools} />}
-          <UserReviews toolTitle={title} />
-
-          {/* ── Trustpilot Review CTA ── */}
-          <div className="rounded-2xl border border-border bg-card p-6 sm:p-8 text-center">
-            <div className="flex justify-center gap-1 mb-3">
-              {[1, 2, 3, 4, 5].map((s) => (
-                <svg key={s} width="20" height="20" viewBox="0 0 24 24" fill={s <= 4 ? "#00b67a" : "#dcdce6"}>
-                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                </svg>
+          {/* Quick-Switch Strip for Related Tools */}
+          {quickSwitchTools.length > 0 && (
+            <div className="mt-5 pt-4 border-t border-[var(--color-border)] flex items-center gap-2 overflow-x-auto custom-scrollbar">
+              <span className="text-[11px] font-medium text-[var(--color-muted-foreground)] whitespace-nowrap shrink-0 mr-1">
+                Switch:
+              </span>
+              {quickSwitchTools.map((t) => (
+                <Link
+                  key={`${t.categorySlug}-${t.slug}`}
+                  href={`/${t.categorySlug}/${t.slug}`}
+                  className="px-3 py-1.5 text-xs font-medium rounded-full border border-[var(--color-border)] bg-[var(--color-background)]/80 text-[var(--color-muted-foreground)] hover:border-[var(--color-primary)] hover:text-[var(--color-foreground)] transition-colors whitespace-nowrap shrink-0"
+                >
+                  {t.name}
+                </Link>
               ))}
             </div>
-            <h3 className="text-sm font-bold text-foreground mb-1">Enjoying {title}?</h3>
-            <p className="text-xs text-muted-foreground mb-4">Share your experience on Trustpilot — it takes 30 seconds.</p>
-            <a
-              href="https://www.trustpilot.com/evaluate/krynntools.online"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#00b67a] text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#009c6a] transition-colors"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
-                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-              </svg>
-              Review us on Trustpilot
-            </a>
-          </div>
+          )}
         </div>
-      </section>
+      </div>
 
-      {/* ── Schema.org ── */}
-      {schema && (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      )}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: effectiveFaq.map((item) => ({
-              "@type": "Question",
-              name: item.question,
-              acceptedAnswer: { "@type": "Answer", text: item.answer },
-            })),
-          }),
-        }}
-      />
-      {/* BreadcrumbList Schema */}
-      {breadcrumbItems.length > 0 && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: "Home",
-                  item: "https://www.krynntools.online",
-                },
-                ...breadcrumbItems.map((item, i) => ({
-                  "@type": "ListItem",
-                  position: i + 2,
-                  name: item.label,
-                  ...(item.href ? { item: `https://www.krynntools.online${item.href}` } : {}),
-                })),
-              ],
-            }),
-          }}
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-8">
+        <div className="workspace-card">{children}</div>
+
+        <TrustStrip />
+
+        <div className="space-y-8 pt-2">
+          {howToUse.length > 0 && <HowToUse steps={howToUse} />}
+
+          {completeGuide && completeGuide.length > 0 && (
+            <section className="pt-8 border-t border-[var(--color-border)] space-y-6">
+              {completeGuide.map((section, idx) => (
+                <div key={idx} className="space-y-2.5">
+                  <h2 className="text-lg font-bold text-[var(--color-foreground)]">
+                    {section.heading}
+                  </h2>
+                  {section.body.map((paragraph, pIdx) => (
+                    <p
+                      key={pIdx}
+                      className="text-sm text-[var(--color-muted-foreground)] leading-relaxed"
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              ))}
+            </section>
+          )}
+
+          {faq.length > 0 && <FAQ items={faq} />}
+
+          {relatedTools.length > 0 && <RelatedTools tools={relatedTools} />}
+
+          <UserReviews toolTitle={title} />
+        </div>
+      </div>
+
+      {(schema || currentTool) && (
+        <JsonLd
+          id="tool-schema"
+          data={schema || generateToolSchema(currentTool!)}
         />
       )}
-      {/* HowTo Schema */}
-      {effectiveHowToUse.length > 0 && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "HowTo",
-              name: title,
-              description: subtitle,
-              step: effectiveHowToUse.map((step, i) => ({
-                "@type": "HowToStep",
-                position: i + 1,
-                name: `Step ${i + 1}`,
-                text: step,
-              })),
-            }),
-          }}
-        />
+      {faq.length > 0 && (
+        <JsonLd id="tool-faq" data={generateFaqSchema(faq)} />
       )}
-
-      <StickyMobileCTA label="Use This Tool" />
-      <AdSlot position="mobile-anchor" />
     </>
   );
 }
-
-/* ── Reviews ── */
 
 interface Review {
   id: string;
@@ -543,136 +584,140 @@ export function UserReviews({ toolTitle }: { toolTitle: string }) {
   const [rating, setRating] = useState(5);
   const [content, setContent] = useState("");
   const [submitted, setSubmitted] = useState(false);
-  const [hoverRating, setHoverRating] = useState(0);
 
   useEffect(() => {
     const stored = localStorage.getItem(`reviews_${toolTitle}`);
     if (stored) {
-      try { setReviews(JSON.parse(stored)); } catch { setReviews([]); }
+      try {
+        setReviews(JSON.parse(stored) as Review[]);
+      } catch {
+        setReviews([]);
+      }
+    } else {
+      setReviews([]);
     }
   }, [toolTitle]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!name.trim() || !content.trim()) return;
-    const newReview: Review = { id: Date.now().toString(), author: name.trim(), rating, date: "Just now", content: content.trim() };
-    const stored = localStorage.getItem(`reviews_${toolTitle}`);
-    let storedList: Review[] = [];
-    if (stored) { try { storedList = JSON.parse(stored); } catch {} }
-    const updated = [newReview, ...storedList];
+    const newReview: Review = {
+      id: Date.now().toString(),
+      author: name.trim(),
+      rating,
+      date: new Date().toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+      }),
+      content: content.trim(),
+    };
+    const updated = [newReview, ...reviews];
     localStorage.setItem(`reviews_${toolTitle}`, JSON.stringify(updated));
     setReviews(updated);
-    setName(""); setRating(5); setContent(""); setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 3000);
+    setName("");
+    setRating(5);
+    setContent("");
+    setSubmitted(true);
+    setTimeout(() => setSubmitted(false), 2500);
   };
 
   const averageRating = useMemo(() => {
-    if (reviews.length === 0) return "0.0";
-    return (reviews.reduce((acc, r) => acc + r.rating, 0) / reviews.length).toFixed(1);
+    if (reviews.length === 0) return null;
+    const sum = reviews.reduce((acc, r) => acc + r.rating, 0);
+    return (sum / reviews.length).toFixed(1);
   }, [reviews]);
 
-  const renderStars = (count: number, size = 16, onClick?: (r: number) => void) => (
-    <div className="flex gap-0.5">
-      {[1, 2, 3, 4, 5].map((star) => (
-        <Star
-          key={star}
-          size={size}
-          weight={star <= count ? "fill" : "regular"}
-          className={`${onClick ? "cursor-pointer" : ""} transition-colors duration-150`}
-          style={{ color: star <= count ? "#FBBF24" : "currentColor" }}
-          onClick={() => onClick?.(star)}
-        />
-      ))}
-    </div>
-  );
-
   return (
-    <section className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-      <div className="flex flex-col md:flex-row md:items-start justify-between gap-6 mb-6">
-        <div>
-          <h2 className="text-lg font-bold mb-1 flex items-center gap-2">
-            <div className="w-6 h-6 rounded-md bg-primary/10 flex items-center justify-center">
-              <KrynnIcon name="Chat" size={16} color="var(--color-primary)" weight="duotone" />
-            </div>
-            User Reviews
-          </h2>
-          <p className="text-xs text-muted-foreground">Submit a review below. No signup needed.</p>
-        </div>
-        {reviews.length > 0 && (
-          <div className="flex items-center gap-4 bg-muted px-4 py-2.5 rounded-xl border border-border self-start">
-            <div className="text-center">
-              <span className="block text-2xl font-extrabold leading-none">{averageRating}</span>
-              <span className="text-[10px] uppercase font-bold text-muted-foreground tracking-wider mt-1 block">out of 5</span>
-            </div>
-            <div className="h-8 w-px bg-border" />
-            <div>
-              {renderStars(Math.round(parseFloat(averageRating)), 14)}
-              <span className="text-[10px] font-semibold text-muted-foreground mt-0.5 block">{reviews.length} review{reviews.length !== 1 ? "s" : ""}</span>
-            </div>
-          </div>
+    <section className="pt-8 border-t border-[var(--color-border)] space-y-6">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="text-xl font-bold tracking-[-0.02em] text-[var(--color-foreground)]">
+          Feedback
+        </h2>
+        {averageRating && (
+          <span className="font-mono text-xs text-[var(--color-muted-foreground)] tabular-nums">
+            {averageRating} / 5 · {reviews.length}{" "}
+            {reviews.length === 1 ? "note" : "notes"}
+          </span>
         )}
       </div>
 
       {reviews.length > 0 && (
-        <div className="space-y-3 mb-6 max-h-[280px] overflow-y-auto pr-2 custom-scrollbar">
+        <div className="divide-y divide-[var(--color-border)] border-t border-b border-[var(--color-border)]">
           {reviews.map((review) => (
-            <div key={review.id} className="p-4 rounded-xl border border-border bg-muted">
-              <div className="flex justify-between items-center mb-2">
-                <div className="flex items-center gap-2">
-                  <span className="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-xs border border-border">
-                    {review.author[0].toUpperCase()}
+            <div key={review.id} className="py-4 space-y-1.5">
+              <div className="flex items-center justify-between gap-4 text-xs">
+                <span className="font-semibold text-[var(--color-foreground)]">
+                  {review.author}
+                  <span className="font-normal text-[var(--color-muted-foreground)] ml-2">
+                    · {review.date}
                   </span>
-                  <div>
-                    <span className="block text-sm font-bold leading-snug">{review.author}</span>
-                    <span className="block text-[10px] text-muted-foreground">{review.date}</span>
-                  </div>
-                </div>
-                {renderStars(review.rating, 12)}
+                </span>
+                <span className="font-mono text-[var(--color-muted-foreground)] tabular-nums">
+                  {review.rating}/5
+                </span>
               </div>
-              <p className="text-sm text-foreground leading-relaxed">{review.content}</p>
+              <p className="text-sm text-[var(--color-muted-foreground)] leading-relaxed">
+                {review.content}
+              </p>
             </div>
           ))}
         </div>
       )}
 
-      {reviews.length === 0 && (
-        <p className="text-sm text-muted-foreground mb-6">No reviews yet. Be the first to share your experience!</p>
-      )}
-
-      <div className="bg-muted p-5 rounded-xl border border-border">
-        <h3 className="text-sm font-bold mb-1">Share your experience</h3>
-        <p className="text-xs text-muted-foreground mb-4">No signup needed. Updates instantly.</p>
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-            <div className="flex-1">
-              <label className="block text-[10px] font-bold uppercase tracking-wider text-muted-foreground mb-1">Your Name</label>
-              <input type="text" placeholder="e.g. John Doe" value={name} onChange={(e) => setName(e.target.value)} required />
-            </div>
-            <div>
-              <label className="block text-[10px] font-bold uppercase tracking-wider text-muted-foreground mb-1">Rating</label>
-              <div className="py-2 flex items-center gap-0.5">
-                {[1, 2, 3, 4, 5].map((star) => (
-                  <button key={star} type="button" onClick={() => setRating(star)} onMouseEnter={() => setHoverRating(star)} onMouseLeave={() => setHoverRating(0)} className="p-0.5 outline-none focus:scale-110 transition-transform" aria-label={`Rate ${star} star${star > 1 ? "s" : ""}`}>
-                    <Star size={20} weight={star <= (hoverRating || rating) ? "fill" : "regular"} style={{ color: star <= (hoverRating || rating) ? "#FBBF24" : "currentColor" }} className="cursor-pointer" />
-                  </button>
-                ))}
-              </div>
-            </div>
+      <form onSubmit={handleSubmit} className="space-y-4">
+        <div className="grid gap-4 sm:grid-cols-3">
+          <div className="sm:col-span-2">
+            <label className="block text-xs font-medium text-[var(--color-muted-foreground)] mb-1.5">
+              Your name
+            </label>
+            <input
+              type="text"
+              placeholder="Name"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              required
+            />
           </div>
           <div>
-            <label className="block text-[10px] font-bold uppercase tracking-wider text-muted-foreground mb-1">Comment</label>
-            <textarea placeholder="What did you use this tool for?" value={content} onChange={(e) => setContent(e.target.value)} required rows={3} className="resize-none" />
+            <label className="block text-xs font-medium text-[var(--color-muted-foreground)] mb-1.5">
+              Rating
+            </label>
+            <select
+              value={rating}
+              onChange={(e) => setRating(Number(e.target.value))}
+            >
+              <option value={5}>5 — Excellent</option>
+              <option value={4}>4 — Good</option>
+              <option value={3}>3 — Okay</option>
+              <option value={2}>2 — Needs work</option>
+              <option value={1}>1 — Poor</option>
+            </select>
           </div>
-          <div className="flex items-center justify-between">
-            <button type="submit" className="btn-primary py-2 px-6 text-sm font-semibold">Submit Feedback</button>
-            {submitted && (
-              <span className="text-xs text-success font-bold flex items-center gap-1">
-                <CheckCircle size={16} /> Posted!
-              </span>
-            )}
-          </div>
-        </form>
-      </div>
+        </div>
+        <div>
+          <label className="block text-xs font-medium text-[var(--color-muted-foreground)] mb-1.5">
+            Note
+          </label>
+          <textarea
+            placeholder="Share what worked well or what could be improved."
+            value={content}
+            onChange={(e) => setContent(e.target.value)}
+            required
+            rows={3}
+          />
+        </div>
+        <div className="flex items-center gap-4">
+          <button type="submit" className="btn-secondary">
+            Save feedback
+          </button>
+          {submitted && (
+            <span className="text-xs font-medium text-[var(--color-success)]">
+              Saved locally.
+            </span>
+          )}
+        </div>
+      </form>
     </section>
   );
 }

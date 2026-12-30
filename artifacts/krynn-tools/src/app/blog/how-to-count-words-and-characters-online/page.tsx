@@ -1,6 +1,4 @@
 import { Link } from "wouter";
-import BlogAd from "../BlogAd";
-import BlogMidAd from "../BlogMidAd";
 import TrustpilotCta from "../TrustpilotCta";
 import FaqSection from "../FaqSection";
 
@@ -35,12 +33,6 @@ export default function BlogPost() {
             className="w-full"
           />
         </div>
-
-        <BlogAd />
-
-
-
-        <BlogMidAd />
 
         <TrustpilotCta />
 

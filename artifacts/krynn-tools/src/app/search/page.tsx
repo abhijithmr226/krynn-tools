@@ -1,185 +1,169 @@
-import { useEffect, useState, useMemo } from "react";
-import { Link, useLocation } from "wouter";
-import KrynnIcon from "@/components/KrynnIcon";
-import { searchTools, categories, tools, getToolColor } from "@/lib/tools";
-import { MagnifyingGlass, ArrowRight, X, CaretRight } from "@/components/common/KrynnIcon";
-
+import { useState, useMemo, useEffect } from "react";
+import { Link } from "wouter";
+import { categories, searchTools, tools } from "@/lib/tools";
+import KrynnIcon from "@/components/common/KrynnIcon";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import JsonLd from "@/components/common/JsonLd";
+import { SITE_URL, generateCollectionPageSchema } from "@/lib/seo";
+import { MagnifyingGlass, ArrowRight, X } from "@phosphor-icons/react";
 
 export default function SearchPage() {
-  const [location, setLocation] = useLocation();
-  const params = new URLSearchParams(location.split("?")[1] || "");
-  const initialQuery = params.get("q") || "";
+  const initialQuery = useMemo(() => {
+    if (typeof window === "undefined") return "";
+    return new URLSearchParams(window.location.search).get("q") || "";
+  }, []);
   const [query, setQuery] = useState(initialQuery);
+  const [activeCat, setActiveCat] = useState("all");
 
-  const results = useMemo(() => searchTools(query), [query]);
-
-  useEffect(() => {
-    const newParams = new URLSearchParams(location.split("?")[1] || "");
-    const urlQuery = newParams.get("q") || "";
-    if (urlQuery !== query) {
-      setQuery(urlQuery);
-    }
-  }, [location]);
+  const results = useMemo(() => {
+    const base = query.trim() ? searchTools(query.trim()) : tools;
+    return activeCat === "all"
+      ? base
+      : base.filter((t) => t.categorySlug === activeCat);
+  }, [query, activeCat]);
 
   useEffect(() => {
-    document.title = query
-      ? `Search: "${query}" — Krynn Tools`
-      : "Search Tools — Krynn Tools";
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute(
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    if (!robotsMeta) return;
+    if (query.trim()) {
+      robotsMeta.setAttribute("content", "noindex, follow");
+    } else {
+      robotsMeta.setAttribute(
         "content",
-        query
-          ? `Search results for "${query}" — Krynn Tools. Find the free online tool you need.`
-          : "Search across 128+ free online tools for PDF, Image, Text, Developer, Design, Calculators & Security."
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
       );
     }
   }, [query]);
 
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    if (query.trim()) {
-      setLocation(`/search?q=${encodeURIComponent(query.trim())}`, { replace: true });
-    }
-  }
-
   return (
-    <div className="container-app py-8 sm:py-12 lg:py-16">
-      <div className="mb-8">
-        <form onSubmit={handleSubmit} className="relative max-w-2xl mx-auto">
+    <div className="container-app py-12 sm:py-16 space-y-8">
+      <JsonLd
+        id="tools-directory"
+        data={generateCollectionPageSchema(
+          "All Free Online Tools — Krynn Tools",
+          `Browse and filter ${tools.length} free browser-based utilities across PDF, Image, Developer, Design, Text, Calculators, Security, and AI Writing.`,
+          `${SITE_URL}/search`,
+          tools.slice(0, 30).map((t) => ({
+            name: t.name,
+            url: `/${t.categorySlug}/${t.slug}`,
+            description: t.description,
+          }))
+        )}
+      />
+
+      <div className="max-w-2xl space-y-4">
+        <Breadcrumbs items={[{ label: "All Tools" }]} />
+        <p className="krynn-kicker tabular-nums">
+          All utilities · {tools.length} tools
+        </p>
+        <h1 className="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[var(--color-foreground)]">
+          Find a tool
+        </h1>
+        <div className="relative flex items-center">
           <MagnifyingGlass
-            size={20}
-            className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none"
+            size={17}
+            weight="bold"
+            className="absolute left-4 text-[var(--color-muted-foreground)] pointer-events-none"
           />
           <input
-            type="text"
-            placeholder="Search any tool..."
+            type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            autoFocus
-            className="w-full pr-12 py-4 rounded-2xl bg-card border border-border text-base text-foreground placeholder:text-muted-foreground focus:border-primary/60 focus:ring-4 focus:ring-primary/10 focus:outline-none transition-all shadow-xl"
-            style={{ paddingLeft: "3.5rem" }}
+            placeholder="Search PDF, image, developer, calculator, or AI tools…"
+            className="h-12 pl-11 pr-10 rounded-full"
           />
           {query && (
             <button
               type="button"
-              onClick={() => { setQuery(""); setLocation("/search", { replace: true }); }}
-              className="absolute right-4 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
+              onClick={() => setQuery("")}
               aria-label="Clear search"
+              className="absolute right-3.5 p-1 text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] cursor-pointer"
             >
-              <X size={18} />
+              <X size={15} />
             </button>
           )}
-        </form>
+        </div>
       </div>
 
-      <div className="text-center mb-12">
-        <h1 className="mb-3">
-          {query ? `Results for "${query}"` : "Search All Tools"}
-        </h1>
-        {query && (
-          <p className="text-muted-foreground">
-            Found {results.length} {results.length === 1 ? "tool" : "tools"} matching your search
-          </p>
-        )}
-        {!query && (
-          <p className="text-muted-foreground">
-            Type above to find any tool across 10 categories and 128+ tools
-          </p>
-        )}
+      <div className="flex items-center justify-between gap-4 flex-wrap border-b border-[var(--color-border)] pb-3.5">
+        <div className="flex items-center gap-1.5 overflow-x-auto custom-scrollbar pb-0.5">
+          <button
+            type="button"
+            onClick={() => setActiveCat("all")}
+            className={`px-3.5 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap shrink-0 cursor-pointer ${
+              activeCat === "all"
+                ? "bg-[var(--color-primary)] text-white shadow-[0_0_16px_rgba(244,31,35,0.38)]"
+                : "border border-[var(--color-border)] text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] hover:border-[var(--color-primary)]/50"
+            }`}
+          >
+            All
+          </button>
+          {categories.map((c) => (
+            <button
+              key={c.slug}
+              type="button"
+              onClick={() => setActiveCat(c.slug)}
+              className={`px-3.5 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap shrink-0 cursor-pointer ${
+                activeCat === c.slug
+                  ? "bg-[var(--color-primary)] text-white shadow-[0_0_16px_rgba(244,31,35,0.38)]"
+                  : "border border-[var(--color-border)] text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] hover:border-[var(--color-primary)]/50"
+              }`}
+            >
+              {c.name.replace(/ Tools$/, "")}
+            </button>
+          ))}
+        </div>
+        <span className="font-mono text-xs text-[var(--color-muted-foreground)] tabular-nums">
+          {results.length} {results.length === 1 ? "result" : "results"}
+        </span>
       </div>
 
       {results.length > 0 ? (
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {results.map((tool) => {
-            const cat = categories.find((c) => c.slug === tool.categorySlug);
-            const color = cat?.color ?? "#ef4444";
-            return (
-              <Link
-                key={tool.slug}
-                href={`/${tool.categorySlug}/${tool.slug}`}
-                className="tool-card flex flex-col"
-              >
-                <div className="flex items-center justify-between mb-4">
-                  <div
-                    className="w-11 h-11 rounded-xl flex items-center justify-center"
-                    style={{ background: `${color}18` }}
-                  >
-                    <KrynnIcon name={tool.icon} size={22} weight="duotone" color={color} />
-                  </div>
-                  {tool.popular && (
-                    <span className="badge badge-primary text-xs">Popular</span>
-                  )}
+        <div className="grid-3">
+          {results.map((tool) => (
+            <Link
+              key={`${tool.categorySlug}-${tool.slug}`}
+              href={`/${tool.categorySlug}/${tool.slug}`}
+              className="group tool-card justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-3 mb-4">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[var(--color-border)] bg-[var(--color-muted)] text-[var(--color-foreground)] group-hover:border-[var(--color-primary)] group-hover:text-[var(--color-primary)] transition-colors">
+                    <KrynnIcon name={tool.icon} size={18} weight="regular" />
+                  </span>
+                  <ArrowRight
+                    size={15}
+                    className="text-[var(--color-muted-foreground)] group-hover:text-[var(--color-foreground)] group-hover:translate-x-0.5 transition-all"
+                  />
                 </div>
-                <h3 className="font-bold text-sm mb-2">{tool.name}</h3>
-                <p className="text-xs text-muted-foreground leading-relaxed flex-1 mb-4">
+                <h2 className="text-[15px] font-semibold text-[var(--color-foreground)] mb-1.5">
+                  {tool.name}
+                </h2>
+                <p className="text-sm text-[var(--color-muted-foreground)] leading-relaxed line-clamp-2">
                   {tool.description}
                 </p>
-                <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-medium text-muted-foreground uppercase tracking-wider">
-                    {tool.category}
-                  </span>
-                  <span className="use-tool-link">
-                    Use Tool <ArrowRight size={13} weight="bold" className="arrow-icon" />
-                  </span>
-                </div>
-              </Link>
-            );
-          })}
+              </div>
+              <div className="mt-4 pt-3 border-t border-[var(--color-border)] text-xs text-[var(--color-muted-foreground)]">
+                {tool.category}
+              </div>
+            </Link>
+          ))}
         </div>
-      ) : query ? (
-        <div className="text-center py-16">
-          <div className="w-16 h-16 rounded-2xl bg-muted flex items-center justify-center mx-auto mb-4">
-            <MagnifyingGlass size={28} className="text-muted-foreground" />
-          </div>
-          <h2 className="text-xl font-bold mb-2">No tools found</h2>
-          <p className="text-muted-foreground mb-6 max-w-md mx-auto">
-            We couldn't find any tools matching "<strong>{query}</strong>".
-            Try a different spelling or browse by category below.
+      ) : (
+        <div className="py-16 text-center space-y-3 border border-[var(--color-border)] rounded-xl bg-[var(--color-surface)]">
+          <p className="text-sm text-[var(--color-muted-foreground)]">
+            No tools matched &ldquo;{query}&rdquo;.
           </p>
-          <div className="flex flex-wrap gap-2 justify-center">
-            {categories.map((cat) => (
-              <Link
-                key={cat.slug}
-                href={`/${cat.slug}`}
-                className="px-4 py-2 rounded-xl bg-card border border-border text-sm font-medium hover:border-primary/30 hover:bg-primary/5 transition-colors"
-              >
-                <span
-                  className="inline-block w-2 h-2 rounded-full mr-2 align-middle"
-                  style={{ backgroundColor: cat.color }}
-                />
-                {cat.name}
-              </Link>
-            ))}
-          </div>
-        </div>
-      ) : null}
-
-      {query && results.length > 0 && (
-        <div className="mt-12 pt-8 border-t border-border">
-          <h3 className="text-sm font-bold text-muted-foreground uppercase tracking-wider mb-4">
-            Browse by Category
-          </h3>
-          <div className="flex flex-wrap gap-2">
-            {categories.map((cat) => {
-              const count = tools.filter((t) => t.categorySlug === cat.slug).length;
-              return (
-                <Link
-                  key={cat.slug}
-                  href={`/${cat.slug}`}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-card border border-border text-xs font-medium hover:border-primary/30 transition-colors"
-                >
-                  <span
-                    className="inline-block w-2 h-2 rounded-full"
-                    style={{ backgroundColor: cat.color }}
-                  />
-                  {cat.name}
-                  <span className="text-muted-foreground">({count})</span>
-                  <CaretRight size={10} className="text-muted-foreground" />
-                </Link>
-              );
-            })}
-          </div>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery("");
+              setActiveCat("all");
+            }}
+            className="btn-secondary"
+          >
+            Reset filters
+          </button>
         </div>
       )}
     </div>

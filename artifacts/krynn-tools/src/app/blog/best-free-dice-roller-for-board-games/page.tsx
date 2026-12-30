@@ -1,6 +1,4 @@
 import { Link } from "wouter";
-import BlogAd from "../BlogAd";
-import BlogMidAd from "../BlogMidAd";
 import TrustpilotCta from "../TrustpilotCta";
 
 
@@ -41,12 +39,6 @@ export default function BlogPost() {
           <span>·</span>
           <span>5 min read</span>
         </div>
-
-        <BlogAd />
-
-
-
-        <BlogMidAd />
 
         <TrustpilotCta />
 

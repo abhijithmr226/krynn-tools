@@ -1,6 +1,6 @@
 import WordCounterTool from "./WordCounterTool";
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const tool = getTool("text", "word-counter")!;
 const relatedTools = getRelatedTools(tool, 4).map((t) => ({

@@ -2,9 +2,11 @@ import { Suspense, lazy, ComponentType, ReactNode, useEffect } from 'react';
 import { Switch, Route, useParams, Router as WouterRouter, useLocation } from 'wouter';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ThemeProvider } from '@/lib/theme-provider';
+import { WorkspaceProvider, useWorkspace } from '@/lib/workspace-store';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import CookieConsent from '@/components/CookieConsent';
+import { OfflineIndicator } from '@/components/common/OfflineIndicator';
 import ErrorBoundary from '@/components/ErrorBoundary';
 import { categories, tools } from '@/lib/tools';
 import { blogPosts } from '@/lib/blog-data';
@@ -85,139 +87,239 @@ function LazyPage({ Page }: { Page: ComponentType<unknown> | null }) {
   );
 }
 
-// ── SEO: Update document title, meta tags, and canonical tags on route change ──
+function setMetaTag(selector: string, attrName: 'name' | 'property', key: string, content: string) {
+  let el = document.querySelector(selector);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attrName, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+}
+
+function setLinkTag(selector: string, rel: string, href: string, extra?: Record<string, string>) {
+  let el = document.querySelector(selector);
+  if (!el) {
+    el = document.createElement('link');
+    el.setAttribute('rel', rel);
+    if (extra) {
+      Object.entries(extra).forEach(([k, v]) => el!.setAttribute(k, v));
+    }
+    document.head.appendChild(el);
+  }
+  el.setAttribute('href', href);
+}
+
+// ── SEO: Update document title, meta tags, social cards, robots, and canonical on route change ──
 function SeoUpdater() {
   const [pathname] = useLocation();
+  const { recordVisit, setFocusMode } = useWorkspace();
 
   useEffect(() => {
     window.scrollTo(0, 0);
+    setFocusMode(false);
     const cleanPath = pathname.replace(/\/$/, '');
     const sanitizedPath = cleanPath === '' ? '/' : cleanPath;
     const canonicalUrl = `https://www.krynntools.online${sanitizedPath === '/' ? '' : sanitizedPath}`;
-    
-    const tool = tools.find(t => {
-      const toolPath = `/${t.categorySlug}/${t.slug}`;
-      return cleanPath === toolPath;
-    });
+    const hasSearchQuery = sanitizedPath === '/search' && typeof window !== 'undefined' && window.location.search.includes('q=');
 
-    const blogPost = blogPosts.find(p => cleanPath === `/blog/${p.slug}`);
+    const tool = tools.find(t => cleanPath === `/${t.categorySlug}/${t.slug}`);
+    if (tool) {
+      recordVisit(tool.categorySlug, tool.slug);
+    }
 
-    const staticPageMap: Record<string, { title: string; desc: string }> = {
-      '/': { title: 'Free Online Tools — PDF, Image, AI, Developer & More | Krynn Tools', desc: 'Krynn Tools — 140+ free online tools for PDF, image editing, AI writing, developer utilities, and more. No signup, no file upload, 100% private.' },
-      '/blog': { title: 'Blog & Tutorials — Krynn Tools', desc: 'Tips, guides, and tutorials for getting the most out of free online tools.' },
-      '/about': { title: 'About — Krynn Tools', desc: 'Learn about Krynn Tools — our mission to provide free, private, browser-based tools for everyone.' },
-      '/contact': { title: 'Contact Us — Krynn Tools', desc: 'Get in touch with the Krynn Tools team.' },
-      '/trending-news': { title: 'Trending Tech News — Krynn Tools', desc: 'Stay updated with the latest technology, AI, cybersecurity, and open source news. Updated every 6 hours.' },
-      '/privacy-policy': { title: 'Privacy Policy — Krynn Tools', desc: 'Krynn Tools privacy policy: how we handle your data.' },
-      '/terms-of-service': { title: 'Terms of Service — Krynn Tools', desc: 'Krynn Tools terms of service.' },
-      '/cookie-policy': { title: 'Cookie Policy — Krynn Tools', desc: 'Understand how we use cookies and caching to speed up your local browser utility executions.' },
-      '/disclaimer': { title: 'Disclaimer — Krynn Tools', desc: 'Disclaimer terms regarding calculations, conversions, and output files from Krynn Tools.' },
-      '/ilovepdf-alternative': { title: 'Best Free iLovePDF Alternative 2026 — Krynn Tools', desc: 'Krynn Tools is the best free iLovePDF alternative. 20+ PDF tools, no file uploads, no sign-up, no rate limits. 100% private browser processing.' },
-      '/smallpdf-alternative': { title: 'Best Free Smallpdf Alternative 2026 — Krynn Tools', desc: 'Tired of Smallpdf\'s 2-task/day limit? Krynn Tools offers unlimited free PDF tools with no uploads, no sign-up, and 100% privacy.' },
-      '/grammarly-alternative': { title: 'Best Free Grammarly Alternative 2026 — Krynn Tools', desc: 'Looking for a free Grammarly alternative? Krynn Tools offers free AI grammar checking, paragraph writing, and rephrasing with zero sign-up.' },
-      '/iloveimg-alternative': { title: 'Best Free iLoveIMG Alternative 2026 — Krynn Tools', desc: 'Krynn Tools is the best free iLoveIMG alternative. Compress PNG/JPG, remove backgrounds, and resize images 100% inside your browser.' },
-      '/ezgif-alternative': { title: 'Best Free Ezgif Alternative 2026 — Krynn Tools', desc: 'The modern, ad-free Ezgif alternative. Convert image formats, crop graphics, and optimize WebP/PNG files locally without popups.' },
-      '/pdf-candy-alternative': { title: 'Best Free PDF Candy Alternative 2026 — Krynn Tools', desc: 'Free PDF Candy alternative with 20+ PDF tools. Convert PDF to Word, compress, merge, and OCR PDF documents with zero task limits.' },
+    const blogPost = cleanPath.startsWith('/blog/')
+      ? blogPosts.find(p => cleanPath === `/blog/${p.slug}`) ?? null
+      : null;
+
+    const staticPageMap: Record<string, { title: string; desc: string; keywords?: string; noindex?: boolean }> = {
+      '/': {
+        title: `Krynn Tools — ${tools.length} Free Online PDF, Image & Dev Tools`,
+        desc: `Use ${tools.length} free online tools for PDF, image editing, JSON, regex, calculators, and AI writing. Private in-browser processing with no signup or limits.`,
+        keywords: 'free online tools, PDF compressor, merge PDF, image compressor, remove background, JSON formatter, regex tester, JWT decoder, QR code generator',
+      },
+      '/search': {
+        title: `Browse All ${tools.length} Free Online Tools — Krynn Tools`,
+        desc: `Search and filter ${tools.length} free browser-based PDF, image, developer, text, design, calculator, security, and AI writing tools with zero signup.`,
+        keywords: 'search online tools, all web utilities, free browser tools directory',
+      },
+      '/settings': {
+        title: 'Workspace Settings — Krynn Tools',
+        desc: 'Manage appearance preferences and locally stored favorites, presets, and history in Krynn Tools.',
+        noindex: true,
+      },
+      '/blog': {
+        title: 'Blog, Guides & Tutorials — Krynn Tools',
+        desc: 'Practical guides on PDF compression, image optimization, password security, developer workflows, and private browser-based tools.',
+        keywords: 'PDF tutorials, image optimization guides, developer tool tips, web privacy blog',
+      },
+      '/about': {
+        title: 'About Krynn Tools — Free, Private Browser Utilities',
+        desc: `Learn how Krynn Tools delivers ${tools.length} fast, free, and private browser-based utilities with zero uploads and no signup required.`,
+      },
+      '/contact': {
+        title: 'Contact Us — Krynn Tools Support & Feedback',
+        desc: 'Get in touch with the Krynn Tools team for bug reports, feature requests, partnerships, or general support.',
+      },
+      '/trending-news': {
+        title: 'Trending Tech, AI & Security News — Krynn Tools',
+        desc: 'Stay updated with curated technology, AI, cybersecurity, and open-source engineering stories from trusted sources.',
+      },
+      '/privacy-policy': {
+        title: 'Privacy Policy — Krynn Tools',
+        desc: 'Read the Krynn Tools privacy policy. Core file and developer utilities process data locally in your browser with zero server storage.',
+      },
+      '/privacy-explainer': {
+        title: 'How Local In-Browser Privacy Works — Krynn Tools',
+        desc: 'Understand how WebAssembly and modern browser APIs let Krynn Tools process PDFs, images, and code directly on your device.',
+      },
+      '/terms-of-service': {
+        title: 'Terms of Service — Krynn Tools',
+        desc: 'Review the terms and conditions for using Krynn Tools free online utilities.',
+      },
+      '/cookie-policy': {
+        title: 'Cookie Policy — Krynn Tools',
+        desc: 'Learn how Krynn Tools uses browser storage and cookies for preferences, local workbench state, and performance.',
+      },
+      '/disclaimer': {
+        title: 'Disclaimer — Krynn Tools',
+        desc: 'Important disclaimer terms regarding calculations, conversions, and outputs generated by Krynn Tools utilities.',
+      },
+      '/ilovepdf-alternative': {
+        title: 'Best Free iLovePDF Alternative — Krynn Tools',
+        desc: 'A free, private iLovePDF alternative with local in-browser PDF tools, zero file uploads, no task quotas, and no account required.',
+      },
+      '/smallpdf-alternative': {
+        title: 'Best Free Smallpdf Alternative — Krynn Tools',
+        desc: 'Skip Smallpdf daily task limits with unlimited free browser-based PDF compression, merging, splitting, and conversion.',
+      },
+      '/pdf24-alternative': {
+        title: 'Best Free PDF24 Alternative — Krynn Tools',
+        desc: 'Run fast PDF utilities right in your browser on macOS, Windows, iOS, and Android with no desktop installation needed.',
+      },
+      '/tinypng-alternative': {
+        title: 'Best Free TinyPNG Alternative — Krynn Tools',
+        desc: 'Compress PNG, JPG, and WebP images privately in your browser with no 5MB upload limit or batch credit walls.',
+      },
+      '/removebg-alternative': {
+        title: 'Best Free Remove.bg Alternative — Krynn Tools',
+        desc: 'Remove photo backgrounds right inside your browser with high-resolution downloads, no watermarks, and no signup.',
+      },
+      '/heic-converter-alternative': {
+        title: 'Best Free HEIC Converter Alternative — Krynn Tools',
+        desc: 'Convert iPhone HEIC photos to JPG or PNG locally in your browser without uploading personal images to third-party servers.',
+      },
+      '/grammarly-alternative': {
+        title: 'Best Free Grammarly Alternative — Krynn Tools',
+        desc: 'Fix grammar, rewrite text, and count words instantly with zero account signup and clean browser-based writing tools.',
+      },
+      '/iloveimg-alternative': {
+        title: 'Best Free iLoveIMG Alternative — Krynn Tools',
+        desc: 'Compress, resize, crop, and convert images locally with fast in-browser tools and zero server uploads.',
+      },
+      '/ezgif-alternative': {
+        title: 'Best Free Ezgif Alternative — Krynn Tools',
+        desc: 'A modern, clean Ezgif alternative to optimize, crop, resize, and convert web images locally without clutter.',
+      },
+      '/pdf-candy-alternative': {
+        title: 'Best Free PDF Candy Alternative — Krynn Tools',
+        desc: 'Free PDF Candy alternative with unlimited PDF compression, conversion, merging, and page organization in your browser.',
+      },
     };
 
     const staticPage = staticPageMap[cleanPath];
     const category = categories.find(c => cleanPath === `/${c.slug}`);
 
-    // Blog post lookup (not duplicated from line 85)
-    const resolvedBlogPost = blogPost ?? (() => {
-      if (cleanPath.startsWith('/blog/')) {
-        const slug = cleanPath.replace('/blog/', '');
-        return blogPosts.find(p => p.slug === slug) ?? null;
-      }
-      return null;
-    })()
-
-    let title = 'Krynn Tools — 140+ Free Online Tools | PDF, Image, AI, Converter';
-    let desc = '140+ free online tools — Compress PDF, Remove Background, Image Upscaler, Resume Builder, QR Code Generator, AI Writing Tools, and more. No signup required. Runs in your browser.';
+    let title = `Krynn Tools — ${tools.length} Free Online PDF, Image & Dev Tools`;
+    let desc = `Use ${tools.length} free online tools for PDF, image editing, JSON, regex, calculators, and AI writing. Private in-browser processing with no signup or limits.`;
+    let keywords = 'free online tools, PDF tools, image compressor, developer tools, calculators, AI writing tools, Krynn Tools';
+    let ogType = 'website';
+    let ogImageUrl = 'https://www.krynntools.online/logo.png';
+    let robots = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
+    let publishedIso: string | null = null;
 
     if (cleanPath.startsWith('/trending-news/')) {
       const slug = cleanPath.replace('/trending-news/', '');
-      title = `${slug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase())} — Trending News | Krynn Tools`;
-      desc = `Read the latest trending tech news story. Stay updated with technology, AI, and cybersecurity news from trusted sources.`;
-    } else if (resolvedBlogPost) {
-      title = resolvedBlogPost.title;
-      desc = resolvedBlogPost.description;
+      const headline = slug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+      title = `${headline} — Tech News | Krynn Tools`;
+      desc = `Read ${headline} on Krynn Tools Trending News covering technology, AI, cybersecurity, and open-source developments.`;
+      ogType = 'article';
+      keywords = `${headline.toLowerCase()}, tech news, AI news, cybersecurity news`;
+    } else if (blogPost) {
+      title = `${blogPost.title} | Krynn Tools`;
+      desc = blogPost.description;
+      ogType = 'article';
+      if (blogPost.image) {
+        ogImageUrl = blogPost.image.startsWith('http')
+          ? blogPost.image
+          : `https://www.krynntools.online${blogPost.image}`;
+      }
+      const parsed = new Date(blogPost.date);
+      if (!Number.isNaN(parsed.getTime())) {
+        publishedIso = parsed.toISOString().split('T')[0];
+      }
+      keywords = `${blogPost.category.toLowerCase()} guide, ${blogPost.slug.replace(/-/g, ' ')}, Krynn Tools`;
+    } else if (cleanPath.startsWith('/toolkit/')) {
+      const slug = cleanPath.replace('/toolkit/', '');
+      const label = slug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+      title = `${label} — Curated Free Online Tools | Krynn Tools`;
+      desc = `Explore the curated ${label} collection featuring free, private browser-based utilities with no signup or limits.`;
+      keywords = `${label.toLowerCase()}, curated online tools, free toolkit`;
+    } else if (/^\/(convert|generators|calculators|css|prompts)\//.test(cleanPath)) {
+      const slug = cleanPath.split('/').pop() || '';
+      const label = slug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+      title = `${label} Free Online Tools | Krynn Tools`;
+      desc = `Discover free browser-based ${label.toLowerCase()} utilities. Fast, private, and instant with no account required.`;
+      keywords = `${label.toLowerCase()}, free online ${label.toLowerCase()}, browser tools`;
     } else if (staticPage) {
       title = staticPage.title;
       desc = staticPage.desc;
+      if (staticPage.keywords) keywords = staticPage.keywords;
+      if (staticPage.noindex) robots = 'noindex, follow';
     } else if (tool) {
-      title = tool.seoTitle || `${tool.name} Online Free — No Signup | Krynn Tools`;
-      desc = tool.seoDescription || `${tool.description} Free, fast, and private — runs entirely in your browser. No signup, no watermark, no file size limits. Try it now!`;
+      title = tool.seoTitle || `${tool.name} Online Free — Private | Krynn Tools`;
+      desc = tool.seoDescription || `${tool.description} Free, fast, and private — runs in your browser with no signup or watermarks.`;
+      keywords = [tool.name, `${tool.name} online`, `free ${tool.name}`, tool.category, ...(tool.keywords || [])].join(', ');
     } else if (category) {
-      title = `${category.name} Online Free — No Signup Required | Krynn Tools`;
-      desc = `Free online ${category.name.toLowerCase()} — ${category.description} 100% free, no signup, no watermark. All tools run in your browser for instant & private results.`;
+      title = `${category.name} Online Free — No Signup | Krynn Tools`;
+      desc = `Free online ${category.name.toLowerCase()} — ${category.description} Fast, private in-browser tools with zero signup.`;
+      keywords = `${category.name.toLowerCase()}, free ${category.name.toLowerCase()}, online ${category.slug} utilities`;
     }
 
-    // Update document title
+    if (hasSearchQuery) {
+      robots = 'noindex, follow';
+    }
+
     document.title = title;
+    setMetaTag('meta[name="description"]', 'name', 'description', desc);
+    setMetaTag('meta[name="keywords"]', 'name', 'keywords', keywords);
+    setMetaTag('meta[name="robots"]', 'name', 'robots', robots);
 
-    // Update standard meta description
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute('content', desc);
+    setMetaTag('meta[property="og:type"]', 'property', 'og:type', ogType);
+    setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
+    setMetaTag('meta[property="og:description"]', 'property', 'og:description', desc);
+    setMetaTag('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+    setMetaTag('meta[property="og:image"]', 'property', 'og:image', ogImageUrl);
+    setMetaTag('meta[property="og:image:secure_url"]', 'property', 'og:image:secure_url', ogImageUrl);
+    setMetaTag('meta[property="og:image:alt"]', 'property', 'og:image:alt', title);
 
-    // Reset robots meta if not 404
-    const robotsMeta = document.querySelector('meta[name="robots"]');
-    if (robotsMeta && robotsMeta.getAttribute('content') === 'noindex, follow') {
-      robotsMeta.setAttribute('content', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+    const existingPub = document.querySelector('meta[property="article:published_time"]');
+    if (publishedIso) {
+      setMetaTag('meta[property="article:published_time"]', 'property', 'article:published_time', publishedIso);
+    } else if (existingPub) {
+      existingPub.remove();
     }
 
-    // Update OpenGraph meta tags
-    const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute('content', title);
+    setMetaTag('meta[name="twitter:url"]', 'name', 'twitter:url', canonicalUrl);
+    setMetaTag('meta[name="twitter:title"]', 'name', 'twitter:title', title);
+    setMetaTag('meta[name="twitter:description"]', 'name', 'twitter:description', desc);
+    setMetaTag('meta[name="twitter:image"]', 'name', 'twitter:image', ogImageUrl);
+    setMetaTag('meta[name="twitter:image:alt"]', 'name', 'twitter:image:alt', title);
 
-    const ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc) ogDesc.setAttribute('content', desc);
-
-    const ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) ogUrl.setAttribute('content', canonicalUrl);
-
-    const ogImage = document.querySelector('meta[property="og:image"]');
-    if (ogImage) ogImage.setAttribute('content', `https://www.krynntools.online/logo.png`);
-
-    // Update Twitter meta tags
-    const twTitle = document.querySelector('meta[name="twitter:title"]');
-    if (twTitle) twTitle.setAttribute('content', title);
-
-    const twDesc = document.querySelector('meta[name="twitter:description"]');
-    if (twDesc) twDesc.setAttribute('content', desc);
-
-    const twImage = document.querySelector('meta[name="twitter:image"]');
-    if (twImage) twImage.setAttribute('content', `https://www.krynntools.online/logo.png`);
-
-    // Dynamically insert/update Canonical link tag with sanitized clean URL
-    let canonicalLink = document.querySelector('link[rel="canonical"]');
-    if (!canonicalLink) {
-      canonicalLink = document.createElement('link');
-      canonicalLink.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonicalLink);
-    }
-    canonicalLink.setAttribute('href', canonicalUrl);
-
-    // Update hreflang
-    let hrefLang = document.querySelector('link[rel="alternate"][hreflang="en"]');
-    if (!hrefLang) {
-      hrefLang = document.createElement('link');
-      hrefLang.setAttribute('rel', 'alternate');
-      hrefLang.setAttribute('hreflang', 'en');
-      document.head.appendChild(hrefLang);
-    }
-    hrefLang.setAttribute('href', canonicalUrl);
-
-    // Update hreflang x-default
-    let hrefLangDefault = document.querySelector('link[rel="alternate"][hreflang="x-default"]');
-    if (!hrefLangDefault) {
-      hrefLangDefault = document.createElement('link');
-      hrefLangDefault.setAttribute('rel', 'alternate');
-      hrefLangDefault.setAttribute('hreflang', 'x-default');
-      document.head.appendChild(hrefLangDefault);
-    }
-    hrefLangDefault.setAttribute('href', canonicalUrl);
-  }, [pathname]);
+    setLinkTag('link[rel="canonical"]', 'canonical', canonicalUrl);
+    setLinkTag('link[rel="alternate"][hreflang="en"]', 'alternate', canonicalUrl, { hreflang: 'en' });
+    setLinkTag('link[rel="alternate"][hreflang="x-default"]', 'alternate', canonicalUrl, { hreflang: 'x-default' });
+  }, [pathname, recordVisit, setFocusMode]);
 
   return null;
 }
@@ -277,16 +379,34 @@ function CategoryOrSlugRoute() {
   return <LazyPage Page={specificPage ?? _SlugPage} />;
 }
 
+function AppLayoutInner({ children }: { children: ReactNode }) {
+  const { focusMode } = useWorkspace();
+  return (
+    <>
+      <SeoUpdater />
+      {!focusMode && <Header />}
+      <main
+        className={
+          focusMode
+            ? 'min-h-screen bg-[var(--color-background)]'
+            : 'min-h-[calc(100vh-4rem)] pb-[calc(56px+env(safe-area-inset-bottom,0px))] md:pb-0'
+        }
+      >
+        {children}
+      </main>
+      {!focusMode && <Footer />}
+      {!focusMode && <CookieConsent />}
+      <OfflineIndicator />
+    </>
+  );
+}
+
 function AppLayout({ children }: { children: ReactNode }) {
   return (
     <ThemeProvider>
-      <SeoUpdater />
-      <Header />
-      <main className="min-h-[calc(100vh-4rem)] pb-[calc(72px+env(safe-area-inset-bottom,0px))] md:pb-0">
-        {children}
-      </main>
-      <Footer />
-      <CookieConsent />
+      <WorkspaceProvider>
+        <AppLayoutInner>{children}</AppLayoutInner>
+      </WorkspaceProvider>
     </ThemeProvider>
   );
 }

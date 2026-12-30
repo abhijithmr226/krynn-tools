@@ -1,7 +1,7 @@
 import { lazy } from "react";
 import { getTool, getRelatedTools } from "@/lib/tools";
 import { ToolLayout } from "@/components/ToolLayout";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const SplitPdfTool = lazy(() => import("./SplitPdfTool"));
 

@@ -1,6 +1,6 @@
 import RemoveExtraSpacesTool from "./RemoveExtraSpacesTool";
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const tool = getTool("text", "remove-extra-spaces")!;
 const relatedTools = getRelatedTools(tool, 4).map((t) => ({

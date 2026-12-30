@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import { ToolLayout } from '@/components/tool/ToolLayout';
-import { generateToolMetadata, generateToolSchema } from '@/lib/seo';
+import { generateToolSchema } from "@/lib/seo";
 import { tools } from '@/lib/tools';
 import { Copy, Check, Key, ShieldCheck, Clock, Warning } from '@phosphor-icons/react';
 

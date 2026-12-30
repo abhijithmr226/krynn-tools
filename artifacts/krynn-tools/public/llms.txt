@@ -1,20 +1,37 @@
-# Krynn Tools — Free Online Utility Tools & AI Resources
+# Krynn Tools — 131 Free Online Tools (Fast. Private. Free.)
 
-> Krynn Tools provides 140+ free online utility tools running 100% client-side inside the user's web browser using WebAssembly and HTML5 APIs. Zero file uploads, no signup required, no watermarks.
+> Krynn Tools provides 131 free online utilities running client-side inside the user's browser using WebAssembly and modern Web APIs. No account signup, no watermarks, and zero file uploads for core PDF, image, developer, design, text, calculator, and security tools.
 
-## Core Tool Categories
+## All 10 Categories
 
-- [PDF Tools](https://www.krynntools.online/pdf): Compress, merge, split, OCR, and protect PDF files locally.
-- [Image Tools](https://www.krynntools.online/image): AI background removal, image upscaler, WebP converter, bulk resizer.
-- [Developer Tools](https://www.krynntools.online/dev): JSON formatter, SQL formatter, Base64 encoder, JSON to TypeScript generator.
-- [AI Writing Tools](https://www.krynntools.online/ai-writing): AI paragraph writer, grammar checker, prompt generators.
-- [Trending Tech News](https://www.krynntools.online/trending-news): Daily curated tech, AI, and cybersecurity updates.
+- [PDF Tools](https://www.krynntools.online/pdf): Compress, merge, split, rotate, watermark, OCR, and organize PDF files locally.
+- [Image Tools](https://www.krynntools.online/image): Compress, resize, crop, convert WebP/HEIC/PNG/JPG, upscale, and remove backgrounds.
+- [Text Tools](https://www.krynntools.online/text): Word counters, case converters, text cleaners, sorters, and formatting utilities.
+- [Developer Tools](https://www.krynntools.online/dev): JSON formatter, regex tester, JWT decoder, SQL formatter, Base64, and UUID generators.
+- [Web Design Tools](https://www.krynntools.online/design): CSS gradients, shadows, glassmorphism, color palettes, and layout generators.
+- [Calculators](https://www.krynntools.online/calculators): BMI, age, percentage, loan EMI, profit margin, reading time, and unit converters.
+- [Security Tools](https://www.krynntools.online/security): High-entropy password generators, strength checkers, hashes, and static QR codes.
+- [Misc Tools](https://www.krynntools.online/misc): Random numbers, dice roller, coin flip, barcode generators, and everyday helpers.
+- [Social Media Tools](https://www.krynntools.online/social-media): Character counters, hashtag helpers, and social aspect-ratio resizers.
+- [AI Writing Tools](https://www.krynntools.online/ai-writing): Grammar fixer, paragraph writer, rephrasing, and prompt generators.
 
-## Privacy & Security Model
-All file modifications occur inside local browser memory via WebAssembly (`pdf-lib`, Canvas API). User documents are never uploaded to any remote server or third-party storage.
+## Key Directories & Guides
+- [Browse All Tools](https://www.krynntools.online/search): Searchable index of every utility.
+- [Blog & Tutorials](https://www.krynntools.online/blog): Practical walkthroughs and optimization guides.
+- [Trending Tech News](https://www.krynntools.online/trending-news): Curated tech, AI, and cybersecurity stories.
+- [Full Tool Specification](https://www.krynntools.online/llms-full.txt): Complete directory of all tools and URLs.
 
-## Key Alternatives Covered
-- [Best Free iLovePDF Alternative](https://www.krynntools.online/ilovepdf-alternative)
-- [Best Free Smallpdf Alternative](https://www.krynntools.online/smallpdf-alternative)
-- [Best Free TinyPNG Alternative](https://www.krynntools.online/tinypng-alternative)
-- [Best Free Remove.bg Alternative](https://www.krynntools.online/removebg-alternative)
+## Privacy Model
+Core file and developer operations execute in local browser memory via WebAssembly (`pdf-lib`, Canvas API, Web Crypto API). User documents and payloads are not uploaded to remote storage.
+
+## Alternatives Covered
+- [Free iLovePDF Alternative](https://www.krynntools.online/ilovepdf-alternative)
+- [Free Smallpdf Alternative](https://www.krynntools.online/smallpdf-alternative)
+- [Free PDF24 Alternative](https://www.krynntools.online/pdf24-alternative)
+- [Free TinyPNG Alternative](https://www.krynntools.online/tinypng-alternative)
+- [Free Remove.bg Alternative](https://www.krynntools.online/removebg-alternative)
+- [Free HEIC Converter Alternative](https://www.krynntools.online/heic-converter-alternative)
+- [Free Grammarly Alternative](https://www.krynntools.online/grammarly-alternative)
+- [Free iLoveIMG Alternative](https://www.krynntools.online/iloveimg-alternative)
+- [Free Ezgif Alternative](https://www.krynntools.online/ezgif-alternative)
+- [Free PDF Candy Alternative](https://www.krynntools.online/pdf-candy-alternative)

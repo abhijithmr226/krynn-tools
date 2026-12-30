@@ -1,84 +1,187 @@
 import { Tool } from "./tools";
-type Metadata = Record<string, unknown>;
 
-const BASE_URL = "https://www.krynntools.online";
-const SITE_NAME = "Krynn Tools";
+export const SITE_URL = "https://www.krynntools.online";
+export const SITE_NAME = "Krynn Tools";
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/logo.png`;
 
-export function generateToolMetadata(tool: Tool): Metadata {
-  const url = `${BASE_URL}/${tool.categorySlug}/${tool.slug}`;
-  const title = tool.seoTitle || `${tool.name} Free — No Signup, No Upload | Krynn Tools`;
-  const description = tool.seoDescription || `${tool.description} 100% free, no signup, no watermark. Runs in your browser — files never uploaded. Fast, private, instant results.`;
+export function toIsoDate(dateStr?: string): string {
+  if (!dateStr) return "2026-12-29";
+  const parsed = new Date(dateStr);
+  if (!Number.isNaN(parsed.getTime())) {
+    return parsed.toISOString().split("T")[0];
+  }
+  return "2026-12-29";
+}
 
+export function generateToolSchema(tool: Tool): object {
   return {
-    title,
-    description,
-    keywords: tool.keywords,
-    alternates: {
-      canonical: url,
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: tool.name,
+    url: `${SITE_URL}/${tool.categorySlug}/${tool.slug}`,
+    description: tool.seoDescription || tool.description,
+    applicationCategory: getCategoryApplicationType(tool.categorySlug),
+    operatingSystem: "All",
+    browserRequirements: "Requires JavaScript and a modern web browser",
+    image: DEFAULT_OG_IMAGE,
+    inLanguage: "en-US",
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "USD",
+      availability: "https://schema.org/OnlineOnly",
     },
-    openGraph: {
-      type: "website",
-      locale: "en_US",
-      url,
-      siteName: SITE_NAME,
-      title: `${tool.name} Online Free – No Signup | Krynn Tools`,
-      description: `${tool.description} 100% free, no signup, no watermark. Fast, private, and instant results.`,
-      images: [{ url: `${BASE_URL}/apple-touch-icon.png`, width: 180, height: 180, alt: `${tool.name} – ${SITE_NAME}` }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${tool.name} Online Free – No Signup | Krynn Tools`,
-      description: `${tool.description} 100% free, no signup, no watermark. Fast, private, and instant results.`,
-      images: [`${BASE_URL}/apple-touch-icon.png`],
-    },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: { index: true, follow: true },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
     },
   };
 }
 
-export function generateToolSchema(tool: Tool): object {
-  const url = `${BASE_URL}/${tool.categorySlug}/${tool.slug}`;
+export interface BreadcrumbSchemaItem {
+  label: string;
+  href?: string;
+}
+
+export function generateBreadcrumbSchema(
+  items: BreadcrumbSchemaItem[],
+  currentUrl?: string
+): object {
+  const fullItems = [{ label: "Home", href: "/" }, ...items];
   return {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        name: `${tool.name} — ${SITE_NAME}`,
-        url,
-        description: tool.description,
-        applicationCategory: getCategoryApplicationType(tool.categorySlug),
-        operatingSystem: "Any (Web Browser)",
-        image: `${BASE_URL}/apple-touch-icon.png`,
-        offers: {
-          "@type": "Offer",
-          price: "0",
-          priceCurrency: "USD",
-        },
-        aggregateRating: {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "1280",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        author: {
-          "@type": "Organization",
-          name: SITE_NAME,
-          url: BASE_URL,
-        },
+    "@type": "BreadcrumbList",
+    itemListElement: fullItems.map((item, idx) => {
+      const url = item.href
+        ? `${SITE_URL}${item.href === "/" ? "" : item.href}`
+        : currentUrl || (typeof window !== "undefined" ? `${SITE_URL}${window.location.pathname}` : SITE_URL);
+      return {
+        "@type": "ListItem",
+        position: idx + 1,
+        name: item.label,
+        item: url,
+      };
+    }),
+  };
+}
+
+export function generateFaqSchema(
+  faqs: Array<{ question: string; answer: string }>
+): object {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
-          { "@type": "ListItem", position: 2, name: tool.category, item: `${BASE_URL}/${tool.categorySlug}` },
-          { "@type": "ListItem", position: 3, name: tool.name, item: url }
-        ]
-      }
-    ]
+    })),
+  };
+}
+
+export function generateItemListSchema(
+  name: string,
+  url: string,
+  items: Array<{ name: string; url: string; description?: string }>
+): object {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    url,
+    numberOfItems: items.length,
+    itemListElement: items.map((item, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: item.name,
+      url: item.url.startsWith("http") ? item.url : `${SITE_URL}${item.url}`,
+      ...(item.description ? { description: item.description } : {}),
+    })),
+  };
+}
+
+export function generateCollectionPageSchema(
+  name: string,
+  description: string,
+  url: string,
+  items: Array<{ name: string; url: string; description?: string }>
+): object {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name,
+    description,
+    url,
+    inLanguage: "en-US",
+    isPartOf: {
+      "@type": "WebSite",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: items.length,
+      itemListElement: items.slice(0, 30).map((item, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: item.name,
+        url: item.url.startsWith("http") ? item.url : `${SITE_URL}${item.url}`,
+      })),
+    },
+  };
+}
+
+export function generateArticleSchema(post: {
+  slug: string;
+  title: string;
+  description: string;
+  date: string;
+  category: string;
+  image?: string;
+}): object {
+  const url = `${SITE_URL}/blog/${post.slug}`;
+  const imageUrl = post.image
+    ? post.image.startsWith("http")
+      ? post.image
+      : `${SITE_URL}${post.image}`
+    : DEFAULT_OG_IMAGE;
+  const iso = toIsoDate(post.date);
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.description,
+    url,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": url,
+    },
+    image: [imageUrl],
+    datePublished: iso,
+    dateModified: iso,
+    articleSection: post.category,
+    inLanguage: "en-US",
+    author: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/web-app-manifest-512x512.png`,
+        width: 512,
+        height: 512,
+      },
+    },
   };
 }
 

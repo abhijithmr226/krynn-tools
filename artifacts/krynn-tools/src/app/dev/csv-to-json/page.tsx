@@ -1,6 +1,6 @@
 import CsvToJsonTool from "./CsvToJsonTool";
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const tool = getTool("dev", "csv-to-json")!;
 const relatedTools = getRelatedTools(tool, 4).map((t) => ({

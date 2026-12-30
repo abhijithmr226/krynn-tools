@@ -1,4 +1,7 @@
 import { Link } from "wouter";
+import { tools } from "@/lib/tools";
+
+const TOOL_COUNT = tools.length;
 
 const COMPARE_DATA = [
   {
@@ -94,7 +97,7 @@ export default function IlovepdfAlternativePage() {
             Best Free <span className="text-[var(--color-primary)]">iLovePDF Alternative</span> in 2026
           </h1>
           <p className="text-lg text-[var(--color-muted-foreground)] mb-8 leading-relaxed">
-            Krynn Tools gives you every PDF tool iLovePDF offers — plus 120+ more tools for images, text, AI writing, and development. 100% free, no uploads, no sign-up. Your files never leave your browser.
+            Krynn Tools gives you every PDF tool iLovePDF offers — {TOOL_COUNT} free tools across PDF, images, text, AI writing, and development. 100% free, no uploads, no sign-up. Your files never leave your browser.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/pdf" className="btn-primary px-8 py-3 text-base">
@@ -113,7 +116,7 @@ export default function IlovepdfAlternativePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             {[
               { value: "20+", label: "PDF Tools" },
-              { value: "140+", label: "Total Tools" },
+              { value: String(TOOL_COUNT), label: "Total Tools" },
               { value: "$0", label: "Forever" },
               { value: "0", label: "Uploads Required" },
             ].map(s => (
@@ -215,7 +218,7 @@ export default function IlovepdfAlternativePage() {
               icon: "⚡",
             },
             {
-              title: "120+ Bonus Tools",
+              title: `${TOOL_COUNT} Free Tools in One Suite`,
               desc: "Beyond PDF, Krynn Tools includes image compressors, AI writing assistants, password generators, JSON formatters, and much more — all free.",
               icon: "🛠️",
             },
@@ -239,7 +242,7 @@ export default function IlovepdfAlternativePage() {
             {[
               {
                 q: "Is Krynn Tools really free forever?",
-                a: "Yes. Krynn Tools is 100% free with no premium tier, no trial period, and no hidden fees. All 140+ tools — including PDF, image, AI writing, developer, and calculator tools — are free forever.",
+                a: `Yes. Krynn Tools is 100% free with no premium tier, no trial period, and no hidden fees. All ${TOOL_COUNT} tools — including PDF, image, AI writing, developer, and calculator tools — are free forever.`,
               },
               {
                 q: "How does Krynn Tools protect my privacy compared to iLovePDF?",
@@ -290,7 +293,7 @@ export default function IlovepdfAlternativePage() {
             "@type": "WebPage",
             name: "Best Free iLovePDF Alternative 2026 — Krynn Tools",
             description:
-              "Krynn Tools is the best free iLovePDF alternative. 20+ PDF tools, 140+ total tools, no file uploads, no sign-up, 100% private browser processing.",
+              `Krynn Tools is the best free iLovePDF alternative. 20+ PDF tools, ${TOOL_COUNT} total tools, no file uploads, no sign-up, 100% private browser processing.`,
             url: "https://www.krynntools.online/ilovepdf-alternative",
             breadcrumb: {
               "@type": "BreadcrumbList",
@@ -314,7 +317,7 @@ export default function IlovepdfAlternativePage() {
                 name: "Is Krynn Tools really free forever?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Yes. Krynn Tools is 100% free with no premium tier, no trial period, and no hidden fees. All 140+ tools are free forever.",
+                  text: `Yes. Krynn Tools is 100% free with no premium tier, no trial period, and no hidden fees. All ${TOOL_COUNT} tools are free forever.`,
                 },
               },
               {

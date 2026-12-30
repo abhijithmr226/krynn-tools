@@ -14,15 +14,15 @@ export function useTheme() {
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [dark, setDark] = useState(() => {
     if (typeof window === "undefined") return true;
-    return document.documentElement.classList.contains("dark");
+    const saved = localStorage.getItem("theme");
+    return saved !== "light";
   });
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
     const saved = localStorage.getItem("theme");
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    setDark(saved ? saved === "dark" : prefersDark);
+    setDark(saved !== "light");
   }, []);
 
   useEffect(() => {
@@ -32,11 +32,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     }
   }, [dark, mounted]);
 
-  const toggle = () => setDark(d => !d);
-
-  if (!mounted) {
-    return <>{children}</>;
-  }
+  const toggle = () => setDark((d) => !d);
 
   return (
     <ThemeContext.Provider value={{ dark, toggle }}>

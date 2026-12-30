@@ -1,7 +1,5 @@
 # Cloudflare Pages / Netlify _headers
 # Serves HTTP response headers for all routes.
-# Hashed assets (e.g. /assets/index-abc123.js) are immutable — cache 1 year.
-# HTML pages must never be cached (they change on each deploy).
 
 # ── Hashed JS/CSS/font assets — immutable, cache 1 year ──────────────────────
 /assets/*
@@ -14,11 +12,11 @@
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
-# ── News data JSON (fetched every 30 min via GH Actions) ─────────────────────
+# ── News data JSON ───────────────────────────────────────────────────────────
 /trending-news/data.json
   Cache-Control: public, max-age=1800, s-maxage=1800
 
-# ── Sitemaps and RSS (updated on each deploy) ─────────────────────────────────
+# ── Sitemaps, RSS, robots, and AI search specs ───────────────────────────────
 /sitemap.xml
   Cache-Control: public, max-age=3600, s-maxage=3600
 
@@ -28,9 +26,25 @@
 /trending-news/rss.xml
   Cache-Control: public, max-age=3600, s-maxage=3600
 
-# ── PWA manifest and icons ────────────────────────────────────────────────────
+/robots.txt
+  Cache-Control: public, max-age=3600
+
+/llms.txt
+  Cache-Control: public, max-age=86400
+  Content-Type: text/plain; charset=utf-8
+
+/llms-full.txt
+  Cache-Control: public, max-age=86400
+  Content-Type: text/plain; charset=utf-8
+
+# ── PWA manifests and icons ──────────────────────────────────────────────────
 /site.webmanifest
   Cache-Control: public, max-age=86400
+  Content-Type: application/manifest+json; charset=utf-8
+
+/manifest.json
+  Cache-Control: public, max-age=86400
+  Content-Type: application/manifest+json; charset=utf-8
 
 /favicon.svg
   Cache-Control: public, max-age=31536000, immutable
@@ -47,13 +61,10 @@
 /web-app-manifest-512x512.png
   Cache-Control: public, max-age=31536000, immutable
 
-# ── robots.txt ────────────────────────────────────────────────────────────────
-/robots.txt
-  Cache-Control: public, max-age=3600
-
-# ── HTML pages — never cache (SPA shell must always be fresh) ────────────────
+# ── Security & HTML freshness headers ────────────────────────────────────────
 /*
   Cache-Control: public, max-age=0, must-revalidate
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin

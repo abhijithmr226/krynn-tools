@@ -1,9 +1,20 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
 
 User-agent: Googlebot
 Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
 
 User-agent: Google-Extended
 Allow: /
@@ -23,9 +34,5 @@ Allow: /
 User-agent: Claude-Web
 Allow: /
 
-User-agent: Bingbot
-Allow: /
-
 Sitemap: https://www.krynntools.online/sitemap.xml
 Sitemap: https://www.krynntools.online/trending-news/sitemap.xml
-

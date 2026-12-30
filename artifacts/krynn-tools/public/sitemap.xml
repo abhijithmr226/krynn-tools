@@ -3,1385 +3,1097 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.krynntools.online/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.krynntools.online/search</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.krynntools.online/about</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/contact</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/trending-news</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/privacy-policy</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/terms-of-service</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/cookie-policy</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/disclaimer</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ilovepdf-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/smallpdf-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf24-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/tinypng-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/removebg-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/heic-converter-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/grammarly-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/iloveimg-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ezgif-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf-candy-alternative</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/privacy-explainer</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/toolkit/best-ai-tools</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/toolkit/developer-toolkit</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/toolkit/best-pdf-tools</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/toolkit/best-seo-tools</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/toolkit/designer-toolkit</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/toolkit/content-creator-toolkit</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/convert/png-to-jpg</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/convert/csv-to-json</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/generators/uuid</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/generators/password</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/generators/slug</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/reading-time</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/profit-margin</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/css/glassmorphism</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/css/buttons</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/css/shadows</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/prompts/seo</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/prompts/coding</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/security</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/social-media</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/seo</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/chatgpt-prompt-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/image/sharpen-image</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/ai-prompt-improver</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/prompt-to-json-converter</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/prompt-variable-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/ai-prompt-optimizer</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/ai-negative-prompt-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/prompt-token-counter</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/env-file-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/docker-compose-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/gitignore-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/readme-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/sql-query-builder</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/jwt-inspector</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/cron-builder</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/css/glassmorphism-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/css/neumorphism-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/css/skeleton-loader-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/css/svg-wave-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/css/shadow-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/seo/robots-txt-tester</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/seo/canonical-checker</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/seo/meta-tag-preview</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/seo/slug-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/security/password-entropy-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/security/bcrypt-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/security/hash-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/midjourney-prompt-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/ai-writing/claude-prompt-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/seo/meta-tag-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/seo/schema-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/seo/robots-txt-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/uuid-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/url-encoder-decoder</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/design/border-radius-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/design/glassmorphism-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/curl-converter</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/regex-tester</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/pdf/add-page-numbers</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/design/svg-optimizer</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/jwt-decoder</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/design/gradient-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/security/password-meter</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/compress-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/pdf-to-word</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/word-to-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/merge-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/split-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/rotate-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/delete-pdf-pages</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/protect-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/unlock-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/pdf-to-jpg</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/jpg-to-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/excel-to-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/ppt-to-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/extract-images-from-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/ocr-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/rearrange-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/crop-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/add-page-numbers</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/add-watermark</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/repair-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/sign-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/pdf/html-to-pdf</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/compress-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/resize-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/crop-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/rotate-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/flip-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/png-to-jpg</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/jpg-to-png</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/webp-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/svg-to-png</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/remove-background</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/blur-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/sharpen-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/watermark-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/add-text-to-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/color-picker</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/gif-to-jpg</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/heic-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/tiff-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/psd-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/raw-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/html-to-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/image/meme-generator</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/image/image-upscaler</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/image/ocr-image-to-text</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/word-counter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/character-counter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/case-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/remove-duplicate-lines</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/text-sorter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/reverse-text</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/remove-extra-spaces</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/line-number-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/slug-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/lorem-ipsum-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/random-text-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/text-diff-checker</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/html-encoder</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/html-decoder</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/text/markdown-previewer</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/json-formatter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/json-validator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/json-to-csv</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/csv-to-json</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/xml-formatter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/base64-encode</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/base64-decode</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/url-encode</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/url-decode</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/regex-tester</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/uuid-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/hash-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/jwt-decoder</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/sql-formatter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/dev/css-minifier</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/dev/json-to-typescript</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/css-gradient-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/box-shadow-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/border-radius-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/clip-path-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/color-palette-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/hex-rgb-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/tailwind-color-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/font-pairing-tool</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/svg-wave-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/design/css-animation-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/bmi-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/age-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/percentage-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/loan-emi-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/compound-interest-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/discount-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/gst-vat-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/tip-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/time-difference-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/date-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/unit-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/currency-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/scientific-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/fuel-cost-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/calculators/calorie-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/security/password-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/security/password-strength-checker</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/security/md5-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/security/sha256-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/security/qr-code-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/security/qr-code-scanner</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/security/random-token-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/barcode-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/random-number-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/dice-roller</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/coin-flip</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/uuid-batch-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/time-zone-converter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/file-checksum-calculator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/internet-speed-test</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/misc/spinner-wheel</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/misc/file-converter</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/misc/resume-builder</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/social-media/instagram-bio-counter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/social-media/username-validator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/social-media/social-image-resizer</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/social-media/hashtag-counter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/essay-writer</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/paragraph-writer</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/story-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/blog-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/blog-outline</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/faq-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/grammar-fixer</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/sentence-rewriter</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/content-improver</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/business-name-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/linkedin-post-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/ai-writing/instagram-caption-generator</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/10-signs-your-password-isnt-strong-enough</loc>
-    <lastmod>2026-01-24</lastmod>
+    <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/password-generator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/password-generator.svg</image:loc>
       <image:title>10 Signs Your Password Isn't Strong Enough</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/base64-encoder-decoder-explained</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1391,27 +1103,27 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-free-dice-roller-for-board-games</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/home.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/base64-encoder.svg</image:loc>
       <image:title>Best Free Dice Roller for Board Games</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-free-image-upscaler-2026</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/image-upscaler.png</image:loc>
-      <image:title>Best Free Image Upscaler 2026: Enlarge Photos Without Losing Quality</image:title>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:title>best free image upscaler 2026</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-free-json-formatter-online</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1421,17 +1133,17 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-free-online-tools-2026</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/home.png</image:loc>
-      <image:title>Best Free Online Tools 2026: 140+ Tools for Every Task</image:title>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:title>best free online tools 2026</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-free-password-generator-2026</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1441,7 +1153,7 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-free-pdf-compressor-2026</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1451,107 +1163,107 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-free-qr-code-generator-2026</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.png</image:loc>
-      <image:title>Best Free QR Code Generator 2026: Custom Colors, Logos &amp; More</image:title>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:title>best free qr code generator 2026</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-free-resume-builder-2026</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/resume-builder.png</image:loc>
-      <image:title>Best Free Resume Builder 2026: 5 Templates That Get Interviews</image:title>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:title>best free resume builder 2026</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/best-practices-for-qr-code-design</loc>
-    <lastmod>2026-02-28</lastmod>
+    <lastmod>2026-03-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.svg</image:loc>
       <image:title>Best Practices for QR Code Design</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/bmi-explained-what-numbers-mean</loc>
-    <lastmod>2026-02-19</lastmod>
+    <lastmod>2026-02-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/bmi-calculator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/bmi-calculator.svg</image:loc>
       <image:title>BMI Explained: What the Numbers Actually Mean</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/convert-png-to-jpg-free</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/png-to-jpg.png</image:loc>
-      <image:title>How to Convert PNG to JPG Free Online (Batch Convert)</image:title>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:title>convert png to jpg free</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/free-grammarly-alternative-offline</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/grammar-fixer.png</image:loc>
-      <image:title>Free Grammarly Alternative That Works Offline in 2026</image:title>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:title>free grammarly alternative offline</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-emi-is-calculated-on-loan</loc>
-    <lastmod>2026-02-24</lastmod>
+    <lastmod>2026-02-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/loan-emi-calculator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/loan-emi-calculator.svg</image:loc>
       <image:title>How EMI Is Calculated on a Loan (With Formula)</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-calculate-percentage-online</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/percentage-calculator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/bmi-calculator.svg</image:loc>
       <image:title>How to Calculate Percentage Online</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-checksum-a-file</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/file-checksum-calculator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/base64-encoder.svg</image:loc>
       <image:title>How to Checksum a File (MD5, SHA-256)</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-compress-pdf-without-losing-quality</loc>
-    <lastmod>2026-01-14</lastmod>
+    <lastmod>2026-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.svg</image:loc>
       <image:title>How to Compress a PDF Without Losing Quality</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-convert-heic-to-jpg</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1561,7 +1273,7 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-convert-png-to-jpg-without-uploading</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1571,87 +1283,87 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-convert-text-case-online</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/case-converter.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/json-formatter.svg</image:loc>
       <image:title>How to Convert Text Case Online</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-convert-units-online</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/unit-converter.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/loan-emi-calculator.svg</image:loc>
       <image:title>How to Convert Units Online</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-count-words-and-characters-online</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/word-counter.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/json-formatter.svg</image:loc>
       <image:title>How to Count Words and Characters Online</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-crop-passport-size-photos-online</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/compress-image.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/compress-image.svg</image:loc>
       <image:title>How to Crop Passport Size Photos Online</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-extract-text-from-scanned-pdfs</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.svg</image:loc>
       <image:title>How to Extract Text from Scanned PDFs</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-generate-qr-codes-for-business</loc>
-    <lastmod>2026-03-04</lastmod>
+    <lastmod>2026-03-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.svg</image:loc>
       <image:title>How to Generate QR Codes for Business</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-generate-strong-passwords-online</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/password-generator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/password-generator.svg</image:loc>
       <image:title>How to Generate a Strong Password Online</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-merge-multiple-pdfs</loc>
-    <lastmod>2026-01-19</lastmod>
+    <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/merge-pdf.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/merge-pdf.svg</image:loc>
       <image:title>How to Merge Multiple PDFs Into One File for Free</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-ocr-text-from-image</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1661,101 +1373,101 @@
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-remove-background-from-photo</loc>
-    <lastmod>2026-02-04</lastmod>
+    <lastmod>2026-02-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/remove-background.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/remove-background.svg</image:loc>
       <image:title>How to Remove a Background From a Photo in 10 Seconds</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-resize-images-for-social-media</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/social-image-resizer.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/compress-image.svg</image:loc>
       <image:title>How to Resize Images for Every Social Media Platform</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/how-to-shrink-image-file-size</loc>
-    <lastmod>2026-01-31</lastmod>
+    <lastmod>2026-02-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/compress-image.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/compress-image.svg</image:loc>
       <image:title>How to Shrink Image File Size Without Losing Quality</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/json-formatting-best-practices</loc>
-    <lastmod>2026-02-09</lastmod>
+    <lastmod>2026-02-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/json-formatter.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/json-formatter.svg</image:loc>
       <image:title>JSON Formatting Best Practices for Developers</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/qr-codes-explained-static-vs-dynamic</loc>
-    <lastmod>2026-01-29</lastmod>
+    <lastmod>2026-01-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.svg</image:loc>
       <image:title>QR Codes Explained: Static vs Dynamic</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/remove-background-image-free-2026</loc>
-    <lastmod>2026-07-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/remove-background.png</image:loc>
-      <image:title>How to Remove Background from Image Free in 2026 (No Upload)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.krynntools.online/blog/smallpdf-vs-ilovepdf-vs-krynn-tools</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
-      <image:title>Smallpdf vs iLovePDF vs Krynn Tools: Which Is Best in 2026?</image:title>
+      <image:title>remove background image free 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.krynntools.online/blog/smallpdf-vs-ilovepdf-vs-krynn-tools</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.krynntools.online/images/blog/compress-pdf.png</image:loc>
+      <image:title>smallpdf vs ilovepdf vs krynn tools</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/understanding-error-correction-in-qr-codes</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-03-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/qr-code-generator.svg</image:loc>
       <image:title>Understanding Error Correction in QR Codes</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/what-is-a-uuid-and-how-to-generate-one</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/uuid-generator.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/base64-encoder.svg</image:loc>
       <image:title>What Is a UUID and How to Generate One</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.krynntools.online/blog/what-is-base64-encoding</loc>
-    <lastmod>2026-02-14</lastmod>
+    <lastmod>2026-02-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.krynntools.online/images/blog/base64-encoder.png</image:loc>
+      <image:loc>https://www.krynntools.online/images/blog/base64-encoder.svg</image:loc>
       <image:title>What Is Base64 Encoding and When Do You Need It?</image:title>
     </image:image>
   </url>

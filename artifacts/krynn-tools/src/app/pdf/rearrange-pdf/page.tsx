@@ -1,7 +1,8 @@
 import { lazy } from "react";
+
 const RearrangePdfTool = lazy(() => import("./RearrangePdfTool"));
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const tool = getTool("pdf", "rearrange-pdf")!;
 const relatedTools = getRelatedTools(tool, 4).map((t) => ({

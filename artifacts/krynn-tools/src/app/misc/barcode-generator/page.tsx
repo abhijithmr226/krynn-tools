@@ -1,6 +1,6 @@
 import { lazy } from "react";
 import { getRelatedTools, getTool } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const BarcodeGeneratorTool = lazy(() => import("./BarcodeGeneratorTool"));
 

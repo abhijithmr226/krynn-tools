@@ -1,17 +1,19 @@
-import { Link } from "wouter";
+import { Link, useParams } from "wouter";
 import { categories, getToolsByCategory } from "@/lib/tools";
 import CategoryClient from "@/app/[slug]/CategoryClient";
 
-export default function CategoryPage({ slug }: { slug: string }) {
-  const cat = categories.find(c => c.slug === slug);
+export default function CategoryPage({ slug: propSlug }: { slug?: string }) {
+  const params = useParams<{ slug?: string }>();
+  const slug = propSlug ?? params?.slug ?? "";
+  const cat = categories.find((c) => c.slug === slug);
   const catTools = getToolsByCategory(slug);
 
   if (!cat) {
     return (
-      <div className="mx-auto max-w-4xl px-4 py-16 text-center">
-        <h1 className="text-3xl font-bold">Category Not Found</h1>
-        <Link href="/" className="mt-4 inline-block text-[var(--color-primary)] hover:underline">
-          ← Back to Home
+      <div className="container-app py-20 text-center space-y-4">
+        <h1 className="text-3xl font-bold text-[var(--color-foreground)]">Category not found</h1>
+        <Link href="/" className="btn-secondary inline-flex">
+          Back to home
         </Link>
       </div>
     );

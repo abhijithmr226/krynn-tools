@@ -1,6 +1,6 @@
 import HtmlToPdfTool from "./HtmlToPdfTool";
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const tool = getTool("pdf", "html-to-pdf")!;
 const relatedTools = getRelatedTools(tool, 4).map((t) => ({

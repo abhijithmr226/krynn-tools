@@ -1,94 +1,101 @@
-import { useMemo } from 'react';
-import { Link, useParams } from 'wouter';
-import { toolkits } from '@/lib/toolkits';
-import { tools, categories } from '@/lib/tools';
-import KrynnIcon from '@/components/common/KrynnIcon';
-import { CaretRight, Sparkle, ArrowLeft } from '@phosphor-icons/react';
+import { Link, useParams } from "wouter";
+import { tools } from "@/lib/tools";
+import KrynnIcon from "@/components/common/KrynnIcon";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import JsonLd from "@/components/common/JsonLd";
+import { SITE_URL, generateCollectionPageSchema } from "@/lib/seo";
+import { ArrowRight } from "@phosphor-icons/react";
 
-export function generateStaticParams() {
-  return toolkits.map((t) => ({ slug: t.slug }));
-}
+const TOOLKIT_CONFIG: Record<string, { title: string; description: string; categories: string[] }> = {
+  "best-ai-tools": {
+    title: "Best Free AI Writing Tools",
+    description: "Curated writing, rewriting, grammar checking, and prompt engineering utilities that run fast with no signup.",
+    categories: ["ai-writing", "text"],
+  },
+  "developer-toolkit": {
+    title: "Developer Toolkit",
+    description: "Essential browser-based utilities for formatting JSON, decoding JWTs, testing regex, and encoding data privately.",
+    categories: ["dev", "security"],
+  },
+  "best-pdf-tools": {
+    title: "Best Free PDF Tools",
+    description: "Compress, merge, split, convert, and organize PDF documents directly in your browser with zero file uploads.",
+    categories: ["pdf"],
+  },
+  "best-seo-tools": {
+    title: "Best Free SEO & Content Tools",
+    description: "Word counters, meta length checkers, image compressors, and writing utilities built for publishing clean web pages.",
+    categories: ["text", "image", "ai-writing"],
+  },
+  "designer-toolkit": {
+    title: "Designer Toolkit",
+    description: "Interactive CSS generators, color palettes, image resizers, and compressors crafted for web designers.",
+    categories: ["design", "image"],
+  },
+  "content-creator-toolkit": {
+    title: "Content Creator Toolkit",
+    description: "Social media counters, image resizers, caption helpers, and quick media optimizers for every major platform.",
+    categories: ["social-media", "image", "text"],
+  },
+};
 
 export default function ToolkitPage() {
-  const params = useParams<{ slug?: string }>();
-  const slug = params?.slug;
-
-  const toolkit = useMemo(() => {
-    return toolkits.find((t) => t.slug === slug) || toolkits[0];
-  }, [slug]);
-
-  const toolkitTools = useMemo(() => {
-    return toolkit.toolSlugs
-      .map((s) => tools.find((t) => t.slug === s))
-      .filter((t): t is NonNullable<typeof t> => Boolean(t));
-  }, [toolkit]);
+  const { slug } = useParams<{ slug: string }>();
+  const key = slug || "toolkit";
+  const config = TOOLKIT_CONFIG[key];
+  const title = config?.title || key.replace(/-/g, " ").replace(/\b\w/g, (l) => l.toUpperCase());
+  const description =
+    config?.description || "Free browser-based utilities with private local processing and no signup required.";
+  const matched = config
+    ? tools.filter((t) => config.categories.includes(t.categorySlug))
+    : tools.slice(0, 12);
+  const featured = matched.slice(0, 18);
 
   return (
-    <div className="min-h-screen bg-background text-foreground py-10">
-      <div className="container-app space-y-8">
-        <Link href="/" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-primary transition-colors">
-          <ArrowLeft size={14} /> Back to All Tools
-        </Link>
+    <div className="container-app py-12 sm:py-16 space-y-10">
+      <JsonLd
+        id={`toolkit-${key}`}
+        data={generateCollectionPageSchema(
+          title,
+          description,
+          `${SITE_URL}/toolkit/${key}`,
+          featured.map((t) => ({ name: t.name, url: `/${t.categorySlug}/${t.slug}`, description: t.description }))
+        )}
+      />
 
-        {/* Hero Section */}
-        <div className="rounded-3xl border border-border bg-card p-8 sm:p-12 relative overflow-hidden shadow-sm">
-          <div className="max-w-2xl space-y-4 relative z-10">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20">
-              <Sparkle size={14} />
-              {toolkit.badge}
-            </span>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-foreground">
-              {toolkit.name}
-            </h1>
-            <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              {toolkit.description}
-            </p>
-          </div>
-        </div>
-
-        {/* Tool Cards Grid */}
-        <div className="space-y-4">
-          <h2 className="text-xl font-bold text-foreground flex items-center gap-2">
-            Included Utilities ({toolkitTools.length})
-          </h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {toolkitTools.map((t) => {
-              const cat = categories.find((c) => c.slug === t.categorySlug);
-              const color = cat?.color ?? "var(--color-primary)";
-
-              return (
-                <Link
-                  key={t.slug}
-                  href={`/${t.categorySlug}/${t.slug}`}
-                  className="group flex flex-col justify-between p-6 rounded-2xl border border-border bg-card hover:border-primary/40 hover:shadow-md transition-all duration-200"
-                >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between">
-                      <div className="w-10 h-10 rounded-xl flex items-center justify-center group-hover:scale-105 transition-transform" style={{ background: `${color}18` }}>
-                        <KrynnIcon name={t.icon} size={20} weight="duotone" color={color} />
-                      </div>
-                      <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground px-2 py-0.5 rounded bg-muted">
-                        100% Free
-                      </span>
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-base text-foreground group-hover:text-primary transition-colors">
-                        {t.name}
-                      </h3>
-                      <p className="text-xs text-muted-foreground line-clamp-2 mt-1 leading-relaxed">
-                        {t.description}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="mt-4 pt-3 border-t border-border flex items-center justify-between text-xs font-semibold text-primary">
-                    <span>Use Utility</span>
-                    <CaretRight size={14} className="group-hover:translate-x-1 transition-transform" />
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
+      <div className="max-w-2xl space-y-2 border-b border-[var(--color-border)] pb-8">
+        <Breadcrumbs items={[{ label: title }]} />
+        <p className="krynn-kicker">Curated Toolkit · {featured.length} tools</p>
+        <h1 className="text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[var(--color-foreground)]">
+          {title}
+        </h1>
+        <p className="text-base text-[var(--color-muted-foreground)] leading-relaxed">
+          {description}
+        </p>
+      </div>
+      <div className="grid-3">
+        {featured.map((tool) => (
+          <Link
+            key={`${tool.categorySlug}-${tool.slug}`}
+            href={`/${tool.categorySlug}/${tool.slug}`}
+            className="group tool-card justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[var(--color-border)] bg-[var(--color-muted)] text-[var(--color-foreground)] group-hover:border-[var(--color-primary)] group-hover:text-[var(--color-primary)] transition-colors">
+                  <KrynnIcon name={tool.icon} size={18} weight="regular" />
+                </span>
+                <ArrowRight size={15} className="text-[var(--color-muted-foreground)] group-hover:translate-x-0.5 transition-transform" />
+              </div>
+              <h2 className="text-[15px] font-semibold text-[var(--color-foreground)] mb-1.5">
+                {tool.name}
+              </h2>
+              <p className="text-sm text-[var(--color-muted-foreground)] line-clamp-2">
+                {tool.description}
+              </p>
+            </div>
+          </Link>
+        ))}
       </div>
     </div>
   );

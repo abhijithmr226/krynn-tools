@@ -1,6 +1,6 @@
 import PsdConverterTool from "./PsdConverterTool";
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const tool = getTool("image", "psd-converter")!;
 const relatedTools = getRelatedTools(tool, 4).map((t) => ({

@@ -12,11 +12,10 @@ interface VercelResponse {
 }
 
 /**
- * Ultra-Fast High-Speed NVIDIA NIM Engine (100+ tokens/sec)
- * Active API Key: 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
+ * NVIDIA NIM Engine
+ * Requires NVIDIA_API_KEY environment variable.
  */
 const NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
-const DEFAULT_NVIDIA_KEY = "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";
 
 // Ultra-Fast Speed-Optimized NVIDIA NIM Models
 const FAST_NVIDIA_MODELS = [
@@ -61,7 +60,11 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return;
   }
 
-  const apiKey = process.env["NVIDIA_API_KEY"] || DEFAULT_NVIDIA_KEY;
+  const apiKey = process.env["NVIDIA_API_KEY"];
+  if (!apiKey) {
+    res.status(500).json({ error: "AI service not configured. NVIDIA_API_KEY is missing." });
+    return;
+  }
 
   const messages: Array<{ role: string; content: string }> = [];
   if (systemInstruction) {

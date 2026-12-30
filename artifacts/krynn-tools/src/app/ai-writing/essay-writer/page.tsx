@@ -1,6 +1,6 @@
 import EssayWriterTool from "./EssayWriterTool";
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const tool = getTool("ai-writing", "essay-writer")!;
 const relatedTools = getRelatedTools(tool, 4).map((t) => ({

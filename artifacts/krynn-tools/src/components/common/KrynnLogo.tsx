@@ -1,91 +1,31 @@
-/**
- * KrynnLogo — Uses the actual dragon K mark from /favicon-96x96.png (transparent
- * background, brand-red icon) paired with CSS-variable-driven text so it adapts
- * perfectly in both light and dark mode.
- *
- * "KRYNN" — uses `color: var(--color-foreground)` → dark in light mode, white in dark mode
- * "TOOLS" — always brand-red via CSS variable
- */
 interface KrynnLogoProps {
-  /** Total height of the logo in px. Everything scales from this. */
   height?: number;
   className?: string;
 }
 
-export default function KrynnLogo({ height = 38, className }: KrynnLogoProps) {
-  // Proportions match the original brand logo:
-  // K icon is roughly square, text sits alongside it.
-  const iconH = height;
-
+export default function KrynnLogo({ height = 30, className = "" }: KrynnLogoProps) {
   return (
-    <div
-      className={className}
-      style={{
-        display: "inline-flex",
-        alignItems: "center",
-        gap: Math.round(height * 0.22) + "px",
-        height: iconH,
-        userSelect: "none",
-        flexShrink: 0,
-      }}
+    <span
+      className={`inline-flex items-center gap-2.5 select-none whitespace-nowrap shrink-0 ${className}`}
       aria-label="Krynn Tools"
-      role="img"
     >
-      {/* ── Dragon K mark — pixel-perfect from brand assets ── */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/favicon-96x96.png"
         alt=""
         aria-hidden="true"
-        width={iconH}
-        height={iconH}
-        style={{
-          display: "block",
-          width: iconH,
-          height: iconH,
-          objectFit: "contain",
-          flexShrink: 0,
-        }}
+        width={height}
+        height={height}
+        className="block shrink-0 object-contain drop-shadow-[0_0_10px_rgba(244,31,35,0.45)]"
+        style={{ width: height, height }}
       />
-
-      {/* ── Wordmark ── */}
-      <div
-        className="hidden sm:flex"
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          lineHeight: 1,
-          gap: Math.round(height * 0.06) + "px",
-        }}
-      >
-        {/* "KRYNN" — inherits foreground color for dark-mode adaptation */}
-        <span
-          style={{
-            fontSize: Math.round(height * 0.62) + "px",
-            fontWeight: 800,
-            letterSpacing: "-0.05em",
-            color: "var(--color-foreground)",
-            fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
-            lineHeight: 1,
-          }}
-        >
+      <span className="flex flex-col leading-[0.95] tracking-[0.04em]">
+        <span className="text-[14px] font-extrabold text-[var(--color-foreground)]">
           KRYNN
         </span>
-
-        {/* "TOOLS" — always brand red */}
-        <span
-          style={{
-            fontSize: Math.round(height * 0.38) + "px",
-            fontWeight: 800,
-            letterSpacing: "0.18em",
-            color: "var(--color-primary)",
-            fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
-            lineHeight: 1,
-          }}
-        >
+        <span className="text-[10px] font-semibold text-[var(--color-muted-foreground)] tracking-[0.22em]">
           TOOLS
         </span>
-      </div>
-    </div>
+      </span>
+    </span>
   );
 }

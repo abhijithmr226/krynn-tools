@@ -1,6 +1,6 @@
 import XmlFormatterTool from "./XmlFormatterTool";
 import { getTool, getRelatedTools } from "@/lib/tools";
-import { generateToolMetadata, generateToolSchema } from "@/lib/seo";
+import { generateToolSchema } from "@/lib/seo";
 
 const tool = getTool("dev", "xml-formatter")!;
 const relatedTools = getRelatedTools(tool, 4).map((t) => ({
