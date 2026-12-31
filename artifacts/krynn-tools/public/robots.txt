@@ -16,6 +16,66 @@ Disallow: /api/
 Disallow: /settings
 Disallow: /search?*
 
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: Slurp
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: YandexBot
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: Baiduspider
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: Yeti
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: Bravebot
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: Qwantify
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: SeznamBot
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
+User-agent: PetalBot
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /search?*
+
 User-agent: Google-Extended
 Allow: /
 
@@ -34,5 +94,6 @@ Allow: /
 User-agent: Claude-Web
 Allow: /
 
+Sitemap: https://www.krynntools.online/sitemap-index.xml
 Sitemap: https://www.krynntools.online/sitemap.xml
 Sitemap: https://www.krynntools.online/trending-news/sitemap.xml

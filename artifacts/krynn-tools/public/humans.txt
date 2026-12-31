@@ -1,0 +1,7 @@
+/* SITE */
+Name: Krynn Tools
+URL: https://www.krynntools.online
+Contact: contact@krynntools.online
+Language: English
+Tools: 131 free browser-based utilities
+Standards: HTML5, CSS3, ES2020, PWA, OpenSearch, Schema.org

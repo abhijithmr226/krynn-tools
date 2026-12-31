@@ -579,8 +579,11 @@ export default function Header() {
       {/* Mobile Bottom Navigation */}
       <nav
         aria-label="Mobile"
-        className="fixed bottom-0 left-0 right-0 z-40 flex md:hidden h-14 items-center justify-around border-t border-[var(--color-border)] bg-[var(--glass-bg)] backdrop-blur-md"
-        style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}
+        className="fixed bottom-0 left-0 right-0 z-40 flex md:hidden items-center justify-around border-t border-[var(--color-border)] bg-[var(--glass-bg)] backdrop-blur-md"
+        style={{
+          height: "calc(3.5rem + env(safe-area-inset-bottom, 0px))",
+          paddingBottom: "env(safe-area-inset-bottom, 0px)",
+        }}
       >
         <Link
           href="/"

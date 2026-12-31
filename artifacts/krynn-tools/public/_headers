@@ -17,17 +17,37 @@
   Cache-Control: public, max-age=1800, s-maxage=1800
 
 # ── Sitemaps, RSS, robots, and AI search specs ───────────────────────────────
+/sitemap-index.xml
+  Cache-Control: public, max-age=3600, s-maxage=3600
+  Content-Type: application/xml; charset=utf-8
+
 /sitemap.xml
   Cache-Control: public, max-age=3600, s-maxage=3600
+  Content-Type: application/xml; charset=utf-8
 
 /trending-news/sitemap.xml
   Cache-Control: public, max-age=3600, s-maxage=3600
+  Content-Type: application/xml; charset=utf-8
 
 /trending-news/rss.xml
   Cache-Control: public, max-age=3600, s-maxage=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/opensearch.xml
+  Cache-Control: public, max-age=86400
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/browserconfig.xml
+  Cache-Control: public, max-age=86400
+  Content-Type: application/xml; charset=utf-8
+
+/humans.txt
+  Cache-Control: public, max-age=86400
+  Content-Type: text/plain; charset=utf-8
 
 /robots.txt
   Cache-Control: public, max-age=3600
+  Content-Type: text/plain; charset=utf-8
 
 /llms.txt
   Cache-Control: public, max-age=86400

@@ -2,20 +2,30 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#050507" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F7F7F9" media="(prefers-color-scheme: light)" />
     <meta name="color-scheme" content="dark light" />
     <meta name="format-detection" content="telephone=no" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="application-name" content="Krynn Tools" />
     <meta name="apple-mobile-web-app-title" content="Krynn Tools" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="msapplication-TileColor" content="#E8100A" />
     <meta name="msapplication-TileImage" content="/favicon-96x96.png" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
 
     <title>Krynn Tools — 131 Free Online PDF, Image &amp; Dev Tools</title>
     <meta name="description" content="Use 131 free online tools for PDF, image editing, JSON, regex, calculators, and AI writing. Private in-browser processing with no signup or limits." />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="yandex" content="index, follow" />
+    <meta name="rating" content="general" />
+    <meta name="distribution" content="global" />
+    <meta name="language" content="English" />
     <meta name="author" content="Krynn Tools" />
     <meta name="keywords" content="free online tools, PDF compressor, merge PDF, image compressor, remove background, JSON formatter, regex tester, JWT decoder, QR code generator, password generator, BMI calculator, unit converter, AI writing tools" />
 
@@ -62,11 +72,14 @@
     <!-- Fonts -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" />
 
-    <!-- Favicons & Manifest -->
+    <!-- Favicons, Manifest, OpenSearch & RSS -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="search" type="application/opensearchdescription+xml" title="Krynn Tools" href="/opensearch.xml" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title="Krynn Tools Trending Tech News" href="/trending-news/rss.xml" />
 
     <!-- Theme detection (inline, non-blocking) -->
@@ -246,6 +259,25 @@
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <div style="font-family:system-ui,-apple-system,sans-serif;max-width:760px;margin:48px auto;padding:0 24px;line-height:1.6;">
+        <h1>Krynn Tools — 131 Free Online PDF, Image &amp; Developer Tools</h1>
+        <p>Fast, private browser-based utilities with no login required. Enable JavaScript to run interactive PDF, image, text, developer, design, calculator, security, and AI writing tools directly on your device.</p>
+        <ul>
+          <li><a href="/pdf">PDF Tools</a></li>
+          <li><a href="/image">Image Tools</a></li>
+          <li><a href="/text">Text Tools</a></li>
+          <li><a href="/dev">Developer Tools</a></li>
+          <li><a href="/design">Web Design Tools</a></li>
+          <li><a href="/calculators">Calculators</a></li>
+          <li><a href="/security">Security Tools</a></li>
+          <li><a href="/misc">Misc Tools</a></li>
+          <li><a href="/social-media">Social Media Tools</a></li>
+          <li><a href="/ai-writing">AI Writing Tools</a></li>
+          <li><a href="/search">Browse All 131 Tools</a></li>
+        </ul>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

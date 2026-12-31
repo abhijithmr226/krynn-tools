@@ -131,9 +131,12 @@ export default defineConfig({
     host: "0.0.0.0",
     port: 3000,
     allowedHosts: true,
+    hmr: false,
   },
   build: {
     outDir: path.resolve(__dirname, "dist"),
     emptyOutDir: true,
+    target: ["es2020", "edge88", "firefox78", "chrome87", "safari14"],
+    cssTarget: ["chrome87", "safari14", "firefox78", "edge88"],
   },
 });
